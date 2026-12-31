@@ -99,7 +99,12 @@ const ld = {
 </Layout>
 
 <style is:global>
-  .tool-layout { max-width: 900px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  .tool-layout {
+    /* 覆盖博客两栏 .layout（1fr 300px），工具页单栏宽屏自适应 */
+    display: block; width: 100%; max-width: 1200px; margin: 0 auto;
+    padding: 1.5rem clamp(1rem, 3vw, 2rem) 3rem; box-sizing: border-box;
+  }
+  .tool-layout > main { min-width: 0; }
   .tool-card {
     background: var(--color-card); border: 1px solid var(--color-border);
     border-radius: var(--radius-lg); padding: 2rem 2.25rem; box-shadow: var(--shadow-xs);
@@ -120,7 +125,7 @@ const ld = {
   .tool-section ol { padding-left: 1.25rem; color: var(--color-text-secondary); line-height: 1.9; margin: 0; }
   .tool-faq h3 { font-size: .98rem; margin: 1rem 0 .3rem; color: var(--color-text); }
   .tool-faq p { color: var(--color-text-secondary); line-height: 1.8; margin: 0; font-size: .92rem; }
-  .tool-related { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .tool-related { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: .75rem; }
   .tool-related-item { display: flex; gap: .75rem; padding: .9rem 1rem; border: 1px solid var(--color-border);
     border-radius: var(--radius-md); text-decoration: none; color: var(--color-text); background: var(--color-card); }
   .tool-related-item:hover { border-color: #F5B921; }
@@ -163,8 +168,12 @@ const ld = {
   .t-table th, .t-table td { border-bottom: 1px solid var(--color-border); padding: .45rem .6rem; text-align: right; }
   .t-table th:first-child, .t-table td:first-child { text-align: left; }
   @media (max-width: 640px) {
+    .tool-layout { padding: 1rem .75rem 2rem; }
     .tool-card { padding: 1.25rem 1rem; }
+    .tool-body { padding: 1rem .75rem; }
     .tool-related { grid-template-columns: 1fr; }
-    .t-input { width: 130px; }
+    .t-input { width: 130px; max-width: 100%; box-sizing: border-box; }
+    .t-select, .t-textarea { max-width: 100%; box-sizing: border-box; }
+    .t-table { display: block; overflow-x: auto; }
   }
 </style>

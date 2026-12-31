@@ -35,13 +35,14 @@ import { TOOLS } from "@/data/tools";
 </Layout>
 
 <style>
-  .tools-wrap { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  .tools-wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 1.5rem clamp(1rem, 3vw, 2rem) 3rem; box-sizing: border-box; }
   .tools-crumb { font-size: .85rem; margin-bottom: 1rem; }
   .tools-crumb a { color: var(--color-text-secondary); text-decoration: none; }
   .tools-crumb a:hover { color: #FF6B1A; }
   .tools-title { font-size: 1.7rem; font-weight: 800; margin: 0 0 .6rem; color: var(--color-text); }
   .tools-intro { color: var(--color-text-secondary); line-height: 1.8; margin: 0 0 1.5rem; }
-  .tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+  .tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 1rem; }
+  @media (max-width: 640px) { .tools-wrap { padding: 1rem .75rem 2rem; } }
   .tools-item {
     display: block; background: var(--color-card); border: 1px solid var(--color-border);
     border-radius: var(--radius-lg); padding: 1.25rem; text-decoration: none; color: var(--color-text);
