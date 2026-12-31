@@ -15,19 +15,10 @@ const siteDesc = locale === "en" ? SITE.descriptionEn : SITE.description;
       {/* 站点信息 */}
       <div class="footer-col footer-brand">
         <div class="footer-logo">
-          <span class="logo-mark">
-            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" width="24" height="24">
-          <rect width="64" height="64" rx="14" fill="#1A1A2E" />
-          <g transform="translate(32,33) scale(0.078)">
-            <ellipse cx="0" cy="10" rx="300" ry="105" fill="none" stroke="#F5B921" stroke-width="17" transform="rotate(-14)"/>
-            <path d="M-190 -130 L-40 110" stroke="#FF6B1A" stroke-width="54" stroke-linecap="round"/>
-            <path d="M-40 -130 L-190 110" stroke="#FFF8EE" stroke-width="54" stroke-linecap="round"/>
-            <path d="M55 -130 L215 -130 L70 110 L230 110" fill="none" stroke="#FF6B1A" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M268 -196 C 284 -168 300 -156 300 -132 C 300 -110 286 -96 268 -96 C 250 -96 236 -110 236 -132 C 236 -150 248 -162 256 -176 C 258 -162 264 -154 270 -150 C 266 -166 264 -182 268 -196 Z" fill="#F5B921"/>
-          </g>
-        </svg>
-          </span>
-          <span class="logo-text">{siteTitle}</span>
+          <a href={prefix || "/"} aria-label={siteTitle}>
+            <img src="/logo-horizontal.png" alt={siteTitle} class="footer-logo-img logo-light" height="34" />
+            <img src="/logo-horizontal-dark.png" alt={siteTitle} class="footer-logo-img logo-dark" height="34" />
+          </a>
         </div>
         <p class="footer-slogan">{siteDesc}</p>
         <div class="footer-socials">
@@ -118,18 +109,15 @@ const siteDesc = locale === "en" ? SITE.descriptionEn : SITE.description;
     gap: 0.5rem;
     margin-bottom: 0.75rem;
   }
-  .logo-mark {
-    display: flex;
-    filter: drop-shadow(0 2px 6px rgba(var(--color-primary-rgb), 0.3));
+  .footer-logo-img {
+    height: 34px;
+    width: auto;
+    display: block;
+    border-radius: 8px;
   }
-  .logo-text {
-    font-size: 1.05rem;
-    font-weight: 700;
-    background: var(--gradient-primary);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
+  .logo-dark { display: none; }
+  :global(html.dark) .logo-light { display: none; }
+  :global(html.dark) .logo-dark { display: block; }
   .footer-slogan {
     font-size: 0.85rem;
     color: var(--color-text-muted);
