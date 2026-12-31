@@ -30,7 +30,7 @@ import ToolLayout from "@/components/ToolLayout.astro";
   </div>
   <canvas id="qr-canvas" width="512" height="512" style="max-width:280px;width:100%;border:1px solid var(--color-border);border-radius:10px;background:#fff"></canvas>
   <div class="t-result" id="qr-result" style="margin-top:.9rem"></div>
-  <script is:inline src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+  <script is:inline src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js"></script>
   <script is:inline>
     (function () {
       var text = document.getElementById("qr-text"), size = document.getElementById("qr-size");
@@ -39,12 +39,15 @@ import ToolLayout from "@/components/ToolLayout.astro";
       function gen() {
         var val = text.value.trim();
         if (!val) { result.innerHTML = '<span class="t-error">请先输入内容。</span>'; return; }
-        if (typeof QRCode === "undefined") { result.innerHTML = '<span class="t-error">二维码库加载失败，请检查网络后刷新。</span>'; return; }
-        QRCode.toCanvas(canvas, val, { width: parseInt(size.value, 10), margin: 2, color: { dark: color.value, light: "#ffffff" } }, function (err) {
-          if (err) { result.innerHTML = '<span class="t-error">生成失败：内容可能太长，请缩短后重试。</span>'; dl.style.display = "none"; return; }
+        if (typeof QRious === "undefined") { result.innerHTML = '<span class="t-error">二维码库加载失败，请检查网络后刷新。</span>'; return; }
+        try {
+          new QRious({ element: canvas, value: val, size: parseInt(size.value, 10), padding: 16, foreground: color.value, background: "#ffffff", level: "M" });
           dl.href = canvas.toDataURL("image/png"); dl.download = "qrcode.png"; dl.style.display = "inline-block";
           result.innerHTML = "生成成功，尺寸 <b>" + size.value + "px</b>，用手机扫一下确认无误再下载。";
-        });
+        } catch (e) {
+          result.innerHTML = '<span class="t-error">生成失败：内容可能太长，请缩短后重试。</span>';
+          dl.style.display = "none";
+        }
       }
       document.getElementById("qr-go").addEventListener("click", gen);
       text.addEventListener("input", gen);
