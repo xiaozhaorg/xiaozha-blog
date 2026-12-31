@@ -1,0 +1,50 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="json-format"
+  title="JSON格式化在线免费工具"
+  description="在线免费 JSON 格式化与校验：美化缩进、压缩一行、语法错误定位，浏览器本地处理，接口数据不上传。"
+  intro="接口返回的 JSON 挤成一团看不懂？粘贴进来一键格式化，语法有错直接告诉你错在哪一行附近。"
+  usage={["把 JSON 粘贴到输入框", "点「格式化」美化缩进，或点「压缩」变成一行", "有语法错误会红色提示原因", "点「复制结果」拿走"]}
+  faq={[
+    { q: "数据会上传吗？", a: "不会，格式化在浏览器本地完成，适合处理带内部字段的接口数据。" },
+    { q: "为什么提示解析失败？", a: "常见原因：用了单引号、键名没加双引号、末尾多了逗号、混入了注释。JSON 标准要求双引号且无尾随逗号。" },
+    { q: "支持多大的 JSON？", a: "几 MB 以内都没问题；超大文件建议用本地编辑器处理。" },
+  ]}
+>
+  <textarea class="t-textarea" id="jf-input" placeholder='粘贴 JSON，例如 {"name":"小吒","tools":["json","qrcode"]}'></textarea>
+  <div class="t-row" style="margin-top:.9rem">
+    <button class="t-btn" id="jf-format">格式化</button>
+    <button class="t-btn t-btn-ghost" id="jf-minify">压缩</button>
+    <button class="t-btn t-btn-ghost" id="jf-copy">复制结果</button>
+    <button class="t-btn t-btn-ghost" id="jf-clear">清空</button>
+  </div>
+  <div class="t-result" id="jf-result"></div>
+  <script is:inline>
+    (function () {
+      var input = document.getElementById("jf-input"), result = document.getElementById("jf-result");
+      function parse() {
+        var v = input.value.trim();
+        if (!v) { result.innerHTML = '<span class="t-error">请先粘贴 JSON 内容。</span>'; return null; }
+        try { return JSON.parse(v); }
+        catch (e) { result.innerHTML = '<span class="t-error">JSON 语法错误：' + e.message + "</span>"; return null; }
+      }
+      document.getElementById("jf-format").addEventListener("click", function () {
+        var obj = parse(); if (obj === null) return;
+        input.value = JSON.stringify(obj, null, 2);
+        result.innerHTML = "✅ JSON 合法，已格式化。";
+      });
+      document.getElementById("jf-minify").addEventListener("click", function () {
+        var obj = parse(); if (obj === null) return;
+        input.value = JSON.stringify(obj);
+        result.innerHTML = "✅ JSON 合法，已压缩为一行（" + input.value.length + " 字符）。";
+      });
+      document.getElementById("jf-copy").addEventListener("click", function () {
+        if (!input.value) return;
+        navigator.clipboard.writeText(input.value).then(function () { result.innerHTML = "已复制到剪贴板。"; });
+      });
+      document.getElementById("jf-clear").addEventListener("click", function () { input.value = ""; result.textContent = ""; });
+    })();
+  </script>
+</ToolLayout>

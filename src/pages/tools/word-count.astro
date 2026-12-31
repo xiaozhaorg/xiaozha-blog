@@ -1,0 +1,38 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="word-count"
+  title="字数统计在线免费工具"
+  description="在线免费字数统计：汉字数、英文单词、字符数、行数、段落数实时统计，写作文、论文、公众号必备，本地处理不上传。"
+  intro="作文够 800 字了吗？论文摘要超字数了吗？粘贴进来实时统计，汉字、单词、字符、段落一目了然。"
+  usage={["把文章粘贴或输入到文本框", "下方实时显示各项统计", "按需要增删内容，数字同步更新"]}
+  faq={[
+    { q: "汉字和字符有什么区别？", a: "汉字数只统计中文字符；总字符包含标点、空格、字母数字等全部字符。论文字数一般看总字符或汉字数，以学校要求为准。" },
+    { q: "英文单词怎么算？", a: "按空格和标点分隔的连续字母序列计为一个单词。" },
+    { q: "内容会保存吗？", a: "不会，统计在浏览器本地完成，关掉页面即清除。" },
+  ]}
+>
+  <textarea class="t-textarea" id="wc-input" style="min-height:220px" placeholder="在这里输入或粘贴要统计的文字…"></textarea>
+  <div class="t-result" id="wc-result" style="margin-top:.9rem"></div>
+  <script is:inline>
+    (function () {
+      var input = document.getElementById("wc-input"), result = document.getElementById("wc-result");
+      function count() {
+        var v = input.value;
+        var han = (v.match(/[\u4e00-\u9fa5]/g) || []).length;
+        var words = (v.match(/[A-Za-z]+(?:'[A-Za-z]+)?/g) || []).length;
+        var digits = (v.match(/[0-9]/g) || []).length;
+        var noSpace = v.replace(/\s/g, "").length;
+        var lines = v ? v.split(/\n/).length : 0;
+        var paras = v.trim() ? v.split(/\n\s*\n/).filter(function (s) { return s.trim(); }).length : 0;
+        result.innerHTML =
+          "汉字 <b>" + han + "</b> 个 · 英文单词 <b>" + words + "</b> 个 · 数字 <b>" + digits + "</b> 个<br>" +
+          "总字符（含空格）<b>" + v.length + "</b> · 不含空格 <b>" + noSpace + "</b><br>" +
+          "行数 <b>" + lines + "</b> · 段落 <b>" + paras + "</b>";
+      }
+      input.addEventListener("input", count);
+      count();
+    })();
+  </script>
+</ToolLayout>

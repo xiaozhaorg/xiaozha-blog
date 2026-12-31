@@ -1,0 +1,169 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import { SITE } from "@/config";
+import { TOOLS } from "@/data/tools";
+
+interface Props {
+  slug: string;
+  title: string;
+  description: string;
+  intro: string;
+  usage: string[];
+  faq: { q: string; a: string }[];
+}
+const { slug, title, description, intro, usage, faq } = Astro.props;
+const related = TOOLS.filter((t) => t.slug !== slug).slice(0, 4);
+const pageURL = new URL(`/tools/${slug}/`, SITE.url).toString();
+const ld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      name: title,
+      url: pageURL,
+      description,
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "Any",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "CNY" },
+      inLanguage: "zh-CN",
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faq.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
+  ],
+};
+---
+<Layout title={`${title} | ${SITE.title}`} description={description} altURL={null}>
+  <Header />
+  <div class="layout tool-layout">
+    <main>
+      <article class="tool-card">
+        <nav class="tool-crumb">
+          <a href="/">← 返回博客首页</a>
+          <span>/</span>
+          <a href="/tools/">在线工具</a>
+        </nav>
+        <h1 class="tool-title">{title}</h1>
+        <p class="tool-intro">{intro}</p>
+        <p class="tool-privacy">🔒 免费使用 · 浏览器本地处理，文件与内容不上传服务器</p>
+
+        <section class="tool-body">
+          <slot />
+        </section>
+
+        <section class="tool-section">
+          <h2>使用说明</h2>
+          <ol>
+            {usage.map((u) => <li>{u}</li>)}
+          </ol>
+        </section>
+
+        <section class="tool-section">
+          <h2>常见问题</h2>
+          {faq.map((f) => (
+            <div class="tool-faq">
+              <h3>{f.q}</h3>
+              <p>{f.a}</p>
+            </div>
+          ))}
+        </section>
+
+        <section class="tool-section">
+          <h2>相关工具</h2>
+          <div class="tool-related">
+            {related.map((t) => (
+              <a href={`/tools/${t.slug}/`} class="tool-related-item">
+                <span class="tool-related-icon">{t.icon}</span>
+                <span>
+                  <strong>{t.name}</strong>
+                  <small>{t.desc}</small>
+                </span>
+              </a>
+            ))}
+          </div>
+          <p class="tool-back"><a href="/tools/">查看全部在线工具 →</a> · <a href="/">返回小吒博客</a></p>
+        </section>
+      </article>
+    </main>
+  </div>
+  <Footer />
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} is:inline />
+</Layout>
+
+<style is:global>
+  .tool-layout { max-width: 900px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  .tool-card {
+    background: var(--color-card); border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg); padding: 2rem 2.25rem; box-shadow: var(--shadow-xs);
+  }
+  .tool-crumb { display: flex; gap: .5rem; font-size: .85rem; color: var(--color-text-muted); margin-bottom: 1rem; }
+  .tool-crumb a { color: var(--color-text-secondary); text-decoration: none; }
+  .tool-crumb a:hover { color: #FF6B1A; }
+  .tool-title { font-size: 1.6rem; font-weight: 800; margin: 0 0 .6rem; color: var(--color-text); }
+  .tool-intro { color: var(--color-text-secondary); line-height: 1.8; margin: 0 0 .5rem; }
+  .tool-privacy { color: #FF6B1A; font-size: .85rem; font-weight: 600; margin: 0 0 1.5rem; }
+  .tool-body {
+    background: var(--color-bg); border: 1px solid var(--color-border);
+    border-radius: var(--radius-md); padding: 1.25rem; margin-bottom: 1.75rem;
+  }
+  .tool-section { margin-bottom: 1.75rem; }
+  .tool-section h2 { font-size: 1.1rem; font-weight: 700; margin: 0 0 .75rem; color: var(--color-text);
+    border-left: 4px solid #FF6B1A; padding-left: .6rem; }
+  .tool-section ol { padding-left: 1.25rem; color: var(--color-text-secondary); line-height: 1.9; margin: 0; }
+  .tool-faq h3 { font-size: .98rem; margin: 1rem 0 .3rem; color: var(--color-text); }
+  .tool-faq p { color: var(--color-text-secondary); line-height: 1.8; margin: 0; font-size: .92rem; }
+  .tool-related { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .tool-related-item { display: flex; gap: .75rem; padding: .9rem 1rem; border: 1px solid var(--color-border);
+    border-radius: var(--radius-md); text-decoration: none; color: var(--color-text); background: var(--color-card); }
+  .tool-related-item:hover { border-color: #F5B921; }
+  .tool-related-icon { font-size: 1.4rem; }
+  .tool-related-item strong { display: block; margin-bottom: .2rem; }
+  .tool-related-item small { color: var(--color-text-muted); line-height: 1.5; display: block; }
+  .tool-back { margin-top: 1rem; font-size: .9rem; }
+  .tool-back a { color: #FF6B1A; text-decoration: none; }
+
+  /* 工具控件通用样式 */
+  .t-row { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-bottom: .9rem; }
+  .t-label { font-size: .9rem; color: var(--color-text-secondary); font-weight: 600; }
+  .t-input, .t-select, .t-textarea {
+    background: var(--color-card); color: var(--color-text);
+    border: 1px solid var(--color-border-strong); border-radius: var(--radius-sm);
+    padding: .55rem .7rem; font-size: .95rem; font-family: inherit;
+  }
+  .t-input { width: 160px; }
+  .t-textarea { width: 100%; min-height: 160px; line-height: 1.6; box-sizing: border-box; resize: vertical; }
+  .t-btn {
+    background: #FF6B1A; color: #FFF8EE; border: none; border-radius: var(--radius-full);
+    padding: .55rem 1.4rem; font-size: .95rem; font-weight: 700; cursor: pointer;
+  }
+  .t-btn:hover { background: #e85a10; }
+  .t-btn:disabled { opacity: .5; cursor: not-allowed; }
+  .t-btn-ghost { background: var(--color-card); color: var(--color-text); border: 1px solid var(--color-border-strong); }
+  .t-btn-ghost:hover { border-color: #F5B921; background: var(--color-card); }
+  .t-drop {
+    border: 2px dashed var(--color-border-strong); border-radius: var(--radius-md);
+    padding: 2rem 1rem; text-align: center; color: var(--color-text-muted); cursor: pointer; margin-bottom: .9rem;
+  }
+  .t-drop:hover, .t-drop.over { border-color: #FF6B1A; color: #FF6B1A; }
+  .t-result { background: var(--color-card); border: 1px solid var(--color-border);
+    border-radius: var(--radius-md); padding: 1rem 1.25rem; line-height: 1.9; color: var(--color-text); }
+  .t-result:empty { display: none; }
+  .t-result b { color: #FF6B1A; }
+  .t-error { color: #d93025; }
+  .t-preview { max-width: 100%; max-height: 320px; border-radius: var(--radius-md); margin: .5rem 0; }
+  .t-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  .t-table th, .t-table td { border-bottom: 1px solid var(--color-border); padding: .45rem .6rem; text-align: right; }
+  .t-table th:first-child, .t-table td:first-child { text-align: left; }
+  @media (max-width: 640px) {
+    .tool-card { padding: 1.25rem 1rem; }
+    .tool-related { grid-template-columns: 1fr; }
+    .t-input { width: 130px; }
+  }
+</style>

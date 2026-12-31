@@ -1,0 +1,66 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="image-convert"
+  title="图片格式转换在线免费工具"
+  description="在线免费图片格式转换：PNG 转 JPG、JPG 转 PNG、WebP 互转，浏览器本地转换不上传，转换后直接下载。"
+  intro="报名系统只收 JPG、网站只认 WebP、截图是 PNG 用不了？拖进来选目标格式，一键转换下载。"
+  usage={["点击或拖拽图片到虚线框", "选择目标格式（JPG / PNG / WebP）", "点「开始转换」预览效果", "点「下载转换图」保存"]}
+  faq={[
+    { q: "支持哪些格式互转？", a: "输入支持浏览器能打开的 JPG、PNG、WebP、GIF（取第一帧）、BMP 等；输出支持 JPG、PNG、WebP。" },
+    { q: "透明背景转 JPG 会怎样？", a: "JPG 不支持透明，透明区域会自动填成白色。需要保留透明请输出 PNG 或 WebP。" },
+    { q: "文件会上传吗？", a: "不会，转换在浏览器本地完成。" },
+  ]}
+>
+  <div class="t-drop" id="iv-drop">点击选择图片，或把图片拖到这里<input type="file" id="iv-file" accept="image/*" hidden /></div>
+  <div class="t-row">
+    <label class="t-label">目标格式</label>
+    <select class="t-select" id="iv-format">
+      <option value="image/jpeg">JPG</option>
+      <option value="image/png">PNG</option>
+      <option value="image/webp">WebP</option>
+    </select>
+    <button class="t-btn" id="iv-go" disabled>开始转换</button>
+    <a class="t-btn t-btn-ghost" id="iv-dl" style="display:none;text-decoration:none">下载转换图</a>
+  </div>
+  <img class="t-preview" id="iv-preview" alt="转换预览" style="display:none" />
+  <div class="t-result" id="iv-result"></div>
+  <script is:inline>
+    (function () {
+      var drop = document.getElementById("iv-drop"), file = document.getElementById("iv-file");
+      var go = document.getElementById("iv-go"), dl = document.getElementById("iv-dl");
+      var result = document.getElementById("iv-result"), preview = document.getElementById("iv-preview");
+      var current = null;
+      drop.addEventListener("click", function () { file.click(); });
+      drop.addEventListener("dragover", function (e) { e.preventDefault(); drop.classList.add("over"); });
+      drop.addEventListener("dragleave", function () { drop.classList.remove("over"); });
+      drop.addEventListener("drop", function (e) { e.preventDefault(); drop.classList.remove("over"); if (e.dataTransfer.files[0]) setFile(e.dataTransfer.files[0]); });
+      file.addEventListener("change", function () { if (file.files[0]) setFile(file.files[0]); });
+      function setFile(f) { current = f; go.disabled = false; drop.textContent = "已选择：" + f.name + "，点击可更换"; result.textContent = ""; }
+      go.addEventListener("click", function () {
+        if (!current) return;
+        var img = new Image();
+        img.onload = function () {
+          var canvas = document.createElement("canvas");
+          canvas.width = img.width; canvas.height = img.height;
+          var ctx = canvas.getContext("2d");
+          var type = document.getElementById("iv-format").value;
+          if (type === "image/jpeg") { ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, canvas.width, canvas.height); }
+          ctx.drawImage(img, 0, 0);
+          canvas.toBlob(function (blob) {
+            if (!blob) { result.innerHTML = '<span class="t-error">转换失败，请换一张图片试试。</span>'; return; }
+            var url = URL.createObjectURL(blob);
+            preview.src = url; preview.style.display = "block";
+            var ext = type === "image/png" ? "png" : type === "image/webp" ? "webp" : "jpg";
+            dl.href = url; dl.download = current.name.replace(/\.[^.]+$/, "") + "." + ext; dl.style.display = "inline-block";
+            result.innerHTML = "转换完成：<b>" + ext.toUpperCase() + "</b>，尺寸 " + canvas.width + "×" + canvas.height + "，大小 <b>" + Math.max(1, Math.round(blob.size / 1024)) + " KB</b>";
+            URL.revokeObjectURL(img.src);
+          }, type, 0.92);
+        };
+        img.onerror = function () { result.innerHTML = '<span class="t-error">图片读取失败，请确认是图片文件。</span>'; };
+        img.src = URL.createObjectURL(current);
+      });
+    })();
+  </script>
+</ToolLayout>

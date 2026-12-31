@@ -1,0 +1,62 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="mortgage"
+  title="房贷计算器在线免费工具"
+  description="在线免费房贷计算器：等额本息与等额本金月供、总利息、还款总额一键算清，买房贷款先算再签。"
+  intro="贷款 100 万 30 年每月还多少？等额本息和等额本金差多少利息？输入金额、年限、利率，一键算清。"
+  usage={["填写贷款金额（万元）、年限和年利率", "选择还款方式：等额本息（月供固定）或等额本金（前期多后期少）", "点「计算」查看月供与总利息"]}
+  faq={[
+    { q: "等额本息和等额本金哪个好？", a: "等额本金总利息更少，但前期月供压力大；等额本息月供固定、好规划。收入稳定且打算提前还款，选等额本息也无妨。" },
+    { q: "利率填多少？", a: "填银行批复的实际年利率。商贷参考 LPR 加减点，公积金贷款利率更低，以合同为准。" },
+    { q: "提前还款划算吗？", a: "等额本息前期还的大多是利息，越早提前还省得越多；具体看银行是否有违约金。" },
+  ]}
+>
+  <div class="t-row">
+    <label class="t-label">贷款金额（万元）</label>
+    <input class="t-input" type="number" id="mg-amount" value="100" min="1" />
+    <label class="t-label">年限</label>
+    <select class="t-select" id="mg-years">
+      <option>5</option><option>10</option><option>15</option><option>20</option><option>25</option><option selected>30</option>
+    </select>
+    <label class="t-label">年利率（%）</label>
+    <input class="t-input" type="number" id="mg-rate" value="3.1" step="0.01" min="0" />
+  </div>
+  <div class="t-row">
+    <label class="t-label">还款方式</label>
+    <select class="t-select" id="mg-type">
+      <option value="annuity">等额本息</option>
+      <option value="principal">等额本金</option>
+    </select>
+    <button class="t-btn" id="mg-go">计算</button>
+  </div>
+  <div class="t-result" id="mg-result"></div>
+  <script is:inline>
+    (function () {
+      function calc() {
+        var principal = (parseFloat(document.getElementById("mg-amount").value) || 0) * 10000;
+        var months = parseInt(document.getElementById("mg-years").value, 10) * 12;
+        var r = (parseFloat(document.getElementById("mg-rate").value) || 0) / 100 / 12;
+        var type = document.getElementById("mg-type").value;
+        var el = document.getElementById("mg-result");
+        if (principal <= 0 || months <= 0) { el.innerHTML = '<span class="t-error">请填写正确的贷款金额和年限。</span>'; return; }
+        var fmt = function (n) { return n.toLocaleString("zh-CN", { maximumFractionDigits: 2 }); };
+        if (type === "annuity") {
+          var m = r === 0 ? principal / months : principal * r * Math.pow(1 + r, months) / (Math.pow(1 + r, months) - 1);
+          var total = m * months;
+          el.innerHTML = "每月月供 <b>" + fmt(m) + " 元</b>（固定不变）<br>还款总额 <b>" + fmt(total) + " 元</b>，其中利息 <b>" + fmt(total - principal) + " 元</b>";
+        } else {
+          var base = principal / months;
+          var first = base + principal * r;
+          var last = base + base * r;
+          var decrease = base * r;
+          var totalInterest = (principal * r + base * r) / 2 * months;
+          el.innerHTML = "首月月供 <b>" + fmt(first) + " 元</b>，每月递减约 " + fmt(decrease) + " 元，末月月供 <b>" + fmt(last) + " 元</b><br>还款总额 <b>" + fmt(principal + totalInterest) + " 元</b>，其中利息 <b>" + fmt(totalInterest) + " 元</b>";
+        }
+      }
+      document.getElementById("mg-go").addEventListener("click", calc);
+      calc();
+    })();
+  </script>
+</ToolLayout>

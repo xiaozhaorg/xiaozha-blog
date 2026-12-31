@@ -1,0 +1,56 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import { SITE } from "@/config";
+import { TOOLS } from "@/data/tools";
+---
+<Layout
+  title={`免费在线工具大全 | ${SITE.title}`}
+  description="小吒博客免费在线工具大全：图片压缩、图片格式转换、PDF合并、二维码生成、JSON格式化、字数统计、工资个税计算、房贷计算器、密码生成器、Base64编解码。全部浏览器本地处理，不上传服务器。"
+  altURL={null}
+>
+  <Header />
+  <div class="tools-wrap">
+    <nav class="tools-crumb"><a href="/">← 返回博客首页</a></nav>
+    <h1 class="tools-title">🧰 免费在线工具</h1>
+    <p class="tools-intro">
+      全部工具免费使用，在浏览器本地运行，文件和内容不上传服务器，关掉页面即清除。
+      收藏本页，日常办公、开发、理财计算随手打开就能用。
+    </p>
+    <div class="tools-grid">
+      {TOOLS.map((t) => (
+        <a href={`/tools/${t.slug}/`} class="tools-item">
+          <span class="tools-icon">{t.icon}</span>
+          <strong>{t.name}</strong>
+          <small>{t.desc}</small>
+        </a>
+      ))}
+    </div>
+    <p class="tools-note">
+      想要更多效率资源？看看 <a href="/">小吒博客</a> 的工具推荐文章，或到模板站下载职场模板。
+    </p>
+  </div>
+  <Footer />
+</Layout>
+
+<style>
+  .tools-wrap { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  .tools-crumb { font-size: .85rem; margin-bottom: 1rem; }
+  .tools-crumb a { color: var(--color-text-secondary); text-decoration: none; }
+  .tools-crumb a:hover { color: #FF6B1A; }
+  .tools-title { font-size: 1.7rem; font-weight: 800; margin: 0 0 .6rem; color: var(--color-text); }
+  .tools-intro { color: var(--color-text-secondary); line-height: 1.8; margin: 0 0 1.5rem; }
+  .tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+  .tools-item {
+    display: block; background: var(--color-card); border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg); padding: 1.25rem; text-decoration: none; color: var(--color-text);
+    box-shadow: var(--shadow-xs); transition: border-color .2s, transform .2s;
+  }
+  .tools-item:hover { border-color: #FF6B1A; transform: translateY(-2px); }
+  .tools-icon { font-size: 1.8rem; display: block; margin-bottom: .5rem; }
+  .tools-item strong { display: block; font-size: 1.05rem; margin-bottom: .35rem; }
+  .tools-item small { color: var(--color-text-muted); line-height: 1.6; }
+  .tools-note { margin-top: 1.75rem; color: var(--color-text-secondary); }
+  .tools-note a { color: #FF6B1A; text-decoration: none; }
+</style>

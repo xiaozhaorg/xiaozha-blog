@@ -18,6 +18,7 @@ const zh = {
   nav_home: "首页",
   nav_tags: "标签",
   nav_archive: "归档",
+  nav_tools: "在线工具",
   nav_about: "关于",
 
   // Home
@@ -102,6 +103,7 @@ const en = {
   nav_home: "Home",
   nav_tags: "Tags",
   nav_archive: "Archive",
+  nav_tools: "Tools",
   nav_about: "About",
 
   // Home

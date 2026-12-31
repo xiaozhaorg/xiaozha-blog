@@ -1,0 +1,72 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="salary-tax"
+  title="工资个税计算器在线免费工具"
+  description="在线免费工资个税计算器：输入税前工资、五险一金、专项附加扣除，算出个人所得税与税后到手工资，累计预扣法。"
+  intro="发工资前先算清楚：税前多少、扣多少个税、到手多少。按现行累计预扣法计算，含专项附加扣除。"
+  usage={["填写税前月工资", "填写每月五险一金个人缴纳部分（不知道可按工资的约 22% 估算）", "填写专项附加扣除（房租/房贷/子女教育等合计，没有填 0）", "选择当前月份，点「计算」看税后工资"]}
+  faq={[
+    { q: "个税是怎么算的？", a: "按累计预扣法：累计应纳税所得额 =（税前工资−五险一金−专项附加−5000 起征点）× 月份，再套用 3%~45% 七级累进税率，减去之前月份已缴税额。本工具假设每月工资相同估算。" },
+    { q: "五险一金填多少？", a: "填工资条上个人缴纳合计（养老+医疗+失业+公积金）。各地比例不同，一般约为税前工资的 20%~23%。" },
+    { q: "算出来和工资条差一点？", a: "年终奖、加班费、工资变动都会影响累计额，本工具为同薪估算，结果仅供参考，以单位代扣和个税 APP 汇算为准。" },
+  ]}
+>
+  <div class="t-row">
+    <label class="t-label">税前月工资（元）</label>
+    <input class="t-input" type="number" id="st-salary" value="15000" min="0" />
+    <label class="t-label">五险一金（元/月）</label>
+    <input class="t-input" type="number" id="st-insurance" value="3300" min="0" />
+  </div>
+  <div class="t-row">
+    <label class="t-label">专项附加扣除（元/月）</label>
+    <input class="t-input" type="number" id="st-deduct" value="1500" min="0" />
+    <label class="t-label">当前月份</label>
+    <select class="t-select" id="st-month">
+      <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+      <option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option selected>12</option>
+    </select>
+    <button class="t-btn" id="st-go">计算</button>
+  </div>
+  <div class="t-result" id="st-result"></div>
+  <script is:inline>
+    (function () {
+      // 年度综合所得税率表：[上限, 税率, 速算扣除数]
+      var brackets = [
+        [36000, 0.03, 0], [144000, 0.10, 2520], [300000, 0.20, 16920],
+        [420000, 0.25, 31920], [660000, 0.30, 52920], [960000, 0.35, 85920],
+        [Infinity, 0.45, 181920]
+      ];
+      function taxOf(taxable) {
+        if (taxable <= 0) return 0;
+        for (var i = 0; i < brackets.length; i++) {
+          if (taxable <= brackets[i][0]) return taxable * brackets[i][1] - brackets[i][2];
+        }
+        return 0;
+      }
+      function rateOf(taxable) {
+        for (var i = 0; i < brackets.length; i++) if (taxable <= brackets[i][0]) return brackets[i][1] * 100 + "%";
+        return "45%";
+      }
+      function calc() {
+        var salary = parseFloat(document.getElementById("st-salary").value) || 0;
+        var insurance = parseFloat(document.getElementById("st-insurance").value) || 0;
+        var deduct = parseFloat(document.getElementById("st-deduct").value) || 0;
+        var month = parseInt(document.getElementById("st-month").value, 10);
+        var monthlyTaxable = salary - insurance - deduct - 5000;
+        var cumTaxable = monthlyTaxable * month;
+        var cumTax = taxOf(cumTaxable);
+        var prevTax = taxOf(monthlyTaxable * (month - 1));
+        var tax = Math.max(0, cumTax - prevTax);
+        var net = salary - insurance - tax;
+        document.getElementById("st-result").innerHTML =
+          month + " 月应缴个税 <b>" + tax.toFixed(2) + " 元</b>（当前适用税率 " + rateOf(cumTaxable) + "）<br>" +
+          "税后到手工资 <b>" + net.toFixed(2) + " 元</b><br>" +
+          "全年累计应纳税所得额 " + Math.max(0, cumTaxable).toFixed(0) + " 元，全年累计个税约 " + cumTax.toFixed(2) + " 元";
+      }
+      document.getElementById("st-go").addEventListener("click", calc);
+      calc();
+    })();
+  </script>
+</ToolLayout>

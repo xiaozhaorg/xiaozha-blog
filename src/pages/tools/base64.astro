@@ -1,0 +1,65 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="base64"
+  title="Base64编解码在线免费工具"
+  description="在线免费 Base64 编码与解码工具，支持中文 UTF-8 文本与文件转 Base64，浏览器本地处理不上传。"
+  intro="接口调试、图片内嵌、配置传参经常用到 Base64。文本粘贴即编解码，中文不乱码，还能把文件转成 Base64 字符串。"
+  usage={["在文本框输入原文，点「编码」得到 Base64", "粘贴 Base64 字符串，点「解码」还原原文", "或选择文件，一键转成 Base64（适合小图片内嵌）", "点「复制结果」拿走"]}
+  faq={[
+    { q: "Base64 是加密吗？", a: "不是。Base64 只是编码，任何人都能解码，不能用来保护密码等敏感信息。" },
+    { q: "中文编码会乱码吗？", a: "本工具按 UTF-8 编解码，中文、emoji 都能正确还原。" },
+    { q: "文件转 Base64 有什么用？", a: "把小图片转成 data:image/png;base64,… 直接写进 HTML/CSS，省一次图片请求；大文件不建议，体积会膨胀约 33%。" },
+  ]}
+>
+  <textarea class="t-textarea" id="b6-input" placeholder="输入要编码的文本，或粘贴要解码的 Base64 字符串"></textarea>
+  <div class="t-row" style="margin-top:.9rem">
+    <button class="t-btn" id="b6-encode">编码</button>
+    <button class="t-btn t-btn-ghost" id="b6-decode">解码</button>
+    <button class="t-btn t-btn-ghost" id="b6-copy">复制结果</button>
+    <label class="t-label">文件转 Base64</label>
+    <input type="file" id="b6-file" />
+  </div>
+  <div class="t-result" id="b6-result"></div>
+  <script is:inline>
+    (function () {
+      var input = document.getElementById("b6-input"), result = document.getElementById("b6-result");
+      document.getElementById("b6-encode").addEventListener("click", function () {
+        if (!input.value) { result.innerHTML = '<span class="t-error">请先输入文本。</span>'; return; }
+        var bytes = new TextEncoder().encode(input.value);
+        var bin = "";
+        bytes.forEach(function (b) { bin += String.fromCharCode(b); });
+        input.value = btoa(bin);
+        result.innerHTML = "✅ 编码完成（" + input.value.length + " 字符）。";
+      });
+      document.getElementById("b6-decode").addEventListener("click", function () {
+        var v = input.value.trim();
+        if (!v) { result.innerHTML = '<span class="t-error">请先粘贴 Base64 字符串。</span>'; return; }
+        try {
+          var bin = atob(v.replace(/\s/g, ""));
+          var bytes = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+          input.value = new TextDecoder().decode(bytes);
+          result.innerHTML = "✅ 解码完成。";
+        } catch (e) {
+          result.innerHTML = '<span class="t-error">解码失败：不是合法的 Base64 字符串。</span>';
+        }
+      });
+      document.getElementById("b6-copy").addEventListener("click", function () {
+        if (input.value) navigator.clipboard.writeText(input.value).then(function () { result.innerHTML = "已复制到剪贴板。"; });
+      });
+      document.getElementById("b6-file").addEventListener("change", function (e) {
+        var f = e.target.files[0];
+        if (!f) return;
+        if (f.size > 2 * 1024 * 1024) { result.innerHTML = '<span class="t-error">文件超过 2MB，Base64 后体积过大，不建议内嵌。</span>'; return; }
+        var reader = new FileReader();
+        reader.onload = function () {
+          input.value = reader.result;
+          result.innerHTML = "✅ 文件已转 Base64（" + f.name + "），可直接复制使用。";
+        };
+        reader.readAsDataURL(f);
+      });
+    })();
+  </script>
+</ToolLayout>

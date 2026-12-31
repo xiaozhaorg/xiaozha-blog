@@ -1,0 +1,56 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="qrcode"
+  title="二维码生成器在线免费工具"
+  description="在线免费生成二维码：网址、文本一键生成二维码图片，可自定义尺寸与颜色，下载 PNG，本地生成不上传。"
+  intro="把网址、文字、联系方式变成二维码，贴海报、发名片、放文档里都行。输入内容实时生成，下载 PNG 直接用。"
+  usage={["在输入框填写网址或文本内容", "按需调整尺寸和颜色", "二维码实时生成，检查扫码是否正确", "点「下载 PNG」保存图片"]}
+  faq={[
+    { q: "生成的二维码会过期吗？", a: "不会。二维码里直接编码了你的内容（静态码），永久有效，不依赖任何服务器。" },
+    { q: "内容太长扫不出来怎么办？", a: "内容越长二维码越密。网址建议先用短链接，文本控制在 200 字以内，并适当调大尺寸。" },
+    { q: "可以生成 WiFi 二维码吗？", a: "可以，内容填 WIFI:T:WPA;S:你的WiFi名;P:密码;; 扫码即可连网。" },
+  ]}
+>
+  <div class="t-row">
+    <textarea class="t-textarea" id="qr-text" style="min-height:80px" placeholder="输入网址或文本，例如 https://xiaozha.org">https://xiaozha.org</textarea>
+  </div>
+  <div class="t-row">
+    <label class="t-label">尺寸</label>
+    <select class="t-select" id="qr-size">
+      <option value="256">256px</option>
+      <option value="512" selected>512px</option>
+      <option value="1024">1024px</option>
+    </select>
+    <label class="t-label">颜色</label>
+    <input type="color" id="qr-color" value="#1A1A2E" />
+    <button class="t-btn" id="qr-go">生成二维码</button>
+    <a class="t-btn t-btn-ghost" id="qr-dl" style="display:none;text-decoration:none">下载 PNG</a>
+  </div>
+  <canvas id="qr-canvas" width="512" height="512" style="max-width:280px;width:100%;border:1px solid var(--color-border);border-radius:10px;background:#fff"></canvas>
+  <div class="t-result" id="qr-result" style="margin-top:.9rem"></div>
+  <script is:inline src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+  <script is:inline>
+    (function () {
+      var text = document.getElementById("qr-text"), size = document.getElementById("qr-size");
+      var color = document.getElementById("qr-color"), canvas = document.getElementById("qr-canvas");
+      var dl = document.getElementById("qr-dl"), result = document.getElementById("qr-result");
+      function gen() {
+        var val = text.value.trim();
+        if (!val) { result.innerHTML = '<span class="t-error">请先输入内容。</span>'; return; }
+        if (typeof QRCode === "undefined") { result.innerHTML = '<span class="t-error">二维码库加载失败，请检查网络后刷新。</span>'; return; }
+        QRCode.toCanvas(canvas, val, { width: parseInt(size.value, 10), margin: 2, color: { dark: color.value, light: "#ffffff" } }, function (err) {
+          if (err) { result.innerHTML = '<span class="t-error">生成失败：内容可能太长，请缩短后重试。</span>'; dl.style.display = "none"; return; }
+          dl.href = canvas.toDataURL("image/png"); dl.download = "qrcode.png"; dl.style.display = "inline-block";
+          result.innerHTML = "生成成功，尺寸 <b>" + size.value + "px</b>，用手机扫一下确认无误再下载。";
+        });
+      }
+      document.getElementById("qr-go").addEventListener("click", gen);
+      text.addEventListener("input", gen);
+      size.addEventListener("change", gen);
+      color.addEventListener("input", gen);
+      gen();
+    })();
+  </script>
+</ToolLayout>

@@ -1,0 +1,63 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="pdf-merge"
+  title="PDF合并在线免费工具"
+  description="在线免费合并 PDF：多个 PDF 文件合并成一个，按选择顺序拼接，浏览器本地合并不上传，合并后直接下载。"
+  intro="发票、合同、扫描件好几个 PDF 要合成一个发出去？按顺序选好文件，一键合并下载，文件不上传服务器。"
+  usage={["点击虚线框，一次选择多个 PDF（按选择顺序合并）", "确认文件列表和顺序无误", "点「合并 PDF」等待处理", "点「下载合并文件」保存"]}
+  faq={[
+    { q: "PDF 文件会上传吗？", a: "不会。合并在浏览器本地完成（pdf-lib 库），文件不离开你的设备，适合合同、证件等敏感文件。" },
+    { q: "合并顺序怎么定？", a: "按你在文件选择框里选中的顺序合并；选错了重新选择即可。" },
+    { q: "加密的 PDF 能合并吗？", a: "有打开密码的 PDF 无法直接合并，请先用阅读器另存为无密码版本再合并。" },
+  ]}
+>
+  <div class="t-drop" id="pm-drop">点击选择多个 PDF 文件<input type="file" id="pm-file" accept="application/pdf" multiple hidden /></div>
+  <div class="t-result" id="pm-list"></div>
+  <div class="t-row" style="margin-top:.9rem">
+    <button class="t-btn" id="pm-go" disabled>合并 PDF</button>
+    <a class="t-btn t-btn-ghost" id="pm-dl" style="display:none;text-decoration:none">下载合并文件</a>
+  </div>
+  <div class="t-result" id="pm-result"></div>
+  <script is:inline src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script is:inline>
+    (function () {
+      var drop = document.getElementById("pm-drop"), file = document.getElementById("pm-file");
+      var go = document.getElementById("pm-go"), dl = document.getElementById("pm-dl");
+      var list = document.getElementById("pm-list"), result = document.getElementById("pm-result");
+      var files = [];
+      drop.addEventListener("click", function () { file.click(); });
+      file.addEventListener("change", function () {
+        files = Array.prototype.slice.call(file.files);
+        go.disabled = files.length < 2;
+        list.innerHTML = files.length
+          ? files.map(function (f, i) { return (i + 1) + ". " + f.name + "（" + Math.max(1, Math.round(f.size / 1024)) + " KB）"; }).join("<br>")
+          : "";
+        result.textContent = files.length === 1 ? "只选了 1 个文件，请至少选择 2 个 PDF。" : "";
+      });
+      go.addEventListener("click", function () {
+        if (typeof PDFLib === "undefined") { result.innerHTML = '<span class="t-error">合并库加载失败，请检查网络后刷新页面。</span>'; return; }
+        go.disabled = true; result.textContent = "正在合并，请稍候…";
+        (async function () {
+          try {
+            var merged = await PDFLib.PDFDocument.create();
+            for (var i = 0; i < files.length; i++) {
+              var bytes = await files[i].arrayBuffer();
+              var doc = await PDFLib.PDFDocument.load(bytes);
+              var pages = await merged.copyPages(doc, doc.getPageIndices());
+              pages.forEach(function (p) { merged.addPage(p); });
+            }
+            var out = await merged.save();
+            var url = URL.createObjectURL(new Blob([out], { type: "application/pdf" }));
+            dl.href = url; dl.download = "merged.pdf"; dl.style.display = "inline-block";
+            result.innerHTML = "合并完成：共 <b>" + files.length + "</b> 个文件、<b>" + merged.getPageCount() + "</b> 页，大小 <b>" + Math.max(1, Math.round(out.length / 1024)) + " KB</b>";
+          } catch (e) {
+            result.innerHTML = '<span class="t-error">合并失败：文件可能已加密或损坏，请检查后重试。</span>';
+          }
+          go.disabled = false;
+        })();
+      });
+    })();
+  </script>
+</ToolLayout>
