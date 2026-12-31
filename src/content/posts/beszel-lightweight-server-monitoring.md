@@ -1,7 +1,7 @@
 ---
-title: "手里几台小服务器，监控非得上 Prometheus 全家桶？Beszel 一个面板全看完"
+title: "Beszel 服务器监控：一个面板看全部"
 pubDatetime: "2026-12-31T03:30:00.000Z"
-description: "Beszel 是开源的轻量服务器监控：一个 Hub 面板加每台机器一个小 Agent，就能看 CPU、内存、磁盘、网络和每个 Docker 容器的历史曲线，还能设阈值告警。不用配 Prometheus，不用写 PromQL，Docker 一条命令起。"
+description: "Beszel 轻量开源服务器监控，几台小服务器的 CPU 内存硬盘一个面板看完，不用上 Prometheus 全家桶。"
 author: 小吒
 tags:
   - 开源工具

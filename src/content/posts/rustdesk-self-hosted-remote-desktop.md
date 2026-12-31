@@ -1,7 +1,7 @@
 ---
-title: "帮爸妈修电脑不用再装一堆远程软件？RustDesk 开源免费，服务器还能自己搭"
+title: "RustDesk 免费远程桌面：可自建服务器"
 pubDatetime: "2026-12-31T02:00:00.000Z"
-description: "RustDesk 是开源的远程桌面工具，定位就是 TeamViewer 的平替：开箱即用不用注册账号，文件传输、剪贴板同步都有；不放心公共中继的，还能用 Docker 自建 ID 和中继服务器，连接全程走自己的机器。"
+description: "RustDesk 开源免费远程桌面，帮爸妈修电脑不用装一堆软件，中继服务器还能自己搭，数据不经第三方。"
 author: 小吒
 tags:
   - 开源工具

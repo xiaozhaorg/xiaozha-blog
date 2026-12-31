@@ -1,7 +1,7 @@
 ---
-title: "合同发票别再上传在线 PDF 网站了，Stirling PDF 把工具箱搬回自己服务器"
+title: "Stirling PDF 自托管工具箱：文件不外传"
 pubDatetime: "2026-12-30T01:00:00.000Z"
-description: "合并、拆分、压缩、OCR、涂抹敏感信息——PDF 的活儿不大，却总要把文件传给陌生网站。Stirling PDF 是开源的 PDF 平台，50 多个工具跑在自己的机器上，文件不出门，还能用流水线和 API 把重复操作自动化。"
+description: "Stirling PDF 开源自托管 PDF 工具箱，合并拆分转换 OCR 都在自己服务器上做，合同发票不用上传在线网站。"
 author: 小吒
 tags:
   - 开源工具

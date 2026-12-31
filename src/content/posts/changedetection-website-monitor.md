@@ -1,7 +1,7 @@
 ---
-title: "网页一有变化就通知你：changedetection.io 自托管监控"
+title: "changedetection.io：网页变化自动通知"
 pubDatetime: "2026-12-30T06:05:00.000Z"
-description: "盯价格、盯补货、盯公告页，靠手动刷新太蠢。changedetection.io 是免费开源的网页变化监控工具：定时抓取页面、和上次快照做 diff，一有变化就通过邮件、Telegram、Webhook 等渠道通知你，还能只盯页面里的某个元素。"
+description: "changedetection.io 开源自托管网页监控，价格补货页面更新一有变化就通知你，支持 CSS/XPath 只盯局部。"
 author: 小吒
 tags:
   - 开源工具

@@ -1,5 +1,5 @@
 ---
-title: "Bookmarks Piling Up and Impossible to Find? Karakeep Self-Hosts Them With AI Tagging"
+title: "Karakeep Self-Hosted Bookmarks With AI Tagging"
 pubDatetime: "2026-12-29T00:35:00.000Z"
 description: "Hundreds of bookmarks nested in folders, and when you actually need that one article you only remember roughly what it said. Karakeep is an open-source, self-hosted bookmark and read-it-later app: save links, notes, images and PDFs, let AI tag and summarize them, and search the full text — even words inside images — with your data on your own server."
 author: 小吒

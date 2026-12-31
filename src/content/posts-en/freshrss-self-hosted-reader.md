@@ -1,5 +1,5 @@
 ---
-title: "Opening Every Blog You Follow Just to Check for Updates? FreshRSS Collects Them on Your Own Server"
+title: "FreshRSS: Self-Host Your RSS Reader"
 pubDatetime: "2026-12-29T03:00:00.000Z"
 description: "The blogs, podcasts and news sites you follow are scattered across a dozen bookmarks, and you only find out about updates by opening each one. FreshRSS is an open-source, self-hosted RSS reader: run it on your own server or NAS, gather every subscription in one place, and sync read state between phone and computer without handing your reading habits to a third party."
 author: 小吒

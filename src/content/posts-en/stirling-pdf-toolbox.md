@@ -1,5 +1,5 @@
 ---
-title: "Stop Uploading Contracts to Random PDF Sites: Stirling PDF Brings the Toolbox Home"
+title: "Stirling PDF: A Self-Hosted PDF Toolbox"
 pubDatetime: "2026-12-30T01:00:00.000Z"
 description: "Merging, splitting, compressing, OCR, redacting sensitive details — small PDF jobs that somehow always mean uploading files to a stranger's website. Stirling PDF is an open-source PDF platform with 50+ tools running on your own machine, plus pipelines and an API for repeat work."
 author: 小吒

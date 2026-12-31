@@ -1,7 +1,7 @@
 ---
-title: "手机传文件给电脑，还在用微信文件传输助手？LocalSend 点一下就到"
+title: "LocalSend：手机电脑互传文件，点一下就到"
 pubDatetime: "2026-12-28T04:40:00.000Z"
-description: "照片、视频、安装包从手机传到电脑，微信要压缩、数据线要找线、网盘要等上传。LocalSend 是开源版 AirDrop：同一 Wi-Fi 下点一下设备名就传，不注册、不上云，Windows、Mac、安卓、iPhone 全通。"
+description: "手机和电脑互传文件不用微信：LocalSend 开源免费，局域网直连点一下就到，Windows/Mac/安卓/iPhone 全平台。"
 author: 小吒
 tags:
   - 开源工具

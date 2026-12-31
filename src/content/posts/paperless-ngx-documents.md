@@ -1,7 +1,7 @@
 ---
-title: "发票合同堆成山，找的时候翻箱倒柜？Paperless-ngx 扫进来就能搜"
+title: "Paperless-ngx 文档归档：扫进来就能搜"
 pubDatetime: "2026-12-29T06:00:00.000Z"
-description: "保修卡、发票、合同、体检报告，平时用不上，真要找的时候翻遍抽屉。Paperless-ngx 是开源自托管的文档管理系统：扫描件扔进去自动 OCR、打标签、建索引，之后在浏览器里搜个关键词就能定位，文件存在自己的硬盘上。"
+description: "Paperless-ngx 开源自托管文档管理：发票合同扫描件 OCR 建索引，自动分类，全文搜索秒找到。"
 author: 小吒
 tags:
   - 开源工具

@@ -1,7 +1,7 @@
 ---
-title: "订阅的博客总要一个个打开看？FreshRSS 把它们收进你自己的服务器"
+title: "FreshRSS 自托管阅读器：订阅自己管"
 pubDatetime: "2026-12-29T03:00:00.000Z"
-description: "关注的博客、播客、资讯站散在十几个书签里，挨个打开才知道有没有更新。FreshRSS 是开源自托管 RSS 阅读器：装在自己的服务器或 NAS 上，所有订阅汇到一处，手机电脑同步已读状态，不用把阅读习惯交给第三方。"
+description: "FreshRSS 开源自托管 RSS 阅读器，把订阅的博客收进自己的服务器，没有算法推荐，手机 App 也能同步。"
 author: 小吒
 tags:
   - 开源工具

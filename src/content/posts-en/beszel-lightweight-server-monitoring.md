@@ -1,5 +1,5 @@
 ---
-title: "A Few Small Servers Shouldn't Need the Full Prometheus Stack: Beszel Watches Them All From One Panel"
+title: "Beszel: Lightweight Monitoring for Small Servers"
 pubDatetime: "2026-12-31T03:30:00.000Z"
 description: "Beszel is open-source, lightweight server monitoring: one hub panel plus a small agent per machine shows CPU, memory, disk, network, and per-container Docker history, with threshold alerts. No Prometheus setup, no PromQL — one Docker command and you're running."
 author: 小吒

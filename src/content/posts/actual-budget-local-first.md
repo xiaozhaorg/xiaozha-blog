@@ -1,7 +1,7 @@
 ---
-title: "记账软件非要你把工资流水交到云端？Actual Budget 把预算留在自己设备上"
+title: "Actual Budget 记账：预算留在自己设备"
 pubDatetime: "2026-12-30T13:55:00.000Z"
-description: "Actual Budget 是免费开源的信封预算法记账工具：只分配账户里已经有的钱，数据存在自己设备上、可离线用，多设备同步走你自己搭的服务器，还能开端到端加密。没有账号、没有订阅，桌面版装上就能开始。"
+description: "Actual Budget 开源信封预算法记账，数据留在自己设备上，可自托管同步，不用把工资流水交到云端。"
 author: 小吒
 tags:
   - 开源工具

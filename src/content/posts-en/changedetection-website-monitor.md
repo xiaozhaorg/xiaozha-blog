@@ -1,5 +1,5 @@
 ---
-title: "Get Pinged the Moment a Web Page Changes: changedetection.io, Self-Hosted"
+title: "changedetection.io: Get Notified When Pages Change"
 pubDatetime: "2026-12-30T06:05:00.000Z"
 description: "Watching for a price drop, a restock, or an announcement by manually refreshing is a losing game. changedetection.io is a free, open-source page-change monitor: it fetches pages on a schedule, diffs them against the last snapshot, and notifies you by email, Telegram, webhook and more — down to a single element on the page."
 author: 小吒

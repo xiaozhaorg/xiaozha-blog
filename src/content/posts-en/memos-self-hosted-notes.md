@@ -1,5 +1,5 @@
 ---
-title: "Ideas Buried in Your Chat Apps? Memos Gives Fragments a Timeline of Their Own"
+title: "Memos: A Self-Hosted Timeline for Quick Notes"
 pubDatetime: "2026-12-29T08:00:00.000Z"
 description: "Ideas, todos, links and reading notes sink fast in chat apps, yet a formal note feels like overkill for one sentence. Memos is an open-source, self-hosted note-taking app: open it, write Markdown, and everything lands on a personal timeline connected by tags — on your own server, with per-memo control over what stays private or gets shared."
 author: 小吒

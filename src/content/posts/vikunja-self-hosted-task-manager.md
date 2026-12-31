@@ -1,7 +1,7 @@
 ---
-title: "待办清单也要按月交租？Vikunja 把 Todoist 和 Trello 一起搬回自己服务器"
+title: "Vikunja 自托管任务管理：Todoist 平替"
 pubDatetime: "2026-12-31T06:05:00.000Z"
-description: "Vikunja 是开源自托管的待办与项目管理工具：同一批任务可以在列表、看板、甘特图、表格四种视图里切换，有子任务、提醒、重复任务和 CalDAV 同步，一个 Docker 容器就能跑，数据全在自己手里。"
+description: "Vikunja 开源自托管任务管理，列表看板甘特图四视图，Todoist 和 Trello 的免费平替，数据在自己服务器。"
 author: 小吒
 tags:
   - 开源工具
