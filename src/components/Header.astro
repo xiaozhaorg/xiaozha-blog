@@ -68,15 +68,15 @@ const altURL = resolveAltURL(currentPath, altLocale);
   <div class="header-inner">
     <a href={prefix || "/"} class="header-logo" aria-label={SITE.title}>
       <span class="logo-icon">
-        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="28" height="28">
-          <defs>
-            <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#4f6df5" />
-              <stop offset="100%" stop-color="#8b5cf6" />
-            </linearGradient>
-          </defs>
-          <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#logoGrad)" />
-          <path d="M10 12h12M10 16h8M10 20h12" stroke="#fff" stroke-width="2.2" stroke-linecap="round" />
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" width="28" height="28">
+          <rect width="64" height="64" rx="14" fill="#1A1A2E" />
+          <g transform="translate(32,33) scale(0.078)">
+            <ellipse cx="0" cy="10" rx="300" ry="105" fill="none" stroke="#F5B921" stroke-width="17" transform="rotate(-14)"/>
+            <path d="M-190 -130 L-40 110" stroke="#FF6B1A" stroke-width="54" stroke-linecap="round"/>
+            <path d="M-40 -130 L-190 110" stroke="#FFF8EE" stroke-width="54" stroke-linecap="round"/>
+            <path d="M55 -130 L215 -130 L70 110 L230 110" fill="none" stroke="#FF6B1A" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M268 -196 C 284 -168 300 -156 300 -132 C 300 -110 286 -96 268 -96 C 250 -96 236 -110 236 -132 C 236 -150 248 -162 256 -176 C 258 -162 264 -154 270 -150 C 266 -166 264 -182 268 -196 Z" fill="#F5B921"/>
+          </g>
         </svg>
       </span>
       <span class="logo-text">{isEn ? SITE.titleEn : SITE.title}</span>

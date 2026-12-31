@@ -57,7 +57,7 @@ const finalDesc = description ?? siteDesc;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const ogImage = image
   ? new URL(image, Astro.site)
-  : new URL("/og-default.jpg", Astro.site);
+  : new URL("/logo-512.png", Astro.site);
 // 默认 og 图的描述性 alt（社交分享时显示）
 const defaultOgAlt = isEn
   ? `${SITE.titleEn} — ${SITE.descriptionEn}`
@@ -85,7 +85,7 @@ const xDefaultURL = zhURL ?? canonicalURL.toString();
 const schemas: Record<string, unknown>[] = [];
 
 // 站点默认 logo URL（用于 JSON-LD publisher.logo）
-const siteLogo = new URL("/og-default.jpg", Astro.site).toString();
+const siteLogo = new URL("/logo-512.png", Astro.site).toString();
 
 // WebSite schema（所有页共享；站点搜索是 #q= 哈希触发，Google 不支持哈希 SearchAction，故不声明）
 schemas.push({
@@ -180,6 +180,7 @@ schemas.push({
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="generator" content={Astro.generator} />
 
     <!-- 资源提示：同域 /_astro 不加 preconnect；仅对真实访客会请求的第三方域做 DNS 预解析 -->

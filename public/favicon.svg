@@ -1,4 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="14" fill="#3b82f6" />
-  <text x="32" y="44" font-family="system-ui, sans-serif" font-size="36" font-weight="700" fill="#fff" text-anchor="middle">吒</text>
-</svg>
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#1A1A2E" />
+  <g transform="translate(32,33) scale(0.078)">
+    <ellipse cx="0" cy="10" rx="300" ry="105" fill="none" stroke="#F5B921" stroke-width="17" transform="rotate(-14)"/>
+    <path d="M-190 -130 L-40 110" stroke="#FF6B1A" stroke-width="54" stroke-linecap="round"/>
+    <path d="M-40 -130 L-190 110" stroke="#FFF8EE" stroke-width="54" stroke-linecap="round"/>
+    <path d="M55 -130 L215 -130 L70 110 L230 110" fill="none" stroke="#FF6B1A" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M268 -196 C 284 -168 300 -156 300 -132 C 300 -110 286 -96 268 -96 C 250 -96 236 -110 236 -132 C 236 -150 248 -162 256 -176 C 258 -162 264 -154 270 -150 C 266 -166 264 -182 268 -196 Z" fill="#F5B921"/>
+  </g>
+        </svg>
