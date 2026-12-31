@@ -1,5 +1,5 @@
 ---
-title: PDFCraft: Browser PDF Tools, No Uploads
+title: "PDFCraft: Browser PDF Tools, No Uploads"
 pubDatetime: "2026-12-20T15:00:00.000Z"
 description: "PDFCraft is a browser-based PDF toolkit using WebAssembly locally, so documents never leave your device. Docker self-hosting covered."
 author: 小吒

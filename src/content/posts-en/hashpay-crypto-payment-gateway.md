@@ -1,5 +1,5 @@
 ---
-title: HashPay: Open-Source USDT Payments, No Server
+title: "HashPay: Open-Source USDT Payments, No Server"
 pubDatetime: "2026-12-20T09:00:00.000Z"
 description: "HashPay is an open-source crypto payment gateway on Cloudflare Workers with multi-chain support and a REST API."
 author: 小吒

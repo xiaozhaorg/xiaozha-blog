@@ -1,7 +1,7 @@
 ---
 title: "Alibaba ESA Free CDN: Unlimited Traffic"
 pubDatetime: "2026-12-21T00:00:00.000Z"
-description: Alibaba Cloud ESA free tier: permanently free, unlimited traffic, CDN plus WAF and DDoS protection. Setup and comparisons.
+description: "Alibaba Cloud ESA free tier: permanently free, unlimited traffic, CDN plus WAF and DDoS protection. Setup and comparisons."
 author: 小吒
 tags:
   - CDN

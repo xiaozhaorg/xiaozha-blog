@@ -1,5 +1,5 @@
 ---
-title: IT-Tools: 86 Open-Source Dev Tools in One Box
+title: "IT-Tools: 86 Open-Source Dev Tools in One Box"
 pubDatetime: "2026-12-20T10:00:00.000Z"
 description: "IT-Tools packs 86 utilities for encoding, hashing, regex and JSON into one page. Use it online or self-host with Docker."
 author: 小吒

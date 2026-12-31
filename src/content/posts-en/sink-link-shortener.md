@@ -1,5 +1,5 @@
 ---
-title: Sink: Self-Hosted Short Links on Cloudflare
+title: "Sink: Self-Hosted Short Links on Cloudflare"
 pubDatetime: "2026-12-20T17:00:00.000Z"
 description: "Sink is an open-source link shortener running entirely on Cloudflare, with click analytics, custom slugs, passwords and QR codes."
 author: 小吒

@@ -1,5 +1,5 @@
 ---
-title: Bark: Self-Hosted Push Alerts for iPhone
+title: "Bark: Self-Hosted Push Alerts for iPhone"
 pubDatetime: "2026-12-20T13:00:00.000Z"
 description: "Bark covers iOS self-hosted push: install the app, run bark-server, send one POST, get alerts on your iPhone."
 author: 小吒

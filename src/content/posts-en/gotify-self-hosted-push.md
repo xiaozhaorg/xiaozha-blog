@@ -1,5 +1,5 @@
 ---
-title: Gotify: Self-Hosted Push Alerts to Your Phone
+title: "Gotify: Self-Hosted Push Alerts to Your Phone"
 pubDatetime: "2026-12-20T12:00:00.000Z"
 description: "Gotify is a self-hosted push service: install in a few commands, send alerts from any script with one curl call."
 author: 小吒

@@ -1,5 +1,5 @@
 ---
-title: NewsNow: All Trending Lists on One Clean Page
+title: "NewsNow: All Trending Lists on One Clean Page"
 pubDatetime: "2026-12-20T14:00:00.000Z"
 description: "NewsNow is an open-source aggregator pulling multiple platforms' trending lists into one clean page. Deploy on Cloudflare Pages, Vercel or Docker."
 author: 小吒

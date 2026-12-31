@@ -1,5 +1,5 @@
 ---
-title: NodeWarden: Bitwarden Server on Cloudflare
+title: "NodeWarden: Bitwarden Server on Cloudflare"
 pubDatetime: "2026-12-20T21:00:00.000Z"
 description: "NodeWarden is a Bitwarden-compatible server on Cloudflare Workers with TOTP, passkeys and offline PWA, free within the free tier."
 author: 小吒

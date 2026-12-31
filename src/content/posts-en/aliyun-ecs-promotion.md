@@ -1,5 +1,5 @@
 ---
-title: Aliyun ¥99/Year Server: Is It Worth It?
+title: "Aliyun ¥99/Year Server: Is It Worth It?"
 pubDatetime: "2026-12-20T22:05:00.000Z"
 description: "Aliyun ECS at ¥99/year: 2 cores, 2 GB, 3 Mbps unmetered, 40 GB ESSD, same-price renewal to 2029. Specs and rules explained."
 author: 小吒

@@ -1,5 +1,5 @@
 ---
-title: Inkstone: Self-Hosted Markdown Notes on Cloudflare
+title: "Inkstone: Self-Hosted Markdown Notes on Cloudflare"
 pubDatetime: "2026-12-20T16:00:00.000Z"
 description: "Inkstone is a self-hosted Markdown notebook on Cloudflare Workers with backlinks, full-text search and multi-device sync."
 author: 小吒

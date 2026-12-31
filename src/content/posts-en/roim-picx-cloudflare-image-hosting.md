@@ -1,5 +1,5 @@
 ---
-title: roim-picx: Free Image Hosting on Cloudflare
+title: "roim-picx: Free Image Hosting on Cloudflare"
 pubDatetime: "2026-12-20T18:00:00.000Z"
 description: "roim-picx is a free image host on Cloudflare Worker, R2, Pages and D1, with batch upload, albums, stats and expiry deletion."
 author: 小吒
