@@ -1,0 +1,183 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import RightSidebar from "@/components/RightSidebar.astro";
+import Footer from "@/components/Footer.astro";
+import { SITE } from "@/config";
+---
+<Layout
+  locale="en"
+  title={`Privacy Policy | ${SITE.titleEn}`}
+  description={`${SITE.titleEn} Privacy Policy: cookies, Google AdSense advertising, analytics, and affiliate link disclosure`}
+>
+  <Header locale="en" />
+  <div class="layout">
+    <main>
+      <article class="privacy-card">
+        <header class="privacy-header">
+          <h1 class="page-title">🔒 Privacy Policy</h1>
+          <p class="privacy-subtitle">Last updated: December 31, 2026</p>
+        </header>
+
+        <section class="privacy-section">
+          <p>
+            This policy explains how this site and third-party services collect and use information
+            when you visit {SITE.titleEn} (xiaozha.org). This is a personal tech blog; no account
+            registration is required, and we do not actively collect personal identifiers such as
+            your name or phone number.
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>📊 Information We Collect</h2>
+          <p>
+            This site is hosted on Cloudflare. Server logs record standard information such as IP
+            address, browser type, pages visited, and access times, used to keep the site secure
+            and stable. We use the following analytics services to understand traffic:
+          </p>
+          <ul class="privacy-list">
+            <li><strong>51.la</strong>: aggregate statistics on visits, referrers, and device types.</li>
+            <li><strong>Cloudflare Web Analytics</strong>: page view and performance metrics; it does not use cookies to track individuals.</li>
+          </ul>
+          <p>
+            This data is used only to understand which content is popular and to improve the site,
+            not to identify individual visitors.
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>🍪 Cookies</h2>
+          <p>
+            Cookies are small files stored in your browser. This site itself uses cookies only when
+            necessary (for example, to remember your preferences). Third-party services (advertising
+            and analytics) may also collect information via cookies, as described below. You can
+            disable or delete cookies in your browser settings, though this may affect some features
+            and ad delivery.
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>📢 Google AdSense Advertising</h2>
+          <p>
+            This site uses Google AdSense to display ads. Third-party vendors, including Google,
+            use cookies to serve ads based on your prior visits to this site or other websites.
+            Google's use of advertising cookies enables Google and its partners to serve personalized
+            ads to you based on your browsing history.
+          </p>
+          <ul class="privacy-list">
+            <li>You can opt out of personalized advertising in <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.</li>
+            <li>You can also opt out of some third-party vendors' personalized advertising cookies at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info</a>.</li>
+            <li>See the <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> for how Google uses data.</li>
+          </ul>
+        </section>
+
+        <section class="privacy-section">
+          <h2>🔗 Affiliate Link Disclosure</h2>
+          <p>
+            Some articles on this site may contain affiliate links, for example recommendations for
+            domain registration or hosting services. If you purchase through these links, we may earn
+            a commission <strong>at no extra cost to you</strong>. The presence of affiliate links
+            does not influence our reviews or recommendations, and affiliate links are marked with
+            the appropriate attributes.
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>🌐 Third-Party Links</h2>
+          <p>
+            Articles on this site link to external websites (such as GitHub and product homepages).
+            Those sites have their own privacy policies; we are not responsible for their content or
+            data practices, and we recommend reviewing their privacy terms.
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>🧒 Children's Privacy</h2>
+          <p>
+            This site is intended for adult tech enthusiasts, is not directed at children under 13,
+            and does not knowingly collect personal information from children.
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>✏️ Changes to This Policy</h2>
+          <p>
+            This policy may be updated from time to time. Updates will be posted on this page with a
+            revised "Last updated" date. Continued use of this site constitutes acceptance of the
+            updated policy.
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>📮 Contact Us</h2>
+          <p>
+            If you have any questions about this privacy policy, please contact us at:
+            <a href="mailto:mail@xiaozha.org">mail@xiaozha.org</a>
+          </p>
+        </section>
+      </article>
+    </main>
+    <RightSidebar locale="en" />
+  </div>
+  <Footer locale="en" />
+</Layout>
+
+<style>
+  .privacy-card {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 2rem 2.25rem;
+    box-shadow: var(--shadow-xs);
+  }
+  .privacy-header {
+    margin-bottom: 1.75rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .page-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 0 0 0.6rem;
+    color: var(--color-text);
+  }
+  .privacy-subtitle {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .privacy-section {
+    margin-bottom: 1.5rem;
+  }
+  .privacy-section h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 0 0 0.6rem;
+    color: var(--color-text);
+  }
+  .privacy-section p {
+    line-height: 1.8;
+    margin: 0 0 0.6rem;
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+  }
+  .privacy-list {
+    margin: 0 0 0.6rem;
+    padding-left: 1.25rem;
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.9;
+  }
+  .privacy-list li + li {
+    margin-top: 0.25rem;
+  }
+  .privacy-section a {
+    color: var(--color-primary);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--color-primary);
+  }
+  .privacy-section a:hover {
+    border-bottom-style: solid;
+  }
+</style>

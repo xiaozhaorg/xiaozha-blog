@@ -81,6 +81,7 @@ const zh = {
   footer_rss: "RSS 订阅",
   footer_sitemap: "站点地图",
   footer_github: "GitHub 源码",
+  footer_privacy: "隐私政策",
 
   // Language switcher
   lang_switch_to_en: "EN",
@@ -164,6 +165,7 @@ const en = {
   footer_rss: "RSS Feed",
   footer_sitemap: "Sitemap",
   footer_github: "GitHub Source",
+  footer_privacy: "Privacy Policy",
 
   // Language switcher
   lang_switch_to_en: "EN",

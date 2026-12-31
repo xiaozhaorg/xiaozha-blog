@@ -1,0 +1,166 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import RightSidebar from "@/components/RightSidebar.astro";
+import Footer from "@/components/Footer.astro";
+import { SITE } from "@/config";
+---
+<Layout
+  title={`隐私政策 | ${SITE.title}`}
+  description={`${SITE.title}隐私政策：Cookie、Google AdSense 广告、访问统计与联盟链接说明`}
+>
+  <Header />
+  <div class="layout">
+    <main>
+      <article class="privacy-card">
+        <header class="privacy-header">
+          <h1 class="page-title">🔒 隐私政策</h1>
+          <p class="privacy-subtitle">最后更新：2026 年 12 月 31 日</p>
+        </header>
+
+        <section class="privacy-section">
+          <p>
+            本政策说明你访问 {SITE.title}（xiaozha.org）时，本站及第三方服务如何收集和使用信息。
+            本站是一个个人技术博客，不要求注册账号，也不主动收集姓名、电话等个人身份信息。
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>📊 我们收集的信息</h2>
+          <p>
+            本站托管于 Cloudflare，访问时服务器日志会记录 IP 地址、浏览器类型、访问页面与时间等常规信息，
+            用于保障站点安全与稳定运行。本站使用以下访问统计服务了解流量情况：
+          </p>
+          <ul class="privacy-list">
+            <li><strong>51.la</strong>：统计访问量、来源与设备类型等聚合数据。</li>
+            <li><strong>Cloudflare Web Analytics</strong>：统计页面浏览与性能数据，不使用 Cookie 追踪个人。</li>
+          </ul>
+          <p>这些统计数据仅用于分析内容受欢迎程度、改进站点，不用于识别个人身份。</p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>🍪 Cookie</h2>
+          <p>
+            Cookie 是网站存放在你浏览器中的小文件。本站自身仅在必要时使用 Cookie（例如记住你的偏好设置）；
+            第三方服务（广告与统计）也可能通过 Cookie 收集信息，详见下文。
+            你可以在浏览器设置中禁用或删除 Cookie，但这可能影响部分功能与广告展示。
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>📢 Google AdSense 广告</h2>
+          <p>
+            本站使用 Google AdSense 展示广告。包括 Google 在内的第三方广告供应商会使用 Cookie，
+            根据你此前访问本站或其他网站的记录投放广告。Google 使用广告 Cookie 后，
+            Google 及其合作伙伴可以根据你的访问记录向你投放个性化广告。
+          </p>
+          <ul class="privacy-list">
+            <li>你可以在 <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google 广告设置</a> 中停用个性化广告。</li>
+            <li>也可以访问 <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info</a> 停用部分第三方供应商的个性化广告 Cookie。</li>
+            <li>Google 如何使用数据的说明见 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google 隐私权政策</a>。</li>
+          </ul>
+        </section>
+
+        <section class="privacy-section">
+          <h2>🔗 联盟链接披露</h2>
+          <p>
+            本站部分文章可能包含联盟（affiliate）链接，例如域名注册、主机服务等产品的推荐链接。
+            如果你通过这些链接购买产品，本站可能获得一笔佣金，<strong>不会增加你的购买成本</strong>。
+            是否包含联盟链接不影响文章的评测结论与推荐立场；联盟链接会带有相应的标记属性。
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>🌐 第三方链接</h2>
+          <p>
+            本站文章包含指向外部网站的链接（如 GitHub、产品官网等）。这些网站有各自的隐私政策，
+            本站对其内容与数据处理方式不承担责任，建议你查阅对应网站的隐私条款。
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>🧒 未成年人</h2>
+          <p>本站内容面向成年技术爱好者，不针对 13 岁以下儿童，也不会有意收集儿童的个人信息。</p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>✏️ 政策变更</h2>
+          <p>
+            本政策可能不定期更新，更新后将在本页公布并修改「最后更新」日期。
+            继续使用本站即表示你接受更新后的政策。
+          </p>
+        </section>
+
+        <section class="privacy-section">
+          <h2>📮 联系我们</h2>
+          <p>
+            如对本隐私政策有任何疑问，请通过邮箱联系：
+            <a href="mailto:mail@xiaozha.org">mail@xiaozha.org</a>
+          </p>
+        </section>
+      </article>
+    </main>
+    <RightSidebar />
+  </div>
+  <Footer />
+</Layout>
+
+<style>
+  .privacy-card {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 2rem 2.25rem;
+    box-shadow: var(--shadow-xs);
+  }
+  .privacy-header {
+    margin-bottom: 1.75rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .page-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 0 0 0.6rem;
+    color: var(--color-text);
+  }
+  .privacy-subtitle {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .privacy-section {
+    margin-bottom: 1.5rem;
+  }
+  .privacy-section h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 0 0 0.6rem;
+    color: var(--color-text);
+  }
+  .privacy-section p {
+    line-height: 1.8;
+    margin: 0 0 0.6rem;
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+  }
+  .privacy-list {
+    margin: 0 0 0.6rem;
+    padding-left: 1.25rem;
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.9;
+  }
+  .privacy-list li + li {
+    margin-top: 0.25rem;
+  }
+  .privacy-section a {
+    color: var(--color-primary);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--color-primary);
+  }
+  .privacy-section a:hover {
+    border-bottom-style: solid;
+  }
+</style>
