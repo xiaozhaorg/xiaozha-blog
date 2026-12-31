@@ -22,6 +22,7 @@ zhSlug: "beszel-lightweight-server-monitoring"
 | Price | Free and open source |
 | License | MIT |
 | Deployment | Docker hub (port 8090 by default); the panel generates agent configs to copy to each machine |
+
 Self-host for a while and machines accumulate: a VPS running your site, a small box at home handling downloads and photos, maybe a Raspberry Pi. Then one weekend the site won't load, and you discover the disk filled up three days ago.
 
 The "proper" answer is Prometheus + Grafana + node_exporter, but that stack eats an afternoon just in configuration, and querying means learning PromQL. For a personal setup the actual need is much simpler: how much CPU, memory, disk, and network each machine is using now, what the last few days looked like, which container is hogging resources, and a heads-up before something breaks. Beszel is an open-source tool (MIT licensed) built exactly for that.

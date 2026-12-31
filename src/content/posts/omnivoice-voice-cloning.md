@@ -21,6 +21,7 @@ enSlug: "omnivoice-voice-cloning"
 | 价格 | 免费开源 |
 | 开源协议 | Apache 2.0 |
 | 部署方式 | `pip install omnivoice` 本地部署，或浏览器里跑 Colab |
+
 做多语言视频最烦的就是配音。
 
 请人配，一句中文一句英文，成本蹭蹭涨；用现成 TTS，声音千篇一律，听两秒就出戏；想用自己的声音，还得先录几十分钟素材去训练模型。

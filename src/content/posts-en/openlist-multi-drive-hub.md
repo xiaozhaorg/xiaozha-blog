@@ -21,6 +21,7 @@ zhSlug: "openlist-multi-drive-hub"
 | Price | Free and open source |
 | License | AGPL-3.0 |
 | Deployment | Self-host via Docker or the install script, default port 5244 |
+
 Aliyun Drive, Baidu Netdisk, OneDrive, Quark — sound familiar? You've paid for several memberships, yet your files are still scattered everywhere. To find one show, you first have to remember which drive you put it on, then open each app and dig around.
 
 There was a popular fix for this: AList, which aggregated all your drives into one page. But in 2025 the original project went through a trust crisis — code ownership and commercialization direction left people uneasy, and many started looking for an alternative.

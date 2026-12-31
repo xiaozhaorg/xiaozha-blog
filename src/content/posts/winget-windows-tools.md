@@ -207,6 +207,7 @@ winget upgrade --all --silent --accept-source-agreements --accept-package-agreem
 |---|---|
 | PowerToys | `Microsoft.PowerToys` |
 | 7-Zip | `7zip.7zip` |
+
  Everything 搜索 | `voidtools.Everything` |
 | Snipaste 截图 | `Snipaste.Snipaste` |
 | Obsidian | `Obsidian.Obsidian` |

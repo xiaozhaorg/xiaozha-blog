@@ -18,6 +18,7 @@ enSlug: "omnivoice-voice-cloning"
 | Price | Free and open source |
 | License | Apache 2.0 |
 | Deployment | `pip install omnivoice` locally, or run the Colab notebook in a browser |
+
 Multilingual video dubbing is a pain.
 
 Hire a voice actor and every extra language multiplies the cost. Use an off-the-shelf TTS and the voice sounds generic — you can tell in two seconds. Want your own voice? You used to need tens of minutes of recordings just to train a model.

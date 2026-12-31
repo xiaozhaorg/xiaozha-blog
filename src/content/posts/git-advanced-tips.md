@@ -207,6 +207,7 @@ git config --global alias.lg "log --graph --abbrev-commit --decorate --format=fo
 |\
 | * h7i8j9k - (1 day ago) feat: 支付 - 同事 (feature/pay)
 |/
+
 * k1l2m3n - (2 days ago) chore: 升级依赖 - 小吒
 ```
 

@@ -18,6 +18,7 @@ zhSlug: "cloudflare-ip-optimization"
 | Price | Free (open-source tool, free DNS tiers suffice) |
 | License | GPL-3.0 (the CloudflareSpeedTest tool) |
 | Deployment | Local speed test to pick IPs + DNS A records with the orange proxy off; optional carrier split-routing and auto-update script |
+
 Using Cloudflare but pages still take seconds to open in mainland China? High latency, packet loss, random timeouts?
 
 The problem isn't your server — it's that Cloudflare assigned your visitors a far-away node by default.

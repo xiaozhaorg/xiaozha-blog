@@ -21,6 +21,7 @@ enSlug: "cloudflare-ip-optimization"
 | 价格 | 免费（测速工具开源，DNS 免费版即可） |
 | 开源协议 | GPL-3.0（测速工具 CloudflareSpeedTest） |
 | 部署方式 | 本地测速选 IP + 配置 DNS A 记录（关闭橙色代理），可选分线路与自动更新脚本 |
+
 网站用了 Cloudflare，国内打开却要等好几秒？延迟高、还丢包、动不动超时？
 
 问题不在你的服务器，在 Cloudflare 默认给你分配的节点太远。
