@@ -1,7 +1,7 @@
 ---
-title: "Cloudflare Tunnel 慢怎么解决：先定位瓶颈，再对症提速"
+title: "Cloudflare Tunnel 慢怎么办？定位瓶颈"
 pubDatetime: "2026-12-02T00:00:00.000Z"
-description: "Cloudflare Tunnel 通是通了，但打开要等好几秒、Jellyfin 视频卡、Nextcloud 传个大文件就超时。慢的原因不止一个，先把瓶颈定位到「本地、隧道、边缘、客户端」哪一段，再动手改。这篇给出排查顺序和几类最常见的解法。"
+description: "Cloudflare Tunnel 打开慢、视频卡、大文件超时，先定位瓶颈在本地、隧道、边缘还是客户端，再对症提速。"
 author: 小吒
 tags:
   - Cloudflare

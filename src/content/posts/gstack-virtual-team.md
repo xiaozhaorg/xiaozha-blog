@@ -1,7 +1,7 @@
 ---
-title: "给 Claude Code 配几个帮手：gstack 从装到用"
+title: "gstack：给 Claude Code 配一套工作流"
 pubDatetime: "2026-11-24T00:00:00.000Z"
-description: "你让 AI 写完一个功能，测试全绿，一上线就炸——问题出在它自己审自己。gstack 是给 Claude Code 用的一套工作流，把想需求、审代码、测试、发版拆成 23 个命令一步一步做。这篇从一次踩坑讲起，教你怎么装、先用哪四个命令，以及 Windows 上一定会碰到的坑。"
+description: "gstack 是给 Claude Code 的开源工作流，23 个命令拆分想需求、审代码、测试和发版，这篇讲安装和先用哪四个。"
 author: 小吒
 tags:
   - AI 编程

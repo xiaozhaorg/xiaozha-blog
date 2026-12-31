@@ -1,7 +1,7 @@
 ---
-title: Oink：桌上两台电脑，一套键鼠来回切，剪贴板也跟着过去
+title: Oink 键鼠共享：一套键鼠控多台电脑
 pubDatetime: "2026-12-22T00:00:00.000Z"
-description: 一套键鼠控制旁边几台 Mac 和 Windows，剪贴板自动同步、文件直接拖过去、音频汇到一副耳机。Oink 用对等网络做软件 KVM，免费开源，这篇记下它能替掉什么、怎么装、哪些情况先别用。
+description: Oink 免费开源软件 KVM，一套键鼠控制多台 Mac 和 Windows，剪贴板同步、文件拖拽、音频共用一副耳机。
 author: 小吒
 tags:
   - 开源工具

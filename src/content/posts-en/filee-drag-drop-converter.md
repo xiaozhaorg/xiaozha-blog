@@ -1,7 +1,7 @@
 ---
-title: "Filee: 270 Formats, No Office Install, No Upload — Just Drag and Drop"
+title: "Filee: Convert 270 Formats Locally by Drag and Drop"
 pubDatetime: "2026-12-22T00:00:00.000Z"
-description: "A HEIC photo to JPG is easy with an online converter. A contract or internal spreadsheet isn't. Filee handles 270 formats on your own machine — hold Ctrl, drag to the format ring at your cursor, release. Install steps, the two features worth keeping, and the Windows 10 / Wayland caveats."
+description: "Filee converts 270 file formats on your own machine — no Office install, no uploads. Install steps and platform caveats."
 author: 小吒
 tags:
   - Open Source

@@ -1,7 +1,7 @@
 ---
-title: "A 1-Million-Character Markdown File, 100 Operations, and the Caveats Included"
+title: "ArcMD: A Fast Native Markdown Editor"
 pubDatetime: "2026-12-24T09:00:00.000Z"
-description: "Once a Markdown document gets long enough, the cursor starts lagging behind your fingers. ArcMD is a local Markdown editor built in pure Go and MyGo with no Electron or WebView, plus Arc-style sidebars, image annotation, knowledge cards and a CLI. Its performance table is the interesting part: it publishes the hardware and the measurement caveats alongside the numbers."
+description: "ArcMD is a local Markdown editor in pure Go, no Electron or WebView, built to stay responsive in very long documents."
 author: 小吒
 tags:
   - open source

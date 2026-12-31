@@ -1,8 +1,8 @@
 ---
-title: Ollama 本地部署大模型完全指南：5分钟跑起 Llama 3 / Qwen 3 / DeepSeek
+title: Ollama 本地部署大模型教程：5 分钟跑起来
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Ollama 是最简单的本地大模型运行工具。本文详解三大系统安装、模型下载与管理、REST API 调用、Open WebUI 集成、按显存选型，以及 Modelfile 自定义系统提示词。
+description: Ollama 本地大模型部署教程：安装、模型管理、API 调用、Open WebUI 集成，按显存选 Llama/Qwen/DeepSeek。
 author: 小吒
 tags:
   - AI

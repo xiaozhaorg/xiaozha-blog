@@ -1,7 +1,7 @@
 ---
-title: "Cline in Practice: The Open-Source Free Claude Code Alternative That Keeps Your Data On-Prem"
+title: "Cline: Free Open-Source AI Coding Agent"
 pubDatetime: "2026-08-28T00:00:00.000Z"
-description: "Cline is the most mature open-source AI coding agent — feature-aligned with Claude Code and free. This guide covers installation, model configuration, and on-prem deployment so your code never leaves China: pair it with Ollama local models or domestic API endpoints, plus Plan/Act dual modes, MCP integration, and real-world scenarios."
+description: "Cline is a free open-source AI coding agent and Claude Code alternative, with local models so code stays on-prem."
 author: "Xiaozha"
 tags: ["AI", "AI Coding", "Tutorial", "Open Source"]
 draft: false

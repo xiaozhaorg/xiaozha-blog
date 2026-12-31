@@ -1,7 +1,7 @@
 ---
-title: "Which OpenCode Plugins Should You Install? 7 I Actually Keep Around"
+title: "7 OpenCode Plugins Worth Keeping Installed"
 pubDatetime: "2026-12-08T06:00:00.000Z"
-description: "You've been using OpenCode for a while and hit the usual snags: sessions stall and don't resume, context balloons and burns tokens, there's no token-speed readout, and you lose track of your sessions. There are plugins for all of it. Here are 7 I keep installed: auto-resume, obsolete tool-output pruning, editable memory blocks, a session sidebar, a TPS meter, persistent SSH, and lazy-senior-dev mode. Each has its npm package name, real description, and use case, checked against the npm registry on 2026-12-08."
+description: "Seven OpenCode plugins for auto-resume, context pruning, memory blocks, a session sidebar and a TPS meter, with npm package names."
 author: "Xiaozha"
 tags: ["Tool", "AI", "Productivity"]
 draft: false

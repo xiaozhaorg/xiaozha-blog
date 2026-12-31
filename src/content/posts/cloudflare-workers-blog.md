@@ -1,8 +1,8 @@
 ---
-title: 零成本建站！用 Cloudflare Workers 免费搭建个人博客完整教程
+title: Cloudflare Workers 建站：免费搭建博客教程
 pubDatetime: "2026-07-20T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: 手把手教你用 Cloudflare Workers 免费搭建个人博客：选型对比、Wrangler 配置、Hono 框架、KV 存储文章、缓存优化、自定义域名，以及一个重要的诚实建议——大多数情况你该用 Pages。
+description: 用 Cloudflare Workers 免费搭建个人博客完整教程：Wrangler、Hono、KV 存储、自定义域名，零成本建站。
 author: 小吒
 tags:
   - Cloudflare

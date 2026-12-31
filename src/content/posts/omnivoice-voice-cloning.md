@@ -1,7 +1,7 @@
 ---
-title: 丢一段录音就能复刻你的声音？OmniVoice 把配音成本打下来了
+title: OmniVoice 声音克隆：一段录音复刻音色
 pubDatetime: "2026-12-11T12:00:00.000Z"
-description: "OmniVoice 是 k2-fsa 开源的声音克隆 TTS：丢一段参考音频就能零样本复刻声音，600 多种语言，官方称 40 倍实时速度，Apache 2.0。这篇按 README 讲清它能干什么、怎么装、以及边界在哪。"
+description: "OmniVoice 开源声音克隆 TTS，一段参考音频零样本复刻声音，支持 600 多种语言，Apache 2.0 开源。"
 author: 小吒
 tags:
   - 工具

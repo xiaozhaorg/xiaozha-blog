@@ -1,7 +1,7 @@
 ---
-title: PDF 要压缩要合并，却不敢传到陌生网站？PDFCraft 在你浏览器里全干完
+title: PDFCraft 浏览器 PDF 工具箱：文件不上传
 pubDatetime: "2026-12-20T15:00:00.000Z"
-description: "PDFCraft 是一个纯浏览器运行的 PDF 工具箱，用 WebAssembly 在本地处理文件，文档不上传服务器。这篇按官方 README 讲清它能干什么、怎么在线用、怎么 Docker 自建或部署到静态托管，以及协议和工具数量的真实口径。"
+description: "PDFCraft 纯浏览器 PDF 工具箱，WebAssembly 本地处理，压缩合并文件不上传服务器，可 Docker 自建。"
 author: 小吒
 tags:
   - 工具

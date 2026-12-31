@@ -1,7 +1,7 @@
 ---
-title: Astro 双语站 SEO 踩坑记：5 个不跑全量校验就发现不了的问题
+title: Astro 双语站 SEO 踩坑：5 个问题
 pubDatetime: "2026-10-23T00:00:00.000Z"
-description: 把博客从 NotionNext 迁到 Astro 7 之后，我在 hreflang、sitemap、noindex 上踩的 5 个坑。每个都附症状、根因和修法，重点是这个坑为什么抽样检查发现不了——以及一个让 frontmatter 解析静默失效的 CRLF 陷阱。
+description: 博客迁到 Astro 后在 hreflang、sitemap、noindex 上踩的 5 个坑，附症状、根因和修法。
 author: 小吒
 tags:
   - 教程

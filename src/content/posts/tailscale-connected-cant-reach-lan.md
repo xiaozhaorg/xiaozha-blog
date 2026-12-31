@@ -1,7 +1,7 @@
 ---
-title: "Tailscale 显示已连接，却访问不了家里的设备？问题多半出在这一步"
+title: "Tailscale 连上却进不了局域网？这样解决"
 pubDatetime: "2026-12-06T00:00:00.000Z"
-description: "Tailscale 连上了，节点列表里也亮着绿灯，可就是 ping 不通家里的 NAS、打印机、摄像头。这篇一次讲透：为什么连上了却进不了局域网，以及三种把局域网设备接进来的办法，照着做就能通。"
+description: "Tailscale 显示已连接却 ping 不通家里 NAS？讲清原因和三种把局域网设备接进来的办法，照着做就能通。"
 author: 小吒
 tags:
   - Tailscale

@@ -1,7 +1,7 @@
 ---
-title: Want USDT Payments on Your Site? This Open-Source Gateway Needs No Server
+title: HashPay: Open-Source USDT Payments, No Server
 pubDatetime: "2026-12-20T09:00:00.000Z"
-description: "HashPay is an open-source crypto payment gateway by TGDash that runs on Cloudflare Workers. It supports 9 chains, 3 exchange/wallet channels, Telegram Inline payments, and a REST API. This guide covers what it does, how to integrate it, and the real limits of free deployment, based on the official README."
+description: "HashPay is an open-source crypto payment gateway on Cloudflare Workers with multi-chain support and a REST API."
 author: 小吒
 tags:
   - Tool

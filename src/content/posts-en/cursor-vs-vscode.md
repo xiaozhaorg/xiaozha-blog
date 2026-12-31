@@ -1,7 +1,7 @@
 ---
-title: "Cursor Deep Review: Can an AI-Native IDE Really Replace VS Code?"
+title: "Cursor Review: Can It Replace VS Code?"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Cursor is an AI-native IDE built on VS Code. This hands-on review puts Cursor's AI features through their paces, compares them with VS Code + Copilot, and tells you whether switching is worth it."
+description: "Cursor hands-on review vs VS Code + Copilot: AI features, extensions, privacy and price. Is switching worth it?"
 author: "Xiaozha"
 tags: ["AI", "Development Tools"]
 draft: false

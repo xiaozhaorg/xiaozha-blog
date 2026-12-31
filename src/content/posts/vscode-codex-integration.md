@@ -1,7 +1,7 @@
 ---
-title: VS Code 怎么装 Codex？从安装到第一个任务，一次讲清
+title: VS Code 装 Codex 教程：到第一个任务
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: 在 VS Code 里用 OpenAI Codex，让 AI 理解整个项目、跨文件改代码。这篇讲清官方扩展怎么装、两种登录方式怎么选、第一个任务怎么跑，以及必须懂的模式和审批机制。
+description: VS Code 里用 OpenAI Codex 跨文件改代码：官方扩展安装、两种登录方式、第一个任务与审批机制讲清。
 author: 小吒
 tags:
   - AI

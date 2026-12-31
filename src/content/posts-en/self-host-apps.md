@@ -1,7 +1,7 @@
 ---
-title: "20 Essential Self-Hosted Open Source Apps: Ditch Paid Cloud Subscriptions"
+title: "22 Self-Hosted Open Source Apps Worth Running"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "The 20 best open-source apps worth self-hosting to replace paid cloud services. From notes, cloud storage, media to collaboration tools. Take control of your data."
+description: "22 open-source apps worth self-hosting to replace paid cloud services: notes, storage, media, passwords, monitoring and more."
 author: "Xiaozha"
 tags: ["Self-Hosting", "Open Source", "Tutorial", "Free Tools"]
 draft: false

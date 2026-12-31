@@ -1,7 +1,7 @@
 ---
-title: 🚀 Cloudflare Drop 完全指南：零门槛拖拽部署静态网站，无需注册账号
+title: Cloudflare Drop：拖拽部署静态网站
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: Cloudflare Drop 最新上线，无需注册账号，拖拽文件夹即可秒级部署静态网站，支持自定义域名、HTTPS、全球CDN加速。
+description: Cloudflare Drop 无需注册账号，拖拽文件夹秒级部署静态网站，支持自定义域名、HTTPS 和全球 CDN。
 author: 小吒
 tags:
   - Cloudflare

@@ -1,7 +1,7 @@
 ---
-title: "看上一个网站想照着做，AI 能自己研究再动手吗？"
+title: "Craft Anything：AI 研究网站再照着做"
 pubDatetime: "2026-12-08T03:00:00.000Z"
-description: "看到一个喜欢的产品，想做自己的版本，却不知道它内部怎么运作——只能对着页面猜、对着代码抄。Craft Anything 把这件事拆成四步：研究原软件、让编码 Agent 造新项目、对照原版检查、打开预览再改。纯 Rust 清洁室引擎，MIT/Apache 双协议，目前 early alpha。这篇按 README 讲清它的能力和边界。"
+description: "Craft Anything 先研究原软件怎么运作，再让编码 Agent 造你的版本并对照检查。纯 Rust 开源，early alpha。"
 author: 小吒
 tags:
   - 工具

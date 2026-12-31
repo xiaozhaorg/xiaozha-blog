@@ -1,7 +1,7 @@
 ---
-title: 想零成本上线一个网站？三家免费 PHP 主机实测对比，别再被"永久免费"骗了
+title: 免费 PHP 主机实测：三家对比别被骗
 pubDatetime: "2026-12-20T21:10:00.000Z"
-description: "HyperPHP、TinkerHost、GoogieHost 三家免费 PHP 主机的政策、额度、限制逐项核实对比（核对 2026-12-20）。讲清免费主机能用来干什么、不能干什么、怎么选，以及那些藏在'永久免费'背后的真实边界。"
+description: "HyperPHP、TinkerHost、GoogieHost 三家免费 PHP 主机额度与限制实测对比，讲清能干什么、怎么选。"
 author: 小吒
 tags:
   - 白嫖

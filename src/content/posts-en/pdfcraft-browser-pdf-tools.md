@@ -1,7 +1,7 @@
 ---
-title: Need to Compress or Merge a PDF, But Dare Not Upload It? PDFCraft Does It All in Your Browser
+title: PDFCraft: Browser PDF Tools, No Uploads
 pubDatetime: "2026-12-20T15:00:00.000Z"
-description: "PDFCraft is a browser-based PDF toolkit that processes files locally with WebAssembly — your documents never leave the device. This post covers what it does, how to use it online, how to self-host with Docker or static hosting, and the real details on license and tool count, all from the official README."
+description: "PDFCraft is a browser-based PDF toolkit using WebAssembly locally, so documents never leave your device. Docker self-hosting covered."
 author: 小吒
 tags:
   - tool

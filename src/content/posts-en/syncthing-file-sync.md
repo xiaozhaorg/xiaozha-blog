@@ -1,7 +1,7 @@
 ---
 title: "Syncthing: Sync Folders Without a Cloud Drive"
 pubDatetime: "2026-12-29T02:00:00.000Z"
-description: "The spreadsheet you edited on your desktop is still yesterday's version on your laptop, and your computer's photo library is always missing the latest shots. Syncthing is open-source peer-to-peer sync: pick a folder and your devices keep it identical automatically. No account, no cloud, no storage cap — the catch is both ends must be online."
+description: "Syncthing is open-source peer-to-peer sync: pick a folder and devices keep it identical. No account, no cloud — both ends must be online."
 author: 小吒
 tags:
   - open source

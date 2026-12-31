@@ -1,7 +1,7 @@
 ---
-title: "Codex CLI From Zero to First Chat: Install, Sign In, Run (2026 Official Flow)"
+title: "Codex CLI Guide: Install, Sign In, Run (2026)"
 pubDatetime: "2026-12-13T12:00:00.000Z"
-description: "Codex CLI is OpenAI's open-source local coding agent. This walkthrough follows the official Quickstart: how to pick among the four install methods (macOS/Linux, Windows, npm, Homebrew), who should use ChatGPT sign-in versus an API key, running codex for the first time, six slash commands worth knowing, and what to do when install, sign-in, or quota fails."
+description: "Codex CLI official walkthrough: pick an install method, ChatGPT vs API key sign-in, first run and key commands."
 author: 小吒
 tags:
   - AI

@@ -1,7 +1,7 @@
 ---
-title: "Ollama Local LLM Guide: Run Llama 3, Qwen 3, DeepSeek in 5 Minutes"
+title: "Ollama Guide: Run Local LLMs in 5 Minutes"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Complete Ollama tutorial. Install, download models, use the API, integrate with Open WebUI. Run local LLMs on your own machine in 5 minutes."
+description: "Complete Ollama tutorial: install, download models, use the REST API and Open WebUI, and pick Llama, Qwen or DeepSeek by VRAM."
 author: "Xiaozha"
 tags: ["AI", "LLM", "Tutorial", "Free Tools"]
 draft: false

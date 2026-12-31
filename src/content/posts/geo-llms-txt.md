@@ -1,7 +1,7 @@
 ---
-title: 让 AI 引用你的网站：llms.txt 与 GEO 实战（附本站真实配置）
+title: llms.txt 与 GEO 实战：让 AI 引用你的站
 pubDatetime: "2026-10-25T00:00:00.000Z"
-description: 越来越多人直接问 ChatGPT、DeepSeek、Perplexity 而不是搜索。这篇讲个人博客怎么被 AI 引用：robots.txt 里两类 AI 爬虫的区别、llms.txt 规范写法、llms-full.txt 生成、各 AI 平台的信源偏好，以及拿本站 xiaozha.org 做的真实整改。
+description: 个人博客怎么被 ChatGPT、DeepSeek 等 AI 引用：llms.txt 写法、AI 爬虫规则，附本站真实整改配置。
 author: 小吒
 tags:
   - 教程

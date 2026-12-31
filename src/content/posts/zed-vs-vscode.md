@@ -1,7 +1,7 @@
 ---
-title: Zed 编辑器体验：号称最快的代码编辑器，到底有多强？
+title: Zed 编辑器体验：Rust 写的到底多快
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: Zed 是 Rust 写的代码编辑器，号称 GPU 加速、最快速度。本文深度体验 Zed，对比 VS Code、Sublime Text，告诉你是否值得尝试。
+description: Zed 是 Rust 写的 GPU 加速代码编辑器，深度体验并对比 VS Code、Sublime Text，值不值得换看这篇。
 author: 小吒
 tags:
   - 开发工具

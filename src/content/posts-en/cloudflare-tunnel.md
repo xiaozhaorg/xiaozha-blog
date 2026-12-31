@@ -1,7 +1,7 @@
 ---
-title: "No Public IP? Expose Your Home NAS to the Internet with Cloudflare Tunnel"
+title: "Cloudflare Tunnel: Expose Your NAS, No Public IP"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "No public IP, and port forwarding feels risky? Cloudflare Tunnel connects outward from your network — no public IP, no open inbound ports. Put your home NAS or Raspberry Pi online in about five minutes."
+description: "Cloudflare Tunnel connects outward from your network. No public IP, no open ports, NAS online in minutes."
 author: "Xiaozha"
 tags: ["Cloudflare", "Self-Hosting", "Tutorial"]
 draft: false

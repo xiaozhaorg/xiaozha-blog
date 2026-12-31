@@ -1,8 +1,8 @@
 ---
-title: Immich 自建相册：Google Photos 的完美替代，AI 自动分类人脸识别
+title: Immich 自建相册：Google Photos 免费平替
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Immich 是开源自托管相册，AI 人脸识别、智能搜索、地图视图媲美 Google Photos。本文详解 Docker Compose 部署、手机自动备份、从 Google Photos 迁移、GPU 加速与备份策略。
+description: Immich 是开源自托管相册，AI 人脸识别、智能搜索和手机自动备份媲美 Google Photos，这篇讲 Docker 部署与迁移。
 author: 小吒
 tags:
   - 免费工具

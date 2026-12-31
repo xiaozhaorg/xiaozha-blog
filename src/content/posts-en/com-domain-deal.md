@@ -1,7 +1,7 @@
 ---
-title: "Get a .COM Domain for Just ¥20 a Year! You'll Kick Yourself If You Miss This!"
+title: ".COM Domain for ¥20 First Year: Spaceship Code"
 pubDatetime: "2026-04-11T00:00:00.000Z"
-description: "Use Spaceship promo code COMPROS to register a .COM domain for just ¥20 in the first year — with signup steps, risk-control notes, and the renewal price."
+description: "Register a .COM domain for ¥20 in year one with Spaceship code COMPROS. Steps, risk notes and renewal price."
 author: "Xiaozha"
 tags: ["Domains", "Tutorial"]
 draft: false

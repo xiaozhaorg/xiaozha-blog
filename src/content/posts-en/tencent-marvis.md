@@ -1,7 +1,7 @@
 ---
-title: "Tencent Marvis Hands-On: Install It and Six AI Workhorses Get to Work for You"
+title: "Tencent Marvis: Six AI Agents on Your Desktop"
 pubDatetime: "2026-06-01T00:00:00.000Z"
-description: Marvis by Tencent is an OS-level AI assistant. After installation, six AI "workhorses" work for you around the clock, letting you truly control your computer with natural language.
+description: "Marvis by Tencent is an OS-level AI assistant with six expert agents working in parallel, controlled in natural language."
 author: "Xiaozha"
 tags: ["AI", "Tutorial"]
 draft: false

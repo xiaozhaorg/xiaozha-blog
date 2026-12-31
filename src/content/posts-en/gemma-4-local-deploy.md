@@ -1,7 +1,7 @@
 ---
-title: "Gemma 4 Local Deployment: The Complete Guide to Google's Latest Open-Source LLM on Consumer GPUs"
+title: "Gemma 4 Local Deployment Guide for Consumer GPUs"
 pubDatetime: "2026-07-22T00:00:00.000Z"
-description: "Gemma 4 is Google's newest open-source LLM family, released in 2026 with 2B, 8B, and 27B variants. This hands-on guide walks you through deploying Gemma 4 locally with Ollama, vLLM, and Transformers, then compares real-world inference quality, VRAM usage, and speed."
+description: "Deploy Gemma 4 locally with Ollama, vLLM or Transformers — variants, VRAM usage and speed compared."
 author: "Xiaozha"
 tags: ["AI", "LLM", "Tutorial", "Free Tools"]
 draft: false

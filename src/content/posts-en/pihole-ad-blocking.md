@@ -1,7 +1,7 @@
 ---
-title: "Pi-hole Network-Wide Ad Blocking: One DNS Black Hole for Every Device"
+title: "Pi-hole: Network-Wide Ad Blocking via DNS"
 pubDatetime: "2026-10-24T00:00:00.000Z"
-description: "Pi-hole blocks ads at the DNS level for your entire network with nothing installed on any device. Covers how DNS sinkholing works, Pi-hole v6 Docker deployment, router DNS setup, blocklists, groups, encrypted DNS, and redundancy."
+description: "Pi-hole blocks ads at DNS level for your whole network. Covers v6 Docker deployment, router setup, blocklists and encrypted DNS."
 author: "Xiaozha"
 tags: ["Self-Hosting", "Open Source", "Tutorial", "Free Tools"]
 draft: false

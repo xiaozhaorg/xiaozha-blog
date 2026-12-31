@@ -1,7 +1,7 @@
 ---
-title: 硅基流动（SiliconFlow）是什么？一文读懂这个 AI 基础设施新星
+title: 硅基流动 SiliconFlow 是什么？一文读懂
 pubDatetime: "2026-05-15T00:00:00.000Z"
-description: 深入了解硅基流动（SiliconFlow），AI时代的基础设施，让开发者像用水用电一样使用大模型能力。
+description: 硅基流动（SiliconFlow）AI 基础设施介绍：大模型 API 像用水用电一样调用，讲清它是什么、怎么上手。
 author: 小吒
 tags:
   - AI

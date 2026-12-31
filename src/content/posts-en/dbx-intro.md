@@ -1,7 +1,7 @@
 ---
-title: "Under 20MB with Support for 40+ Databases! This Open-Source DBX Client Is a Must-Have"
+title: "DBX: Open-Source Database Client Under 20MB"
 pubDatetime: "2026-06-02T00:00:00.000Z"
-description: "Is Navicat too expensive and DBeaver too bloated? DBX is a free, lightweight, cross-platform open-source database client — under 20MB, supporting 40+ databases."
+description: "DBX is a free, lightweight open-source database client under 20MB, supporting 40+ databases across platforms."
 author: "Xiaozha"
 tags: ["Database", "Open Source"]
 draft: false

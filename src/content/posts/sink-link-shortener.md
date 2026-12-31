@@ -1,7 +1,7 @@
 ---
-title: 短链接服务要花钱？Sink 用 Cloudflare 免费额度自建，还带点击统计
+title: Sink 短链接自建：Cloudflare 免费带统计
 pubDatetime: "2026-12-20T17:00:00.000Z"
-description: "Sink 是一个完全跑在 Cloudflare 上的开源短链接服务，支持点击统计、自定义 slug、密码、过期、按设备/国家跳转、二维码和 MCP。这篇按官方 README 讲清它是什么、怎么部署、适合谁，以及要注意的点。"
+description: "Sink 开源短链接服务，完全跑在 Cloudflare 免费额度上，带点击统计、自定义 slug、密码和二维码。"
 author: 小吒
 tags:
   - 工具

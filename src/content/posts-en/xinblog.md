@@ -1,7 +1,7 @@
 ---
-title: "A Free Blog With Comments, Chat and AI — All on Cloudflare's Free Tier"
+title: "XinBlog: Full-Featured Blog on Cloudflare Free"
 pubDatetime: "2026-12-03T10:30:00.000Z"
-description: "No server to buy, no code to write. A Cloudflare account and a few clicks get you a personal site with comments, a message wall, voice chat, AI writing and full theme control. This is XinBlog."
+description: "XinBlog: no server, no code — comments, message wall, voice chat and AI writing on Cloudflare's free tier."
 author: "Xiaozha"
 tags: ["Cloudflare", "Blogging", "Open Source"]
 draft: false

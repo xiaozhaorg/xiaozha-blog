@@ -1,7 +1,7 @@
 ---
-title: TraeWork 是什么？把任务丢给 AI 在云端跑，适合谁用
+title: TraeWork 是什么：AI 任务丢云端跑
 pubDatetime: "2026-08-08T00:00:00.000Z"
-description: TraeWork 是字节 TRAE 生态的 AI 办公平台，任务在云端执行、本地只留客户端。这篇讲清它是什么、能干什么、积分怎么算，以及什么样的人值得用。
+description: TraeWork 是字节 TRAE 生态 AI 办公平台，任务云端执行不占本地算力，讲清功能、积分算法与适合谁。
 author: 小吒
 tags:
   - AI

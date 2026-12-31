@@ -1,7 +1,7 @@
 ---
-title: "Vaultwarden Self-Hosted Password Manager: Ditch the 1Password Annual Fee and Own Your Data"
+title: "Vaultwarden: Self-Hosted Password Manager"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Vaultwarden is the lightweight, self-hosted version of Bitwarden. This guide covers Docker deployment, secure exposure through Cloudflare Tunnel, and client setup — say goodbye to annual fees."
+description: "Vaultwarden is lightweight self-hosted Bitwarden. Docker deployment, Cloudflare Tunnel exposure, and client setup."
 author: "Xiaozha"
 tags: ["Self-Hosting", "Open Source", "Tutorial"]
 draft: false

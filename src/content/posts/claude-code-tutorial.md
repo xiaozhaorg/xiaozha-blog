@@ -1,7 +1,7 @@
 ---
-title: Claude Code 实战指南：终端里的 AI 编程代理怎么用？（2026 国内版）
+title: Claude Code 教程 2026：国内使用指南
 pubDatetime: "2026-07-30T06:18:32.994Z"
-description: Claude Code 是 Anthropic 推出的终端原生 AI 编程代理。本文从安装配置讲到实战命令，重点详解国内开发者如何通过 CC Switch、阿里云百炼、QuickRouter 等方案无障碍使用，含 5 个真实场景案例。
+description: Claude Code 终端 AI 编程代理实战：安装配置到实战命令，重点讲国内用 CC Switch 等方案无障碍使用。
 author: 小吒
 tags:
   - AI

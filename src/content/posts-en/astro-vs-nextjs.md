@@ -1,7 +1,7 @@
 ---
-title: "Astro vs Next.js: Ultimate Static Blog Framework Comparison (2026)"
+title: "Astro vs Next.js 2026: Static Blog Pick"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "In-depth comparison of Astro and Next.js: developer experience, performance, ecosystem, and SEO. Which framework is the best choice for your static blog or content site in 2026?"
+description: "Astro vs Next.js compared on performance, developer experience, ecosystem, and SEO for static blogs in 2026."
 author: "Xiaozha"
 tags: ["Tutorial", "Blogging", "Development Tools"]
 draft: false

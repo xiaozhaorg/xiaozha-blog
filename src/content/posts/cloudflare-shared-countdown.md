@@ -1,7 +1,7 @@
 ---
-title: 零成本搭建共享倒计时器｜Cloudflare Pages 实战
+title: 共享倒计时器搭建：Cloudflare Pages 免费
 pubDatetime: "2026-09-09T00:00:00.000Z"
-description: 使用 Cloudflare Pages 部署在线共享倒计时器，支持多人同步查看剩余时间，适合活动倒计时、任务计时、会议提醒等场景。
+description: 用 Cloudflare Pages 零成本部署共享倒计时器，生成链接多人同步查看，适合活动、任务和考试提醒。
 author: 小吒
 tags:
   - Cloudflare

@@ -1,7 +1,7 @@
 ---
-title: 20块买一年的.COM顶级域名！错过拍大腿！
+title: .COM 域名首年 20 元：Spaceship 优惠码
 pubDatetime: "2026-04-11T00:00:00.000Z"
-description: 使用 Spaceship 优惠码 COMPROS，首年 20 元注册 .COM 顶级域名，附注册步骤、风控提醒和续费价格说明。
+description: Spaceship 优惠码 COMPROS 首年 20 元注册 .COM 顶级域名，附注册步骤、风控提醒和续费价格说明。
 author: 小吒
 tags:
   - 资源分享

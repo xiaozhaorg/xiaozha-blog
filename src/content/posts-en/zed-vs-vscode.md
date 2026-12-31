@@ -1,7 +1,7 @@
 ---
-title: "Zed Editor Hands-On Review: How Powerful Is the So-Called Fastest Code Editor?"
+title: "Zed Editor Review: How Fast Is It Really?"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Zed is a code editor written in Rust that promises GPU-accelerated rendering and top-tier speed. This hands-on review puts Zed through its paces, compares it with VS Code and Sublime Text, and tells you whether it's worth a try."
+description: "Zed is a Rust code editor with GPU-accelerated rendering. Hands-on review vs VS Code and Sublime Text."
 author: "Xiaozha"
 tags: ["Development Tools", "Tutorial"]
 draft: false

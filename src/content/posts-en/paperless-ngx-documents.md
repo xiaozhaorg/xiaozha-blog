@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx: Scan It In, Search It Later"
 pubDatetime: "2026-12-29T06:00:00.000Z"
-description: "Warranty cards, invoices, contracts, medical reports — useless for months, then impossible to find when you need them. Paperless-ngx is an open-source, self-hosted document management system: drop in a scan and it runs OCR, tags it and indexes it, so a keyword search in your browser finds it years later, with files kept on your own disk."
+description: "Paperless-ngx is a self-hosted document manager: OCR, tagging and full-text search make every scan findable, files on your own disk."
 author: 小吒
 tags:
   - open source

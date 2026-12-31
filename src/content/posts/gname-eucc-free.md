@@ -1,7 +1,7 @@
 ---
-title: 白嫖福利！Gname 免费注册 3 个 eu.cc 域名，无需信用卡
+title: Gname 免费 eu.cc 域名：可注册3个
 pubDatetime: "2026-07-05T00:00:00.000Z"
-description: Gname 推出免费 eu.cc 域名注册活动，普通用户可免费注册 3 个，无需信用卡，0 成本拥有专属域名！
+description: Gname 免费注册 eu.cc 域名活动：普通用户可免费注册3个，无需信用卡，附 Cloudflare 绑定用法。
 author: 小吒
 tags:
   - 资源分享

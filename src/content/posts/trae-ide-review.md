@@ -1,7 +1,7 @@
 ---
-title: Trae IDE 深度体验：字节出品的 AI 原生编辑器，到底值不值得用？
+title: Trae IDE 体验：字节 AI 编辑器值得用吗
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: Trae 是字节跳动推出的 AI 原生 IDE，本文深度体验其 Builder 模式、Chat 模式，对比 Cursor、VS Code，告诉你是否值得切换。
+description: Trae 是字节跳动的 AI 原生 IDE，深度体验 Builder 与 Chat 模式，对比 Cursor、VS Code，值不值得切换。
 author: 小吒
 tags:
   - AI

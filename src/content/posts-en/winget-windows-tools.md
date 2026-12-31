@@ -1,7 +1,7 @@
 ---
-title: "The Complete Guide to winget: Stop Installing Software Manually on Windows"
+title: "winget Guide: Install Windows Apps by Command"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "A tutorial on installing software from the command line with winget, the Windows package manager — faster and more stable than Scoop. Covers common commands, script automation, and batch installs."
+description: "Install Windows software from the command line with winget: common commands, batch installs, automation, and winget vs Scoop."
 author: "Xiaozha"
 tags: ["Development Tools", "Tutorial"]
 draft: false

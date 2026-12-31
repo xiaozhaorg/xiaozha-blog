@@ -1,7 +1,7 @@
 ---
-title: "写代码前先跟 AI 把需求说清楚：Spec Kit 从装到用"
+title: "Spec Kit 教程：先写规格再让 AI 写代码"
 pubDatetime: "2026-11-24T00:00:00.000Z"
-description: "你描述一个功能，AI 写了很多代码，方向却从第二步就跑偏。Spec Kit 让你先把规格写清楚，AI 照着做，做完还能自动查有没有跑偏。这篇教你怎么装、怎么走一遍流程，以及什么时候其实不用这么麻烦。"
+description: "Spec Kit 让 AI 照规格写代码、做完自动查跑偏，这篇讲安装、完整流程，以及什么时候不用这么麻烦。"
 author: 小吒
 tags:
   - AI 编程

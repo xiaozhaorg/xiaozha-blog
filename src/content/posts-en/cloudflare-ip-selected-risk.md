@@ -1,7 +1,7 @@
 ---
-title: "Do Cloudflare's Fast IPs Stop Working? Auto-Switching and When to Bother"
+title: "Do Cloudflare Fast IPs Expire? Auto-Switching"
 pubDatetime: "2026-12-04T00:00:00.000Z"
-description: "Picking fast Cloudflare IPs is not a one-time fix. Here's why those IPs degrade, how to tell a bad IP from a broken origin, how to auto-switch, and when the whole exercise isn't worth it."
+description: "Why optimized Cloudflare IPs degrade, how to tell a bad IP from a broken origin, and how to auto-switch."
 author: 小吒
 tags:
   - Cloudflare

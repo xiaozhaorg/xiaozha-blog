@@ -1,7 +1,7 @@
 ---
-title: 零成本部署在线计算器工具站｜Cloudflare Pages 实战指南
+title: 在线计算器工具站：Cloudflare Pages 部署
 pubDatetime: "2026-09-09T00:00:00.000Z"
-description: 手把手教你用 Cloudflare Pages 部署一个多功能在线计算器，支持房贷、个税、BMI 等计算，纯前端零服务器成本。
+description: 用 Cloudflare Pages 零成本部署多功能在线计算器工具站，房贷、个税、BMI 全有，纯前端零服务器成本。
 author: 小吒
 tags:
   - Cloudflare

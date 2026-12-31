@@ -1,7 +1,7 @@
 ---
-title: "Alibaba Cloud ESA Free Tier: Unlimited-Traffic Global CDN, Free for Good?"
+title: "Alibaba ESA Free CDN: Unlimited Traffic"
 pubDatetime: "2026-12-21T00:00:00.000Z"
-description: Alibaba Cloud's Edge Security Acceleration (ESA) free tier is permanently free with unlimited traffic and no invitation code, bundling CDN, WAF, DDoS protection and edge functions. This guide covers exactly what's free, how to activate it in three steps, why mainland China is excluded, and how it compares with EdgeOne and Cloudflare.
+description: Alibaba Cloud ESA free tier: permanently free, unlimited traffic, CDN plus WAF and DDoS protection. Setup and comparisons.
 author: 小吒
 tags:
   - CDN

@@ -1,8 +1,8 @@
 ---
-title: NAS 折腾指南：从硬件选购到系统搭建，打造你的家庭数据中心
+title: NAS 折腾指南：从硬件选购到系统搭建
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: 手把手 DIY 一台 NAS：两档硬件选购清单、TrueNAS/Unraid/OMV 系统对比与安装、ZFS 存储池配置、Cloudflare Tunnel 远程访问、影音库与照片备份方案。
+description: 手把手 DIY NAS：两档硬件清单、TrueNAS/Unraid/OMV 对比安装、ZFS 存储池与远程访问，打造家庭数据中心。
 author: 小吒
 tags:
   - 教程

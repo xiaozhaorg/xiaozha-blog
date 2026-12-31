@@ -1,8 +1,8 @@
 ---
-title: Windows 包管理器 winget 完全指南：告别手动下载安装软件
+title: winget 完全指南：一条命令装软件
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Windows 包管理器 winget 完全指南：安装、常用命令、批量安装开发环境、结合 PowerShell 自动化、推荐软件包清单，以及与 Scoop 的选型对比。
+description: Windows 包管理器 winget 指南：常用命令、批量安装开发环境、PowerShell 自动化，以及与 Scoop 怎么选。
 author: 小吒
 tags:
   - 免费工具

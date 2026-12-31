@@ -1,7 +1,7 @@
 ---
-title: NextChat 部署指南：Vercel 一键部署专属 AI 助手，支持 DeepSeek 等 16+ 大模型
+title: NextChat 部署：Vercel 一键自建 AI 助手
 pubDatetime: "2026-06-03T00:00:00.000Z"
-description: 零成本部署私人 AI 聊天助手，支持 OpenAI、Claude、DeepSeek、Gemini 等主流大模型，本地存储保护隐私
+description: NextChat 部署指南：Vercel 零成本自建 AI 聊天助手，支持 DeepSeek、Claude 等 16+ 大模型，数据本地存。
 author: 小吒
 tags:
   - AI

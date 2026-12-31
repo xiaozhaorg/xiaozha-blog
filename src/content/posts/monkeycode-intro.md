@@ -1,7 +1,7 @@
 ---
-title: MonkeyCode 是什么？浏览器里跑云端开发环境，适合谁用
+title: MonkeyCode 是什么？浏览器里的云端开发环境
 pubDatetime: "2026-07-06T00:00:00.000Z"
-description: MonkeyCode 是长亭科技开源的企业级 AI 开发平台，浏览器打开即用云端开发环境，支持私有化部署和国产模型。这篇讲清它能干什么、和 Cursor 这类工具有什么不同。
+description: MonkeyCode 是长亭科技开源的企业级 AI 开发平台，浏览器即用云端环境，支持私有化部署，这篇讲它与 Cursor 的区别。
 author: 小吒
 tags:
   - AI

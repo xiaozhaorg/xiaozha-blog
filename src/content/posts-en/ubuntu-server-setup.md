@@ -1,5 +1,5 @@
 ---
-title: "Ubuntu Server Initial Setup: 10 Things to Do on a Fresh Server"
+title: "Ubuntu Server Setup: 10 First Steps"
 pubDatetime: "2026-07-21T00:00:00.000Z"
 description: "10 essential steps for Ubuntu Server initial setup: SSH security, firewall, auto-updates, timezone, Docker, monitoring. A complete hardening checklist."
 author: "Xiaozha"

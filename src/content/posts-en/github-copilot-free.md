@@ -1,7 +1,7 @@
 ---
-title: "GitHub Copilot Free Deep Dive: Is It Good Enough? A Hands-On Review"
+title: "GitHub Copilot Free: Is It Good Enough?"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "GitHub Copilot now has a free tier. This hands-on review tests its features and limits and compares it with free alternatives like Codeium and Tabnine to help you decide whether the free version is good enough."
+description: "Hands-on with GitHub Copilot free tier, compared with Codeium and Tabnine — limits, and whether to pay."
 author: "Xiaozha"
 tags: ["AI", "AI Coding", "Development Tools", "Free Tools"]
 draft: false

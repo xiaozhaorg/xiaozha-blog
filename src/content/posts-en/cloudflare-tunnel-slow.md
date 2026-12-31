@@ -1,7 +1,7 @@
 ---
-title: "Cloudflare Tunnel Slow? Find the Bottleneck, Then Fix It"
+title: "Cloudflare Tunnel Slow? Find the Bottleneck"
 pubDatetime: "2026-12-02T00:00:00.000Z"
-description: "Your Cloudflare Tunnel works, but pages take seconds to load, Jellyfin buffers, and Nextcloud uploads time out. Slowness has more than one cause. Split the path into local, tunnel, edge and client, find which segment is actually slow, then apply the right fix."
+description: "Pages load slowly and Jellyfin buffers over Cloudflare Tunnel? Split the path, find the slow segment, fix it."
 author: "Xiaozha"
 tags: ["Cloudflare", "Tutorial", "Self-Hosted"]
 draft: false

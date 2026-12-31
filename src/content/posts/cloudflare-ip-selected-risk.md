@@ -1,7 +1,7 @@
 ---
-title: "Cloudflare 优选 IP 会被封吗：多久失效、怎么自动切换，以及值不值得折腾"
+title: "Cloudflare 优选 IP 会失效吗？自动切换"
 pubDatetime: "2026-12-04T00:00:00.000Z"
-description: "优选 IP 不是配一次就一劳永逸。这篇讲它为什么会失效、怎么判断慢到底是 IP 的问题还是源站的问题、自动切换怎么做，以及什么情况下根本不用折腾。"
+description: "Cloudflare 优选 IP 为什么会失效、慢和 502 怎么定位、自动切换怎么做，以及什么情况不用折腾。"
 author: 小吒
 tags:
   - Cloudflare

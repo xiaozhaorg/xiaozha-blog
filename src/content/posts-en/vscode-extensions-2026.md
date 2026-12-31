@@ -1,7 +1,7 @@
 ---
-title: "20 Must-Have VS Code Extensions in 2026: Tools That Double Your Productivity"
+title: "20 Must-Have VS Code Extensions for 2026"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "A curated list of the 20 most essential VS Code extensions to install in 2026, covering AI coding assistants, code formatting, Git enhancements, productivity tools, themes, and remote development."
+description: "20 essential VS Code extensions for 2026: AI coding, Git, productivity, themes and remote development, with install commands."
 author: "Xiaozha"
 tags: ["Development Tools", "Tutorial", "Free Tools"]
 draft: false

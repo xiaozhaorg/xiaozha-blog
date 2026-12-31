@@ -1,7 +1,7 @@
 ---
-title: "Astro Bilingual Site SEO: 5 Pitfalls You Only Catch With a Full Audit"
+title: "Astro Bilingual SEO: 5 Pitfalls to Avoid"
 pubDatetime: "2026-10-23T00:00:00.000Z"
-description: "Five SEO pitfalls I hit after migrating this blog from NotionNext to Astro 7 — hreflang trailing slashes, tag pages pointing at 404s, a noindex URL inside the sitemap, and a CRLF line ending that silently broke frontmatter parsing. Each with symptom, root cause, and fix."
+description: "Five SEO pitfalls after migrating to Astro: hreflang, sitemap, noindex, and a CRLF trap. Symptoms, causes, and fixes."
 author: "Xiaozha"
 tags: ["Tutorial", "Blogging", "Development Tools"]
 draft: false

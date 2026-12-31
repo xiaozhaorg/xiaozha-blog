@@ -1,7 +1,7 @@
 ---
-title: 不买服务器，用 Cloudflare 搭一个能自动发货的发卡商城
+title: CFFK 发卡商城：Cloudflare 免费部署
 pubDatetime: "2026-12-20T10:00:00.000Z"
-description: "CFFK 是跑在 Cloudflare Workers 上的开源数字商品商城，支持卡密自动发货、多支付渠道、会员订单、消息通知和一键部署。这篇按官方 README 讲清它能干什么、部署要填什么、以及免费额度的真实边界。"
+description: "CFFK 是跑在 Cloudflare Workers 上的开源发卡商城，卡密自动发货、多支付渠道，一键部署不用买服务器。"
 author: 小吒
 tags:
   - 工具

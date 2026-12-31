@@ -1,7 +1,7 @@
 ---
-title: "Freebie Alert! Register 3 eu.cc Domains for Free on Gname — No Credit Card Needed"
+title: "Gname: Register 3 Free eu.cc Domains, No Card Needed"
 pubDatetime: "2026-07-05T00:00:00.000Z"
-description: "Gname is running a free eu.cc domain promotion — regular users can register up to 3 domains at no cost, no credit card required, so you can own a domain for $0!"
+description: "Gname free eu.cc domain promotion: register up to 3 domains free, no credit card required."
 author: "Xiaozha"
 tags: ["Domains", "Tutorial", "Free Tools"]
 draft: false

@@ -1,7 +1,7 @@
 ---
-title: "ChatGPT vs Claude vs Gemini 2026: Which AI Comes Out on Top?"
+title: "ChatGPT vs Claude vs Gemini 2026 Compared"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "A 2026 head-to-head comparison of ChatGPT, Claude, and Gemini across coding, reasoning, creative writing, multimodal capabilities, and API pricing, to help you find the best AI for your needs."
+description: "ChatGPT, Claude, and Gemini compared across coding, reasoning, writing, multimodal, and API pricing in 2026."
 author: "Xiaozha"
 tags: ["AI", "LLM"]
 draft: false

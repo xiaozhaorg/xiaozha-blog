@@ -1,7 +1,7 @@
 ---
-title: "Tired of Your TV's Cluttered Home Screen? Make It Look Like an Apple TV"
+title: "Aerial: A Clean Apple TV-Style TV Launcher"
 pubDatetime: "2026-12-22T08:00:00.000Z"
-description: "Your TV's home screen is a wall of recommendations, memberships and shopping entries, and Home keeps sending you back to it. Aerial swaps it for a clean Apple TV-style launcher, with your apps on a glass shelf and icon arranging done from your phone."
+description: "Aerial swaps your TV home screen for a clean Apple TV-style launcher, apps on a glass shelf, icons arranged from your phone."
 author: 小吒
 tags:
   - open source

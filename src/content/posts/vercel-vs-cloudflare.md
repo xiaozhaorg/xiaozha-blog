@@ -1,8 +1,8 @@
 ---
-title: Vercel vs Cloudflare Pages：静态网站部署终极对比，2026 谁更胜一筹？
+title: Vercel 与 Cloudflare Pages 对比
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: 深入对比 Vercel 和 Cloudflare Pages 的部署体验、CDN 性能、免费额度、边缘函数、数据库生态与域名管理，附决策框架与并排对比表，帮你在 2026 年选对托管平台。
+description: Vercel 与 Cloudflare Pages 对比：部署体验、CDN、免费额度、边缘函数与数据库生态，附决策框架。
 author: 小吒
 tags:
   - 教程

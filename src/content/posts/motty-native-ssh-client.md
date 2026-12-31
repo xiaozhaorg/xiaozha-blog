@@ -1,7 +1,7 @@
 ---
-title: "别再为传文件单独开个 WinSCP 了，这个 SSH 客户端一个窗口全包"
+title: "Motty SSH 客户端：终端传文件一个窗口全包"
 pubDatetime: "2026-12-24T02:00:00.000Z"
-description: "连服务器改个配置，终端开一个、传文件开 WinSCP、看后台再开浏览器，切得人烦躁。Motty 用 Go 写了个不套 webview 的原生窗口，终端、SFTP、端口转发、VNC/RDP 和 AI 助手全收进去，还能直接从 Xshell、MobaXterm、OpenSSH config 导入主机。这篇说说它顺手在哪、哪些地方得留神。"
+description: "Motty 是原生 SSH 客户端，终端、SFTP、端口转发和 VNC/RDP 收进一个窗口，可导入 Xshell 与 OpenSSH 主机配置。"
 author: 小吒
 tags:
   - 开源工具

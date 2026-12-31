@@ -1,5 +1,5 @@
 ---
-title: 零成本搭建 WordPress 博客｜免费虚拟主机完整教程
+title: 免费虚拟主机搭 WordPress 博客教程
 pubDatetime: "2026-09-09T00:00:00.000Z"
 description: 使用免费虚拟主机搭建 WordPress 博客，从注册到上线全流程，无需购买服务器，适合个人博客和项目展示。
 author: 小吒

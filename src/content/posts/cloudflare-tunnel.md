@@ -1,7 +1,7 @@
 ---
-title: 家里没公网 IP，怎么把 NAS 暴露到公网？Cloudflare Tunnel 一篇讲透
+title: Cloudflare Tunnel：NAS 内网穿透到公网
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: 没公网 IP、怕端口映射暴露路由器？Cloudflare Tunnel 从内网主动往外连，不用公网 IP、不开放入站端口，5 分钟把家里的 NAS、树莓派暴露到公网。
+description: 没公网 IP 也能用 Cloudflare Tunnel 把家里 NAS、树莓派暴露到公网，不用端口映射，5 分钟配好。
 author: 小吒
 tags:
   - Cloudflare

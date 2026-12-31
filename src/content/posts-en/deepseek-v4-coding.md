@@ -1,7 +1,7 @@
 ---
-title: "DeepSeek V4 Coding Benchmarked: 1/10 the Price of GPT-5.6? A Detailed Comparison"
+title: "DeepSeek V4 Coding Test: 1/10 the Price, Good Enough?"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "We benchmarked DeepSeek V4's coding ability against GPT-5.6 and Claude Sonnet 4. At just one-tenth the price, its performance holds its own. This article covers API usage and best practices."
+description: "DeepSeek V4 coding benchmarked against GPT-5.6 and Claude at one-tenth the price, with API usage and best practices."
 author: "Xiaozha"
 tags: ["AI", "LLM", "Tutorial"]
 draft: false

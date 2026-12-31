@@ -1,8 +1,8 @@
 ---
-title: n8n 自托管工作流自动化：Zapier 的开源替代，连接一切应用
+title: n8n 自托管自动化：Zapier 开源平替
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: n8n 是开源的工作流自动化工具，400+ 集成，可视化拖拽搭建工作流。本文详解核心概念、PostgreSQL + Redis 的 Docker 部署、备份策略、三个完整实战场景、执行模式与安全加固。
+description: n8n 是开源工作流自动化工具，400+ 集成可视化拖拽，自托管免费无限执行，这篇讲 Docker 部署与实战场景。
 author: 小吒
 tags:
   - 免费工具

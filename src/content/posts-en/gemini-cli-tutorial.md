@@ -1,7 +1,7 @@
 ---
 title: "Gemini CLI in Practice: The Free Terminal AI Coding Agent"
 pubDatetime: "2026-10-25T00:00:00.000Z"
-description: Sign in with a personal Google account and you get 1,000 requests a day and a 1M-token context window. This covers installing Gemini CLI, its three auth modes, hierarchical GEMINI.md context, sandbox and YOLO modes, MCP setup, and how it actually differs from Claude Code.
+description: "Gemini CLI guide: 1,000 free requests a day, install, auth modes, MCP setup, and how it differs from Claude Code."
 author: 小吒
 tags:
   - Tutorial

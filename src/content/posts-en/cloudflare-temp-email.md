@@ -1,7 +1,7 @@
 ---
-title: Every Signup Floods Your Inbox? Self-Host a Temporary Email on Cloudflare
+title: Self-Host Temporary Email on Cloudflare Free
 pubDatetime: "2026-12-20T22:00:00.000Z"
-description: "cloudflare_temp_email is a self-hosted temporary email service built entirely on Cloudflare's free services, with send/receive, attachments, SMTP/IMAP, Telegram and AI code extraction. This post covers what it does, how to deploy it, how it differs from a domain mailbox, and what to watch, all from the official README."
+description: "cloudflare_temp_email is a self-hosted temporary email on Cloudflare free services, with SMTP/IMAP and code extraction."
 author: 小吒
 tags:
   - tool

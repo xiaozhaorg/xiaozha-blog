@@ -1,7 +1,7 @@
 ---
-title: "Agent Skills 和 MCP 有什么区别？一张表讲清，再说说怎么配合"
+title: "Agent Skills 和 MCP 有什么区别？"
 pubDatetime: "2026-12-01T00:00:00.000Z"
-description: "MCP 和 Agent Skills 都是给 AI 加能力的，但一个管「能不能碰到」，一个管「碰到了怎么干」。这篇用实习生打比方讲清两者的分工，什么情况只用其中一个，什么情况两个一起上，以及我自己踩过的几个坑。"
+description: "MCP 管 AI 能不能碰到工具，Agent Skills 管碰到了怎么干。这篇讲清分工、何时单用、何时一起上。"
 author: 小吒
 tags:
   - AI

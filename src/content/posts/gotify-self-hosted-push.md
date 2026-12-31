@@ -1,7 +1,7 @@
 ---
-title: 服务器半夜挂了你却早上才发现？用 Gotify 把告警推到手机
+title: Gotify 自托管推送：服务器告警直达手机
 pubDatetime: "2026-12-20T12:00:00.000Z"
-description: "Gotify 是一个能自己搭建的消息推送服务，几行命令装好，脚本里一条 curl 就能把告警推到手机。这篇按官方 README 和 API 文档讲清它是什么、怎么部署、怎么发第一条消息，以及 iOS 端怎么办。"
+description: "Gotify 是可自建的消息推送服务，几行命令部署，脚本里一条 curl 就把服务器告警推到手机，不依赖第三方。"
 author: 小吒
 tags:
   - 工具

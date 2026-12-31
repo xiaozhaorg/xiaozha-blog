@@ -1,7 +1,7 @@
 ---
-title: "Self-Hosted Backup Guide: Don't Let a Dead Drive Take Everything"
+title: "Self-Hosted Backup Guide: The 3-2-1 Rule"
 pubDatetime: "2026-10-24T00:00:00.000Z"
-description: "The biggest risk in self-hosting is not being hacked, it is a drive quietly dying. Covers the 3-2-1 rule, encrypted incremental backups with Restic, database dumps, automation, retention policies, and how to verify a backup can actually be restored."
+description: "Self-hosted backup guide: the 3-2-1 rule, encrypted Restic backups, database dumps, retention and verifying restores work."
 author: "Xiaozha"
 tags: ["Self-Hosting", "Open Source", "Tutorial", "Free Tools"]
 draft: false

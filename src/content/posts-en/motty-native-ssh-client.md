@@ -1,7 +1,7 @@
 ---
-title: "Stop Opening WinSCP Just to Move a File. This SSH Client Does It All in One Window"
+title: "Motty SSH Client: Terminal and Files in One Window"
 pubDatetime: "2026-12-24T02:00:00.000Z"
-description: "You edit a config over SSH, open WinSCP to upload a file, then open a browser tab for the monitoring panel. Motty folds the terminal, SFTP, port forwards, VNC/RDP and an AI assistant into one native window built in Go with no webview. Here's what feels good and what to watch out for."
+description: "Motty folds SSH terminal, SFTP, port forwards and VNC/RDP into one native window, importing Xshell and OpenSSH hosts."
 author: 小吒
 tags:
   - open source

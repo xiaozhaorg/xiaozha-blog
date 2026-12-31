@@ -1,8 +1,8 @@
 ---
-title: Uptime Kuma 自建监控：免费替代 UptimeRobot，漂亮又强大
+title: Uptime Kuma：免费自建网站监控
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Uptime Kuma 自托管监控完全指南：Docker 部署、HTTP/TCP/Ping/DNS/推送等监控类型、Telegram 与 Ntfy 等告警配置、公开状态页、SSL 证书监控、Cloudflare Tunnel 暴露与备份迁移。
+description: Uptime Kuma 自托管监控：Docker 部署、多种监控类型、Telegram 告警、公开状态页与 SSL 证书监控。
 author: 小吒
 tags:
   - 免费工具

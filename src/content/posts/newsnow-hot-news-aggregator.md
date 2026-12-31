@@ -1,7 +1,7 @@
 ---
-title: 刷热榜要开八个 App？用 NewsNow 自己搭一个干净的聚合页
+title: NewsNow 热榜聚合：八个平台一页刷完
 pubDatetime: "2026-12-20T14:00:00.000Z"
-description: "NewsNow 是一个能把多个平台热榜聚到一个页面的开源项目，界面干净，能部署到 Cloudflare Pages/Vercel，也能 Docker 自建，还支持 MCP。这篇按官方 README 讲清它是什么、怎么部署、怎么配，以及当前版本要注意的过渡状态。"
+description: "NewsNow 开源热榜聚合页，微博、知乎、B站等平台热点聚到一个干净界面，可部署 Cloudflare 或 Docker 自建。"
 author: 小吒
 tags:
   - 工具

@@ -1,7 +1,7 @@
 ---
-title: "Getting AI to Cite Your Website: llms.txt and GEO in Practice"
+title: "llms.txt and GEO: Get AI to Cite Your Website"
 pubDatetime: "2026-10-25T00:00:00.000Z"
-description: "More people now ask ChatGPT, DeepSeek, or Perplexity first instead of searching. This is how a personal blog gets cited by AI: the two kinds of AI crawlers in robots.txt, how to write llms.txt, generating llms-full.txt, per-platform source preferences, and a real audit of this site."
+description: "How a personal blog gets cited by ChatGPT and DeepSeek: llms.txt, AI crawler rules, and a real audit of this site."
 author: 小吒
 tags:
   - Tutorial

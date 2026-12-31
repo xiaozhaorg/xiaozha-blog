@@ -1,7 +1,7 @@
 ---
-title: Cloudflare 国内加速实战：优选 IP 配置指南
+title: Cloudflare 优选 IP：国内加速配置指南
 pubDatetime: "2026-07-05T00:00:00.000Z"
-description: 网站管理员专属！通过优选IP + DNS解析实现全站加速，让所有国内访客都能享受低延迟访问体验。
+description: Cloudflare 国内加速实战：本地测速选优选 IP，配合 DNS 分线路解析，让国内访客低延迟访问你的网站。
 author: 小吒
 tags:
   - Cloudflare

@@ -1,7 +1,7 @@
 ---
-title: 零成本搭建在线地址生成器｜Cloudflare Pages 实战教程
+title: Cloudflare 部署在线地址生成器教程
 pubDatetime: "2026-09-09T00:00:00.000Z"
-description: 使用 Cloudflare Pages 部署在线地址生成器，支持生成虚拟姓名、电话、邮箱、街道、城市等测试数据，开发测试必备工具。
+description: 用 Cloudflare Pages 零成本部署在线地址生成器，批量生成姓名电话邮箱地址等测试数据，开发测试必备。
 author: 小吒
 tags:
   - Cloudflare

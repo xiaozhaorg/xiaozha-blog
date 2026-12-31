@@ -1,7 +1,7 @@
 ---
-title: "Uptime Kuma: Self-Hosted Monitoring — Free UptimeRobot Alternative"
+title: "Uptime Kuma: Free Self-Hosted Monitoring"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Complete Uptime Kuma tutorial. Self-hosted uptime monitoring with HTTP, TCP, Ping, DNS checks. Beautiful UI + alert notifications. Free replacement for UptimeRobot."
+description: "Uptime Kuma tutorial: self-hosted monitoring with HTTP, TCP, Ping and DNS checks, alerts and a status page. Free UptimeRobot alternative."
 author: "Xiaozha"
 tags: ["Self-Hosting", "Open Source", "Tutorial"]
 draft: false

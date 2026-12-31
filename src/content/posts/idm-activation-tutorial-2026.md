@@ -1,7 +1,7 @@
 ---
 title: IDM 安装激活完整教程（2026年最新）
 pubDatetime: "2026-07-29T00:00:00.000Z"
-description: Internet Download Manager (IDM) 是一款功能强大的下载加速工具，本文介绍如何通过开源脚本实现 IDM 的激活。
+description: IDM 是下载加速工具，本文介绍如何用开源脚本完成 IDM 激活，并提醒支持正版。
 author: 小吒
 tags:
   - 软件教程

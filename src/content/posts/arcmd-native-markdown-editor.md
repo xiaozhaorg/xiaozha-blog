@@ -1,7 +1,7 @@
 ---
-title: "100 万字符的 Markdown 里连打 100 次，ArcMD 把耗时和测量口径都贴出来了"
+title: "ArcMD Markdown 编辑器：长文不卡顿"
 pubDatetime: "2026-12-24T09:00:00.000Z"
-description: "长 Markdown 写到几万字，光标开始跟不上手指，很多人第一反应是换编辑器。纯 Go 加 MyGo 写的 ArcMD 没有套 Electron 和 WebView，附带 Arc 风格界面、图片手绘批注、知识卡片与 CLI。它最值得看的是那份性能表，连硬件配置和「不含 GPU 光栅化」都写清了。这篇按官方 README 讲清能用到什么、数字该怎么看。"
+description: "ArcMD 是纯 Go 写的本地 Markdown 编辑器，不套 Electron，长文档打字不卡，附图片批注、知识卡片与 CLI。"
 author: 小吒
 tags:
   - 开源工具

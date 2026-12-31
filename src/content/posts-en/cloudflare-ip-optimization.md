@@ -1,7 +1,7 @@
 ---
-title: "Cloudflare Speed Optimization for Mainland China: Optimized IP Setup Guide"
+title: "Cloudflare Fast IPs: Speed Up China Access"
 pubDatetime: "2026-07-05T00:00:00.000Z"
-description: "Made for website administrators! Speed up your whole site with optimized IPs + DNS resolution, so every visitor from mainland China enjoys low-latency access."
+description: "Speed up Cloudflare in mainland China with optimized IPs and DNS setup, so visitors get low-latency access."
 author: "Xiaozha"
 tags: ["Cloudflare", "Tutorial"]
 draft: false

@@ -1,7 +1,7 @@
 ---
-title: Pi-hole 全网广告拦截：一个 DNS 黑洞，让全家设备告别广告
+title: Pi-hole 全网广告拦截：一个 DNS 全搞定
 pubDatetime: "2026-10-24T00:00:00.000Z"
-description: Pi-hole 是自托管 DNS 广告拦截方案，网络级生效，无需在任何设备装软件。本文讲清 DNS sinkhole 原理、Pi-hole v6 Docker 部署、路由器配置、屏蔽列表、分组规则、加密 DNS 与双机冗余。
+description: Pi-hole 自托管 DNS 广告拦截，网络级生效不用装软件，含 v6 Docker 部署、路由器配置和屏蔽列表。
 author: 小吒
 tags:
   - 免费工具

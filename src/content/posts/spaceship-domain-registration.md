@@ -1,7 +1,7 @@
 ---
-title: 注册域名还在被首年 1 美元、续费翻倍套路？看看 Spaceship 的按成本价
+title: Spaceship 域名注册：按成本价不加价
 pubDatetime: "2026-12-20T22:10:00.000Z"
-description: "Spaceship 是主打'按成本价注册与续费、不加价'的域名注册商，.com 官网当前 $9.48。这篇讲清它的省钱逻辑、DNS 自由、适合谁，以及续费与背后的注意事项。价格核对 2026-12-20，以官网实时为准。"
+description: "Spaceship 按成本价注册续费域名、不加价，.com 当前 $9.48，DNS 自由配置，讲清省钱逻辑与注意事项。"
 author: 小吒
 tags:
   - 域名

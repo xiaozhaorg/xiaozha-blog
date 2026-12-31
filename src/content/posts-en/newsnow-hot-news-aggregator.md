@@ -1,7 +1,7 @@
 ---
-title: Eight Apps Just to Check the Trends? Self-Host a Clean NewsNow Feed
+title: NewsNow: All Trending Lists on One Clean Page
 pubDatetime: "2026-12-20T14:00:00.000Z"
-description: "NewsNow is an open-source aggregator that pulls multiple platforms' trending lists into one clean page. Deploy it on Cloudflare Pages/Vercel or with Docker, and it even supports MCP. This post covers what it is, how to deploy and configure it, and the transition state to know about, all from the official README."
+description: "NewsNow is an open-source aggregator pulling multiple platforms' trending lists into one clean page. Deploy on Cloudflare Pages, Vercel or Docker."
 author: 小吒
 tags:
   - tool

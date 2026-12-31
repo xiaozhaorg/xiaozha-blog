@@ -1,7 +1,7 @@
 ---
-title: Paying for a Link Shortener? Self-Host Sink on Cloudflare's Free Tier, Analytics Included
+title: Sink: Self-Hosted Short Links on Cloudflare
 pubDatetime: "2026-12-20T17:00:00.000Z"
-description: "Sink is an open-source link shortener that runs entirely on Cloudflare, with click analytics, custom slugs, passwords, expiry, device/country routing, QR codes and MCP. This post covers what it is, how to deploy it, who it's for, and what to watch, all from the official README."
+description: "Sink is an open-source link shortener running entirely on Cloudflare, with click analytics, custom slugs, passwords and QR codes."
 author: 小吒
 tags:
   - tool

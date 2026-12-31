@@ -1,8 +1,8 @@
 ---
-title: Mealie 自建菜谱应用：告别下厨房广告，掌控你的私人厨房
+title: Mealie 自建菜谱：告别下厨房广告
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Mealie 是开源的自托管菜谱管理应用，支持网页爬取菜谱、膳食计划、购物清单、食材归类。本文详解 Docker 部署、两种添加菜谱方式、实用功能与家庭共享实践。
+description: Mealie 是开源自托管菜谱管理，网页爬取菜谱、膳食计划和购物清单一应俱全，这篇讲 Docker 部署与家庭共享。
 author: 小吒
 tags:
   - 免费工具

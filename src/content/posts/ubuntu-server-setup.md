@@ -1,8 +1,8 @@
 ---
-title: Ubuntu Server 初始化配置：拿到新服务器必做的 10 件事
+title: Ubuntu Server 初始化：新服务器必做 10 件事
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: 新服务器到手第一件事做什么？这份 Ubuntu Server 初始化清单覆盖更新源、普通用户、SSH 密钥登录与加固、UFW 防火墙、时区、Docker、自动安全更新、Fail2ban、Swap 和监控，附一键脚本。
+description: Ubuntu Server 初始化清单：更新源、SSH 密钥加固、UFW 防火墙、Docker、自动安全更新，附一键脚本。
 author: 小吒
 tags:
   - 教程

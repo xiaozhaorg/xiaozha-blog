@@ -1,7 +1,7 @@
 ---
-title: "Build a Free Shared Countdown Timer on Cloudflare Pages"
+title: "Free Shared Countdown Timer on Cloudflare Pages"
 pubDatetime: "2026-09-09T00:00:00.000Z"
-description: "Deploy a shared countdown timer on Cloudflare Pages. Multiple people can view the same countdown simultaneously. Perfect for events, deadlines, launches."
+description: "Deploy a shared countdown timer on Cloudflare Pages. One link, everyone sees the same countdown in sync."
 author: "Xiaozha"
 tags: ["Cloudflare", "Free Tools", "Project"]
 draft: false

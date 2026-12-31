@@ -1,7 +1,7 @@
 ---
-title: 🚀 免费内网穿透！Cloudflare Tunnel 实战教程，让本地AI服务触达全球
+title: Cloudflare Tunnel 教程：免费内网穿透实战
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: 手把手教你使用 Cloudflare Tunnel 免费实现内网穿透，无需公网IP，将本地AI服务、NAS、开发环境安全暴露到公网，全球可访问。
+description: Cloudflare Tunnel 免费内网穿透教程：无需公网 IP，把本地 AI 服务、NAS、开发环境安全暴露到公网。
 author: 小吒
 tags:
   - Cloudflare

@@ -1,7 +1,7 @@
 ---
-title: "受够了国产电视那套桌面？换成 Apple TV 那样干净的一块"
+title: "Aerial 电视桌面：换成 Apple TV 的干净"
 pubDatetime: "2026-12-22T08:00:00.000Z"
-description: "国产电视开机满屏推荐、会员、购物入口，按个主页键还老回厂商那套。Aerial 能把桌面换成 Apple TV 那样干净的一块，常用 App 摆在最底下，图标扫个码在手机上拖就行，还能设成开机直接进 HDMI。"
+description: "Aerial 给国产安卓电视换上 Apple TV 式干净桌面，常用 App 摆最底下，图标手机扫码拖拽，还能开机直进 HDMI。"
 author: 小吒
 tags:
   - 开源工具

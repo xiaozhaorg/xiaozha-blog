@@ -1,7 +1,7 @@
 ---
-title: Paid for Several Cloud Drives, Still Hunting Files One by One? Unify Them With OpenList
+title: OpenList: Unify 45 Cloud Drives in One Page
 pubDatetime: "2026-12-20T11:00:00.000Z"
-description: "OpenList is a community fork of AList that brings 45 cloud drives and storage services into one page, with online preview, WebDAV, offline downloads and multi-threaded acceleration. This post covers what it is, how it relates to AList, how to deploy it, and the current version's gotchas, all from the official README and docs."
+description: "OpenList, a community fork of AList, brings 45 cloud drives into one page with preview, WebDAV and offline downloads."
 author: 小吒
 tags:
   - tool

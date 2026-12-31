@@ -1,7 +1,7 @@
 ---
-title: "NectarLink: Phone Notifications, Files and Clipboard on Your PC, Without Three Apps"
+title: "NectarLink: Phone Notifications and Files on Your PC"
 pubDatetime: "2026-12-22T03:00:00.000Z"
-description: "Phone Link for notifications, LocalSend for files, KDE Connect for the clipboard — three apps, three setups. NectarLink folds them into one: local-first, end-to-end encrypted, no account. Here's what it replaces, how to install it, and where it still falls short."
+description: "NectarLink folds phone notifications, file transfer and clipboard sync into one app, local-first and end-to-end encrypted."
 author: 小吒
 tags:
   - open source

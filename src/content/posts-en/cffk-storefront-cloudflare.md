@@ -1,7 +1,7 @@
 ---
-title: Build a Self-Hosted Storefront With Auto Delivery on Cloudflare, No Server
+title: CFFK: Auto-Delivery Store on Cloudflare
 pubDatetime: "2026-12-20T10:00:00.000Z"
-description: "CFFK is an open-source digital goods storefront on Cloudflare Workers with license-key auto delivery, multiple payment channels, member orders, notifications, and one-click deploy. This guide covers its features, deploy variables, and the real limits of free hosting, based on the official README."
+description: "CFFK is an open-source digital goods storefront on Cloudflare Workers with license-key auto delivery and one-click deploy."
 author: 小吒
 tags:
   - Tool

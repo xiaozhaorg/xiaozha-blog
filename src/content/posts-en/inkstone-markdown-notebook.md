@@ -1,7 +1,7 @@
 ---
-title: Want Self-Hosted Notes Without a Server? Inkstone Runs Markdown on Cloudflare
+title: Inkstone: Self-Hosted Markdown Notes on Cloudflare
 pubDatetime: "2026-12-20T16:00:00.000Z"
-description: "Inkstone is a self-hosted Markdown notebook running on Cloudflare Workers, with backlinks, full-text search, offline editing, multi-device sync, private AI, and MCP. This post covers what it is, how to deploy it, how it compares, and what to watch, all from the official README."
+description: "Inkstone is a self-hosted Markdown notebook on Cloudflare Workers with backlinks, full-text search and multi-device sync."
 author: 小吒
 tags:
   - tool

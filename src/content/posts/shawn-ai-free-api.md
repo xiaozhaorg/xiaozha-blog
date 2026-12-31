@@ -1,7 +1,7 @@
 ---
-title: 薅羊毛！肖恩AI 免费大模型 API 中转站，注册即送 7000 额度（附接入教程）
+title: 肖恩AI 免费 API 中转：注册送 7000 额度
 pubDatetime: "2026-07-31T04:53:41.260Z"
-description: 肖恩AI 是一个免费的大模型 API 中转平台,聚合了 GPT-5.5、Claude Opus 4.7、Gemini 3.1、DeepSeek-V4 等数百款主流模型。新用户注册即送 5000 额度,通过邀请码注册再得 2000,每日签到 1000~3000 额度,本文详解注册流程和接入 CherryStudio、Claude Code、SillyTavern 的方法。
+description: 肖恩AI 免费大模型 API 中转，聚合 GPT、Claude、Gemini、DeepSeek 等模型，注册送额度，附接入教程。
 author: 小吒
 tags:
   - AI

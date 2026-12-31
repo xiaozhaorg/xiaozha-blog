@@ -1,7 +1,7 @@
 ---
-title: "Free Online Image Compression Tool on Cloudflare Pages"
+title: "Free Image Compressor on Cloudflare Pages"
 pubDatetime: "2026-09-09T00:00:00.000Z"
-description: "Deploy a free image compression tool on Cloudflare Pages. Supports JPG, PNG, WebP conversion. Pure frontend, no server, privacy-safe."
+description: "Deploy a free image compression tool on Cloudflare Pages. JPG, PNG and WebP support, pure frontend, privacy-safe."
 author: "Xiaozha"
 tags: ["Cloudflare", "Free Tools", "Project"]
 draft: false

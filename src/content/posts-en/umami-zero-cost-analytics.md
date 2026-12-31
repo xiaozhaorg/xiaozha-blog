@@ -1,7 +1,7 @@
 ---
-title: Want Your Own Site Analytics Without a Monthly Bill? Umami Runs on Free Tiers
+title: "Umami Analytics: Open Source, Zero-Cost Hosting"
 pubDatetime: "2026-12-20T21:00:00.000Z"
-description: "Umami is open-source, cookie-free website analytics (40,907 stars / MIT). This guide covers how it differs from Google Analytics, how to self-host it with Docker, and how to run it for free on Cloudflare/Vercel with Neon's free Postgres — plus the real limits of those free tiers. Data checked 2026-12-20."
+description: "Umami is open-source, cookie-free analytics. Self-host with Docker or run free on Cloudflare/Vercel plus Neon Postgres."
 author: 小吒
 tags:
   - tool

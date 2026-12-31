@@ -1,7 +1,7 @@
 ---
-title: "Kimi K3 Has 2.8 Trillion Parameters — How Can a Regular Developer Actually Use It?"
+title: "Kimi K3 Open Model: How Developers Can Use It"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Kimi K3 is the first open model in the 3-trillion class, with 2.8T parameters and a 1M-token context. It can't run on your laptop — so how do you actually use it? This guide covers the real access paths and capability limits."
+description: "Kimi K3 has 2.8T parameters and a 1M-token context. It will not run on a laptop, so here are the real access paths."
 author: "Xiaozha"
 tags: ["AI", "LLM", "Open Source"]
 draft: false

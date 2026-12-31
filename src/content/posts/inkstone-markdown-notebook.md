@@ -1,7 +1,7 @@
 ---
-title: 笔记想自建又不想养台服务器？Inkstone 把 Markdown 笔记塞进 Cloudflare
+title: "Inkstone 自托管笔记：不用服务器"
 pubDatetime: "2026-12-20T16:00:00.000Z"
-description: "Inkstone 是一个跑在 Cloudflare Workers 上的自托管 Markdown 笔记，支持双链、全文搜索、离线编辑、多端同步、私有 AI 和 MCP。这篇按官方 README 讲清它是什么、怎么部署、和其他笔记的区别，以及要注意的点。"
+description: "Inkstone 是跑在 Cloudflare Workers 上的自托管 Markdown 笔记，支持双链、全文搜索和多端同步，不用养服务器。"
 author: 小吒
 tags:
   - 工具

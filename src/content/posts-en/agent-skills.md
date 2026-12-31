@@ -1,7 +1,7 @@
 ---
-title: "Get AI to Follow Your Rules: Agent Skills from Writing to Using"
+title: "Agent Skills: Make AI Follow Your Rules"
 pubDatetime: "2026-11-28T00:00:00.000Z"
-description: "Once you've done the same thing five times, it's time to write it as a Skill. A Skill is a job manual for your AI: it says how the job is done and when to step in. This starts from that repetitive moment and walks you through writing one, what to watch out for, and when you don't need one at all."
+description: "A Skill is a job manual for your AI. This guide shows how to write one, what to watch for, and when you do not need one."
 author: "Xiaozha"
 tags: ["AI", "Open Source", "Tutorial"]
 draft: false

@@ -1,7 +1,7 @@
 ---
-title: 那些免费又好用的软件，真能替掉付费工具吗？22 个逐个说
+title: 22个免费软件平替付费工具合集
 pubDatetime: "2026-12-11T10:00:00.000Z"
-description: Blender、OBS、7-Zip、LocalSend、KeePassXC、Stirling PDF、Ollama……按剪辑、压缩、同步、密码、笔记、本地 AI 六大场景，整理 22 个免费（多数开源）的实用软件，每个都给官网、讲清能干什么、以及为什么值得换。
+description: 22 个免费（多数开源）软件合集：剪辑、压缩、同步、密码、笔记、本地 AI 六大场景，附官网与平替说明。
 author: 小吒
 tags:
   - 免费工具

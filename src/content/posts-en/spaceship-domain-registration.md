@@ -1,7 +1,7 @@
 ---
-title: Tired of $1 First Year, Double Renewal Domain Tricks? Meet Spaceship's At-Cost Pricing
+title: Spaceship Domains at Cost, No Renewal Markup
 pubDatetime: "2026-12-20T22:10:00.000Z"
-description: "Spaceship is a registrar that advertises 'domains at cost, no markup on registration or renewal' — .com is $9.48 on the site right now. This guide covers its savings logic, DNS freedom, who it suits and the caveats. Prices checked 2026-12-20, subject to the live site."
+description: "Spaceship registers and renews domains at cost with no markup (.com $9.48 now). Savings logic, DNS freedom and caveats explained."
 author: 小吒
 tags:
   - domain

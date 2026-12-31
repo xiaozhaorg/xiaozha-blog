@@ -1,5 +1,5 @@
 ---
-title: Astro vs Next.js 终极对比：2026 年静态博客该选谁？
+title: Astro vs Next.js：2026 静态博客选谁
 pubDatetime: "2026-07-21T00:00:00.000Z"
 description: 深入对比 Astro 和 Next.js 的开发体验、性能、生态、SEO，帮你选择最适合的静态博客/内容网站框架。
 author: 小吒

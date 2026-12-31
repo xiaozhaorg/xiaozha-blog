@@ -1,7 +1,7 @@
 ---
-title: Auto-Renewals Draining Your Wallet? Self-Host Wallos and See Every Subscription
+title: "Wallos: Self-Hosted Subscription Tracking"
 pubDatetime: "2026-12-20T20:00:00.000Z"
-description: "Wallos is an open-source self-hosted subscription tracker with renewal reminders, multi-currency stats, and email/Telegram/Gotify notifications. This post covers what it does, how to deploy it with Docker, how it differs from budgeting apps, and what to watch, all from the official README."
+description: "Wallos is an open-source self-hosted subscription tracker with renewal reminders, multi-currency stats and Docker deployment."
 author: 小吒
 tags:
   - tool

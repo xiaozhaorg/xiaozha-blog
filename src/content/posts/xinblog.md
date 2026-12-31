@@ -1,7 +1,7 @@
 ---
-title: "白嫖 Cloudflare 全套：这个开源博客，把评论、聊天室和 AI 都装进去了"
+title: "XinBlog 开源博客：全套功能跑 Cloudflare"
 pubDatetime: "2026-12-03T10:30:00.000Z"
-description: "不用买服务器、不用写一行代码，点几下就能拥有一个带评论、留言墙、语音聊天室、AI 写作和全套主题的博客。XinBlog 把个人站能想的都做进去了，还跑在 Cloudflare 免费套餐上。"
+description: "XinBlog 开源博客不用买服务器不用写代码，评论、聊天室、AI 写作全都有，跑在 Cloudflare 免费套餐上。"
 author: 小吒
 tags:
   - Cloudflare

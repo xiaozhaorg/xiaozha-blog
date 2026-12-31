@@ -1,7 +1,7 @@
 ---
-title: Tired of Googling a Tool for Every Tiny Task? This Open-Source Box Has 86 in One Place
+title: IT-Tools: 86 Open-Source Dev Tools in One Box
 pubDatetime: "2026-12-20T10:00:00.000Z"
-description: "IT-Tools is an open-source online toolbox by CorentinTh, with 86 tools in 10 categories — encoding, hashing, regex testing, JSON handling, network calculators and more. Use it at it-tools.tech or self-host with one Docker line. This post walks through what it includes, how to deploy it, and the limits of the free self-hosted route, all from the official repo."
+description: "IT-Tools packs 86 utilities for encoding, hashing, regex and JSON into one page. Use it online or self-host with Docker."
 author: 小吒
 tags:
   - tool

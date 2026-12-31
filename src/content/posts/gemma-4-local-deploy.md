@@ -1,7 +1,7 @@
 ---
-title: "Gemma 4 本地部署完全指南：谷歌最新开源大模型，消费级显卡就能跑"
+title: "Gemma 4 本地部署指南：消费级显卡能跑"
 pubDatetime: "2026-07-22T00:00:00.000Z"
-description: "Gemma 4 是谷歌 2026 年发布的最新开源大模型系列，包含 2B / 8B / 27B 三种规格。本文手把手教你在本地用 Ollama、vLLM 和 Transformers 三种方式部署 Gemma 4，并对比实际推理效果、显存占用和速度表现。"
+description: "Gemma 4 谷歌开源大模型本地部署：Ollama、vLLM、Transformers 三种方式，附显存占用与速度对比。"
 author: "小吒"
 tags:
   - AI

@@ -1,7 +1,7 @@
 ---
-title: 网盘会员买了好几个，文件还是东一块西一块？用 OpenList 聚到一起
+title: OpenList 网盘聚合：45 种存储一页管
 pubDatetime: "2026-12-20T11:00:00.000Z"
-description: "OpenList 是 AList 的社区分叉，把 45 种网盘和存储聚成一个页面，支持在线预览、WebDAV、离线下载、多线程加速。这篇按官方 README 和文档讲清它是什么、和 AList 的关系、怎么部署、当前版本的坑在哪。"
+description: "OpenList 是 AList 社区分叉，把 45 种网盘和存储聚成一个页面，支持在线预览、WebDAV 和离线下载。"
 author: 小吒
 tags:
   - 工具

@@ -1,7 +1,7 @@
 ---
-title: "The Complete Raycast Guide: Replace Spotlight and Supercharge Your Mac"
+title: "Raycast Guide: Replace Spotlight on Your Mac"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Raycast is the most powerful productivity tool on Mac. This guide covers installation, recommended extensions, shortcut configuration, and custom scripts so you can leave Spotlight behind for good."
+description: "Raycast Mac productivity guide: setup, hotkeys, must-have extensions, custom scripts, AI and Snippets to replace Spotlight."
 author: "Xiaozha"
 tags: ["Development Tools", "Productivity", "Tutorial"]
 draft: false

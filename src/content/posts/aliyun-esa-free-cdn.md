@@ -1,7 +1,7 @@
 ---
 title: 阿里云 ESA 免费版：不限流量的海外 CDN，长期能白嫖吗
 pubDatetime: "2026-12-21T00:00:00.000Z"
-description: 阿里云边缘安全加速 ESA 免费版长期免费、不限流量、无需邀请码，把 CDN、WAF、DDoS 防护和边缘函数打包在一起。这篇讲清免费版到底免在哪、怎么三步开通、中国大陆为什么用不了，以及与 EdgeOne、Cloudflare 该怎么选。
+description: 阿里云 ESA 免费版长期免费、不限流量，CDN、WAF、DDoS 防护和边缘函数打包。这篇讲怎么开通、怎么选。
 author: 小吒
 tags:
   - CDN

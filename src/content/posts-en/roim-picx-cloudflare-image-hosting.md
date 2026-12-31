@@ -1,7 +1,7 @@
 ---
-title: Image Hosting With No Fees or Egress Bills? Build One on Cloudflare's Free Tier
+title: roim-picx: Free Image Hosting on Cloudflare
 pubDatetime: "2026-12-20T18:00:00.000Z"
-description: "roim-picx is a free image host built on Cloudflare Worker, R2, Pages and D1, with batch upload, album management, access stats, expiry deletion and multi-platform login. This post covers what it does, how to deploy it, the free-tier limits, and what to watch, all from the official README."
+description: "roim-picx is a free image host on Cloudflare Worker, R2, Pages and D1, with batch upload, albums, stats and expiry deletion."
 author: 小吒
 tags:
   - tool

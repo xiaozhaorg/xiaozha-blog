@@ -1,7 +1,7 @@
 ---
-title: Tailscale vs Cloudflare Tunnel：自托管远程访问该选哪个？
+title: Cloudflare Tunnel vs Tailscale
 pubDatetime: "2026-10-24T00:00:00.000Z"
-description: Tailscale 和 Cloudflare Tunnel 解决的是两个不同问题：前者把你的设备组成私有 mesh 网络，后者把 Web 服务发布到公网。本文讲清架构差异、隐私边界、Cloudflare 服务条款对视频传输的限制，以及两者混合使用的最佳实践。
+description: Tailscale 组私有网络，Cloudflare Tunnel 发布 Web 服务：架构、隐私、条款限制与混合用法一次讲清。
 author: 小吒
 tags:
   - 免费工具

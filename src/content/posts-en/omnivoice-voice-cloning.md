@@ -1,7 +1,7 @@
 ---
-title: "Clone Your Voice From One Clip? OmniVoice Cuts the Dubbing Cost"
+title: "OmniVoice: Clone a Voice From One Clip"
 pubDatetime: "2026-12-11T12:00:00.000Z"
-description: "OmniVoice is k2-fsa's open-source voice-cloning TTS: clone a voice zero-shot from one reference clip, 600+ languages, 40x real-time speed claimed, Apache 2.0. This guide follows the README on what it does, how to install it, and its limits."
+description: "OmniVoice is an open-source voice-cloning TTS: zero-shot cloning from one reference clip, 600+ languages, Apache 2.0 licensed."
 author: "Xiaozha"
 tags: ["Tools", "Open Source", "AI"]
 draft: false

@@ -1,7 +1,7 @@
 ---
-title: 2026 免费 AI 编程助手横评：Codeium、Trae、CodeGeeX 谁更强？
+title: 2026 免费 AI 编程助手横评：谁更强
 pubDatetime: "2026-07-20T00:00:00.000Z"
-description: 2026年最值得使用的免费AI编程助手横评，对比 Codeium、Trae、CodeGeeX 等工具的功能、体验和限制，帮你选到最适合的AI编程搭档。
+description: 2026 免费 AI 编程助手横评：Codeium、Trae、CodeGeeX 等5款功能、体验与限制对比，帮你选搭档。
 author: 小吒
 tags:
   - AI

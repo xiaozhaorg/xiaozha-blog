@@ -1,7 +1,7 @@
 ---
-title: "NectarLink：手机验证码、文件和通知都进电脑，不用装三个软件"
+title: "NectarLink：手机通知文件都进电脑"
 pubDatetime: "2026-12-22T03:00:00.000Z"
-description: "看通知用 Phone Link，传文件用 LocalSend，同步剪贴板用 KDE Connect——三个软件来回切。NectarLink 把这几件事收进一个应用，本地直连、端到端加密、不用注册账号。这篇写清楚它能替掉什么、怎么装、哪些平台还没跟上。"
+description: "NectarLink 把手机通知、文件传输和剪贴板同步收进一个应用，本地直连端到端加密，不用装三个软件。"
 author: 小吒
 tags:
   - 开源工具

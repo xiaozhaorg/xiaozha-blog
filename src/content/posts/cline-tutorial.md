@@ -1,7 +1,7 @@
 ---
-title: Cline 实战：开源免费的 Claude Code 替代品，本地部署数据不出境
+title: Cline 教程：开源免费的 AI 编程代理
 pubDatetime: "2026-08-28T00:00:00.000Z"
-description: Cline 是目前最成熟的开源 AI 编程代理，功能对齐 Claude Code 且免费。本文从安装、配置模型讲到本地化部署方案，重点解决"数据不出境"——搭配 Ollama 本地模型或国内 API 端点即可，含 Plan/Act 双模式、MCP 接入和真实场景案例。
+description: Cline 是开源免费 AI 编程代理，Claude Code 平替。安装、配模型到本地部署，数据不出境，含 MCP 接入。
 author: 小吒
 tags:
   - AI

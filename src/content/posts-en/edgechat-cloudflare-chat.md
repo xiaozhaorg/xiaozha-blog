@@ -1,7 +1,7 @@
 ---
-title: Want a Private Chat Room Without a Server? EdgeChat Runs on Cloudflare
+title: "EdgeChat: Private Chat Room on Cloudflare, No Server"
 pubDatetime: "2026-12-20T19:00:00.000Z"
-description: "EdgeChat is an open-source chat system running entirely on Cloudflare, with realtime group/DM messaging, two-way Telegram bridge, voice, files and encrypted storage. This post covers what it is, how it differs from XinBlog's chat, how to deploy it, and what to watch, all from the official README."
+description: "EdgeChat is an open-source chat system on Cloudflare: group/DM messaging, Telegram bridge, encrypted storage, deploy guide."
 author: 小吒
 tags:
   - tool

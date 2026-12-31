@@ -1,7 +1,7 @@
 ---
 title: "FreshRSS: Self-Host Your RSS Reader"
 pubDatetime: "2026-12-29T03:00:00.000Z"
-description: "The blogs, podcasts and news sites you follow are scattered across a dozen bookmarks, and you only find out about updates by opening each one. FreshRSS is an open-source, self-hosted RSS reader: run it on your own server or NAS, gather every subscription in one place, and sync read state between phone and computer without handing your reading habits to a third party."
+description: "FreshRSS is an open-source, self-hosted RSS reader: gather every subscription on your own server and sync across devices."
 author: 小吒
 tags:
   - open source

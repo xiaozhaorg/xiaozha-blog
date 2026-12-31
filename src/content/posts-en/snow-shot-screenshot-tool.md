@@ -1,7 +1,7 @@
 ---
-title: "Snow Shot: Local OCR on a Selection, and Pinned Images Above Other Windows"
+title: "Snow Shot: Local OCR and Pinned Screenshots"
 pubDatetime: "2026-12-22T00:00:00.000Z"
-description: Taking a screenshot is easy; the text extraction, side-by-side reference and recording afterward are the messy part. Snow Shot puts those in one app. Local OCR and pinned images are the two features I keep using, plus the real differences between the Full and Mini editions.
+description: Snow Shot combines local OCR text extraction, pinned reference images and recording in one app, with Full vs Mini differences explained.
 author: 小吒
 tags:
   - Open Source

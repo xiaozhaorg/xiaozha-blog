@@ -1,7 +1,7 @@
 ---
 title: Hi！欢迎来到小吒の博客
 pubDatetime: "2026-04-01T00:00:00.000Z"
-description: 这是我的第一篇文章。这里是一个老站长重新出发的地方——用 Astro 搭建，写 AI 工具、自托管和建站实践，边写边更新。
+description: 这是我的第一篇文章，老站长重新出发，用 Astro 建站，写 AI 工具、自托管和建站实践。
 author: 小吒
 tags:
   - 日常记录

@@ -1,7 +1,7 @@
 ---
-title: Can Free Software Really Replace Your Paid Tools? 22 Picks, One by One
+title: 22 Free Apps That Replace Paid Tools
 pubDatetime: "2026-12-11T10:00:00.000Z"
-description: "Blender, OBS, 7-Zip, LocalSend, KeePassXC, Stirling PDF, Ollama — 22 free (mostly open-source) apps sorted by real task, with what each replaces, where to get it, and why it's worth switching."
+description: "22 free, mostly open-source apps by task — editing, compression, sync, passwords, notes, local AI — with official links."
 author: 小吒
 tags:
   - Free Tools

@@ -1,7 +1,7 @@
 ---
-title: "Rust vs Go in 2026: Which One Is the Backend King? An In-Depth Comparison to Help You Choose"
+title: "Rust vs Go 2026: Backend Language Compared"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Rust and Go are both modern system-level languages. This article compares them across performance, ecosystem, learning curve, and concurrency models to help you pick the right backend language."
+description: "Rust vs Go in 2026 compared on performance, concurrency, learning curve and ecosystem, with guidance on which backend to pick."
 author: "Xiaozha"
 tags: ["Development Tools", "Tutorial"]
 draft: false

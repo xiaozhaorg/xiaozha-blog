@@ -1,8 +1,8 @@
 ---
-title: Vaultwarden 自托管密码管理器：告别 1Password 年费，数据自己掌控
+title: Vaultwarden 自托管密码管理：告别年费
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Vaultwarden 是 Bitwarden 的轻量自托管版，本文详解 Docker Compose 部署、Cloudflare Tunnel 安全暴露、客户端配置、安全加固与从 1Password 迁移，彻底告别订阅年费。
+description: Vaultwarden 是 Bitwarden 轻量自托管版，Docker 部署加 Cloudflare Tunnel，密码数据自己掌控，告别年费。
 author: 小吒
 tags:
   - 免费工具

@@ -1,7 +1,7 @@
 ---
-title: "Write a Job Manual for AI: Build Your First Skill from Scratch"
+title: "Build Your First AI Skill From Scratch"
 pubDatetime: "2026-11-29T00:00:00.000Z"
-description: "What exactly is an AI Skill, and how is it different from a prompt or MCP? This guide builds one real Skill — a \"generate my git commit message\" Skill — from scratch: how to lay out the folder, write SKILL.md, test it, and package it for someone else. Follow along and build your own first Skill."
+description: "Build a real AI Skill from scratch: folder layout, SKILL.md, testing, and packaging, using a git commit message example."
 author: "Xiaozha"
 tags: ["AI", "Open Source", "Tutorial"]
 draft: false

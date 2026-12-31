@@ -1,8 +1,8 @@
 ---
-title: GitHub Student Developer Pack 完整攻略：学生党免费撸 $1000+ 服务
+title: GitHub 学生包攻略：免费撸$1000+服务
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: GitHub Student Developer Pack 完整申请攻略：申请条件与流程、必薅权益清单（DigitalOcean/JetBrains/Namecheap/Copilot）、注意事项与毕业后衔接，总价值超 $1000。
+description: GitHub Student Developer Pack 申请攻略：条件流程、必薅权益清单与注意事项，总价值超 $1000。
 author: 小吒
 tags:
   - 免费工具

@@ -1,8 +1,8 @@
 ---
-title: Docker Compose 入门到实战：5 分钟学会容器编排
+title: Docker Compose 入门教程：5分钟容器编排
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Docker Compose 入门到实战，从安装、第一个 docker-compose.yml、日常命令，到 WordPress + MySQL 完整项目、YAML 字段速查和生产环境最佳实践。
+description: Docker Compose 入门到实战：安装、YAML 配置、常用命令，附 WordPress+MySQL 完整项目与最佳实践。
 author: 小吒
 tags:
   - Docker

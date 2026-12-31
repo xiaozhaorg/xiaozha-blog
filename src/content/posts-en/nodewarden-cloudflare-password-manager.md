@@ -1,7 +1,7 @@
 ---
-title: Self-Host a Password Manager Without a Server? NodeWarden Puts Bitwarden on Cloudflare
+title: NodeWarden: Bitwarden Server on Cloudflare
 pubDatetime: "2026-12-20T21:00:00.000Z"
-description: "NodeWarden is a Bitwarden-compatible server running on Cloudflare Workers, with TOTP, PWA offline, passkeys, multi-user support and cloud backups, free within the free tier. This post covers how it differs from Vaultwarden, how to deploy it, the feature gaps, and what to watch, all from the official README."
+description: "NodeWarden is a Bitwarden-compatible server on Cloudflare Workers with TOTP, passkeys and offline PWA, free within the free tier."
 author: 小吒
 tags:
   - tool

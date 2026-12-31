@@ -1,7 +1,7 @@
 ---
-title: "GitHub Student Developer Pack: The Complete Guide to Claiming $1,000+ in Free Services"
+title: "GitHub Student Pack: Claim $1,000+ in Free Services"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Complete guide to applying for the GitHub Student Developer Pack, covering dozens of free perks like DigitalOcean, Namecheap, and JetBrains, with a step-by-step application walkthrough and practical tips."
+description: "How to apply for the GitHub Student Developer Pack: free DigitalOcean, JetBrains, Namecheap and Copilot perks explained."
 author: "Xiaozha"
 tags: ["Free Tools", "Tutorial"]
 draft: false

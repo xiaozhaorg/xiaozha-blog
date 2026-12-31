@@ -1,7 +1,7 @@
 ---
-title: "The MCP Ecosystem in 2026: The Plugins That Make AI Coding Tools Actually Work"
+title: "MCP Ecosystem 2026: Plugins for AI Coding Tools"
 pubDatetime: "2026-08-28T00:00:00.000Z"
-description: "MCP (Model Context Protocol) has become the de facto standard for extending AI coding tools. This post surveys client support, a curated list of MCP servers worth installing, configuration tips, and security red lines — level your AI coding assistant up from chatty to actually useful."
+description: "MCP is the de facto plugin standard for AI coding tools. Client support, servers worth installing, config and security."
 author: "Xiaozha"
 tags: ["AI", "MCP", "AI Coding", "Productivity"]
 draft: false

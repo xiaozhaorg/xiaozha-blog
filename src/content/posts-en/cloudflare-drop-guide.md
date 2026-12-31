@@ -1,7 +1,7 @@
 ---
-title: "Cloudflare Drop: Complete Guide — Deploy Static Sites by Drag-and-Drop, No Account Required"
+title: "Cloudflare Drop: Deploy Static Sites by Dragging"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Cloudflare Drop is now live: drag a folder onto the page and deploy a static website in seconds, no account needed. Supports custom domains, automatic HTTPS, and global CDN acceleration."
+description: "Cloudflare Drop deploys a static site by drag-and-drop, no account needed. Custom domains, HTTPS and global CDN included."
 author: "Xiaozha"
 tags: ["Cloudflare", "Tutorial", "Free Tools", "Blogging"]
 draft: false

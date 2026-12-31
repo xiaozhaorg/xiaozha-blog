@@ -1,7 +1,7 @@
 ---
-title: "Tencent EdgeOne Hands-On: Free Domestic CDN, the Best Cloudflare Alternative"
+title: "Tencent EdgeOne: Free CDN, Cloudflare Alternative"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Put your site on Cloudflare but it's still slow in mainland China? Tencent EdgeOne offers quality domestic CDN nodes and a free tier — a Cloudflare alternative built for Chinese visitors. What it does, how to set it up, and whether the free plan is enough."
+description: "Tencent EdgeOne offers domestic CDN nodes and a free tier for sites slow in mainland China on Cloudflare. Setup and limits covered."
 author: "Xiaozha"
 tags: ["Cloudflare", "CDN", "Free Tools"]
 draft: false

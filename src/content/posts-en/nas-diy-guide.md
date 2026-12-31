@@ -1,7 +1,7 @@
 ---
-title: "NAS DIY Guide: From Hardware Selection to System Setup, Build Your Own Home Data Center"
+title: "NAS DIY Guide: Hardware to System Setup"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Step-by-step guide to building a DIY NAS: hardware shopping list, TrueNAS/Unraid system installation, remote access, and media library setup — a complete private cloud storage solution."
+description: "Build your own NAS: hardware lists, TrueNAS/Unraid/OMV comparison, ZFS pools, remote access and photo backup."
 author: "Xiaozha"
 tags: ["Self-Hosting", "Tutorial"]
 draft: false

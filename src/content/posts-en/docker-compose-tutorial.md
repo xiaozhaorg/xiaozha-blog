@@ -1,7 +1,7 @@
 ---
-title: "Docker Compose Tutorial: From Beginner to Practice in 5 Minutes"
+title: "Docker Compose Tutorial: Container Orchestration in 5 Min"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Complete Docker Compose tutorial covering installation, YAML configuration, common commands, multi-container orchestration, and building a WordPress dev environment."
+description: "Docker Compose tutorial: installation, YAML config, common commands, and a WordPress + MySQL project walkthrough."
 author: "Xiaozha"
 tags: ["Tutorial", "DevOps", "Development Tools"]
 draft: false

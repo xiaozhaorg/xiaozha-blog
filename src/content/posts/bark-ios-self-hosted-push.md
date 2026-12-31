@@ -1,7 +1,7 @@
 ---
-title: iPhone 收不到自建推送？用 Bark 把告警送进 iOS，和 Gotify 组双端
+title: Bark 自建推送：把告警送进 iPhone
 pubDatetime: "2026-12-20T13:00:00.000Z"
-description: "Gotify 的官方客户端只有 Android，iPhone 怎么办？这篇用 Bark 补上 iOS 这一端：装 App、自建 bark-server、脚本里一条 POST 请求，把服务器告警推到 iPhone。按官方文档核实，含加密推送与常见坑。"
+description: "Bark 补上 iOS 自建推送：装 App、搭 bark-server、一条 POST 请求，服务器告警直达 iPhone。"
 author: 小吒
 tags:
   - 工具

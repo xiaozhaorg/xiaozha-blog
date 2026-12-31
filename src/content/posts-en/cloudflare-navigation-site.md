@@ -1,7 +1,7 @@
 ---
-title: "Build a Free Personal Navigation Site with Cloudflare Pages + WebStack"
+title: "Free Navigation Site with Pages and WebStack"
 pubDatetime: "2026-09-09T00:00:00.000Z"
-description: "Deploy a WebStack open-source navigation site on Cloudflare Pages for free. No server needed, custom domain support, perfect for organizing your bookmarks."
+description: "Deploy a WebStack navigation site on Cloudflare Pages for free. No server, custom domain, tidy bookmarks."
 author: "Xiaozha"
 tags: ["Cloudflare", "Open Source", "Tutorial"]
 draft: false

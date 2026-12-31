@@ -1,7 +1,7 @@
 ---
-title: GPT-5.6 三档怎么选？Sol、Terra、Luna 一次讲清
+title: GPT-5.6 三档怎么选：Sol、Terra、Luna
 pubDatetime: "2026-07-20T00:00:00.000Z"
-description: GPT-5.6 不是一个模型，而是 Sol、Terra、Luna 三档。这篇讲清三档的定位、官方公布的能力差异和 API 价格，帮你判断该用哪个。
+description: GPT-5.6 分 Sol、Terra、Luna 三档，这篇讲清各自定位、官方能力差异和 API 价格，帮你选对档位。
 author: 小吒
 tags:
   - AI

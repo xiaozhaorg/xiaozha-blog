@@ -1,7 +1,7 @@
 ---
-title: "Letting AI Learn to Click Web Pages Itself: agent-browser, From Install to Use"
+title: "agent-browser: Let AI Click Web Pages Itself"
 pubDatetime: "2026-11-25T00:00:00.000Z"
-description: "Ever ask AI to do something online for you, only to find it can't read the page? agent-browser compresses tens of thousands of lines of web code into a single 'what you can click right now' list, and the AI just clicks by number. Starting from a real task, this walks you through how to install it, how to run it, and the four things you're bound to run into once you actually start."
+description: "agent-browser compresses a web page into a \"what you can click\" list so AI clicks by number. Install, run, and four gotchas."
 author: "Xiaozha"
 tags: ["AI Coding", "Open Source", "Tool"]
 draft: false

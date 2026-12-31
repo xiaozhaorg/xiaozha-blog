@@ -1,7 +1,7 @@
 ---
-title: "2026 Free AI Coding Assistants Compared: Codeium, Trae, and CodeGeeX — Which Is Best?"
+title: "2026 Free AI Coding Assistants Compared"
 pubDatetime: "2026-07-20T00:00:00.000Z"
-description: "A roundup of the best free AI coding assistants worth using in 2026, comparing the features, experience, and limits of Codeium, Trae, CodeGeeX, and more to help you pick the right AI coding partner."
+description: "Free AI coding assistants in 2026 compared: Codeium, Trae, CodeGeeX and more — features, limits, and who each suits."
 author: "Xiaozha"
 tags: ["AI", "AI Coding", "Development Tools", "Free Tools"]
 draft: false

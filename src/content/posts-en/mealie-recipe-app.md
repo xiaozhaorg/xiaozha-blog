@@ -1,7 +1,7 @@
 ---
-title: "Self-Host Mealie: Ditch Recipe App Ads and Take Control of Your Kitchen"
+title: "Mealie: Self-Hosted Recipes Without the Ads"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Mealie is an open-source, self-hosted recipe manager that scrapes recipes from the web, plans meals, and builds shopping lists — the perfect alternative to Xiachufang (下厨房) and Douguo (豆果美食)."
+description: "Mealie is an open-source self-hosted recipe manager with web scraping, meal plans and shopping lists. Docker setup inside."
 author: "Xiaozha"
 tags: ["Self-Hosting", "Open Source", "Tutorial"]
 draft: false

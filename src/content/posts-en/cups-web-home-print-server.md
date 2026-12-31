@@ -1,7 +1,7 @@
 ---
-title: "Stop Booting Your PC Just to Print One Page. Put the USB Printer on Your NAS"
+title: "cups-web: Share Your USB Printer on the LAN"
 pubDatetime: "2026-12-24T03:00:00.000Z"
-description: "Your USB printer is plugged into the desktop, and you're on the couch with a tablet and one page to print. So you boot the PC, send the file over, walk back and hit print. cups-web turns that USB printer into a web print service on your LAN, with browser preview, AirPrint, scheduled photo queues and scanning. Here's how to set it up and where the traps are."
+description: "cups-web turns a USB printer into a LAN web print service with browser preview and AirPrint from your phone."
 author: 小吒
 tags:
   - open source

@@ -1,7 +1,7 @@
 ---
-title: Cloudflare 数据层三件套：D1 / KV / Queues 实战，给 Worker 加上数据库
+title: Cloudflare 数据层：D1/KV/Queues 选型
 pubDatetime: "2026-08-28T00:00:00.000Z"
-description: 之前写了用 Cloudflare Workers 免费建站，这篇补上数据层：D1 关系型数据库、KV 键值存储、Queues 消息队列的定位、配置与代码示例，附三选一选型表，让 Worker 应用真正能存数据。
+description: Cloudflare 数据层三件套 D1、KV、Queues 的定位、配置与代码示例，附选型表，给 Worker 加上数据库。
 author: 小吒
 tags:
   - Cloudflare

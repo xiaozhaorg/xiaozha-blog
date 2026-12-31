@@ -1,8 +1,8 @@
 ---
-title: 💰 3.9 元 Tokens 不限量！讯飞星辰 Coding Plan 全面升级
+title: 讯飞星辰 Coding Plan：3.9 元请求不限量
 pubDatetime: "2026-04-11T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: 讯飞星辰 Coding Plan 全新升级：计费从 Token 改为按请求次数，3.9 元无忧版请求不限量，新增 GLM-5.1、Qwen3.5-397B 等旗舰模型与三个 AI Skill。
+description: "讯飞星辰 Coding Plan 升级：按请求次数计费，3.9 元无忧版请求不限量，新增 GLM-5.1 等旗舰模型。"
 author: 小吒
 tags:
   - 资源分享

@@ -1,8 +1,8 @@
 ---
-title: Raycast 效率神器完全指南：彻底取代 Spotlight，Mac 用户必装
+title: Raycast：Mac 启动器取代 Spotlight
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Raycast 是 Mac 上最强效率工具。本文详解安装与快捷键改造、必备扩展推荐、自定义脚本、AI 集成与 Snippets，让你彻底告别 Spotlight。
+description: Raycast Mac 效率工具教程：安装快捷键、必备扩展、自定义脚本、AI 与 Snippets，免费版取代 Spotlight。
 author: 小吒
 tags:
   - 开发工具

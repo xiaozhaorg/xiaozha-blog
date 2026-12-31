@@ -1,7 +1,7 @@
 ---
-title: "NextChat Deployment Guide: One-Click AI Chat Assistant on Vercel"
+title: "NextChat Guide: Self-Host an AI Chat on Vercel"
 pubDatetime: "2026-06-03T00:00:00.000Z"
-description: "Deploy your own private AI chat assistant with NextChat. Supports OpenAI, Claude, DeepSeek, Gemini and 16+ LLMs. Local storage for privacy. Zero-cost deployment."
+description: "Deploy NextChat on Vercel for free: one interface for OpenAI, Claude, DeepSeek, Gemini and 16+ LLMs, with local storage for privacy."
 author: "Xiaozha"
 tags: ["AI", "LLM", "Tutorial", "Free Tools"]
 draft: false

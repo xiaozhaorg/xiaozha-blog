@@ -1,7 +1,7 @@
 ---
-title: 想给网站加 USDT 收款？这个开源网关不用买服务器
+title: HashPay 开源收款网关：USDT 不用买服务器
 pubDatetime: "2026-12-20T09:00:00.000Z"
-description: "HashPay 是 TGDash 开源的加密货币收款网关，跑在 Cloudflare Workers 上，支持 9 条链、3 个交易所/钱包渠道、Telegram Inline 收款和 REST API。这篇按官方 README 讲清它支持什么、怎么接入、免费部署的边界在哪。"
+description: "HashPay 是跑在 Cloudflare Workers 上的开源加密货币收款网关，支持多链与 REST API，这篇讲接入方式和免费边界。"
 author: 小吒
 tags:
   - 工具

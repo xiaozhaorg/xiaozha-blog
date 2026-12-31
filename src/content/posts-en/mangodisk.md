@@ -1,7 +1,7 @@
 ---
-title: "Your C Drive Is Full Again — What's Actually Eating the Space?"
+title: "MangoDisk: See What Is Eating Your C Drive"
 pubDatetime: "2026-12-08T04:00:00.000Z"
-description: "Your C drive has been red for a month, Windows says there's no room for an update, and you don't know what's safe to delete — work files are in there somewhere. MangoDisk maps disk usage as a treemap, lists caches, large files, duplicates, and AI models by category, and tells you how much you'll free before you clean. Here's how it finds space and what it can remove, per the README."
+description: "MangoDisk maps disk usage as a treemap and lists caches, large files and duplicates before you delete anything. Free, no ads."
 author: "Xiaozha"
 tags: ["Tool", "Open Source", "Productivity"]
 draft: false

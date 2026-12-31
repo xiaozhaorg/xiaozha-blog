@@ -1,7 +1,7 @@
 ---
-title: 🐳 2026 最新 Docker 国内镜像源加速配置指南，提速 10 倍不再拉取超时
+title: 2026 Docker 国内镜像源加速配置指南
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: 2026年7月最新可用的 Docker 国内镜像源加速配置教程，涵盖 Docker、Containerd、K8s 多种方案，解决拉取超时问题，下载速度提升 10 倍以上。
+description: 2026 最新 Docker 国内镜像源加速配置，涵盖 Docker、Containerd、K8s，解决拉取超时问题。
 author: 小吒
 tags:
   - Docker

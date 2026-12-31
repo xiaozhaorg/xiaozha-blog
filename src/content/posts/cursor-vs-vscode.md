@@ -1,7 +1,7 @@
 ---
-title: Cursor 编辑器深度评测：AI 原生 IDE 真的能取代 VS Code 吗？
+title: Cursor 评测：AI IDE 能取代 VS Code 吗
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: Cursor 是 AI 原生 IDE，基于 VS Code 开发。本文深度体验 Cursor 的 AI 功能，对比 VS Code + Copilot，告诉你是否值得迁移。
+description: Cursor AI 原生 IDE 深度评测：对比 VS Code + Copilot，插件、隐私和价格都讲清，值不值得迁移看这篇。
 author: 小吒
 tags:
   - AI

@@ -1,7 +1,7 @@
 ---
-title: "BT Panel Login Returns 404, HTTPS Won't Connect — What's Wrong?"
+title: "BT Panel 404 Error: Port Taken by Nginx"
 pubDatetime: "2026-04-17T00:00:00.000Z"
-description: "BT Panel returns 404, and the usual advice — port not open, wrong security entry — isn't the cause. A real case: the panel port was taken by Nginx. Change the port and open the firewall."
+description: "BT Panel returns 404 because Nginx took its port. A real case: change the panel port and open the firewall to fix it."
 author: "Xiaozha"
 tags: ["Tutorial", "Self-Hosting"]
 draft: false

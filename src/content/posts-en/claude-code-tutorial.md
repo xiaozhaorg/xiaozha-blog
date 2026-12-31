@@ -1,7 +1,7 @@
 ---
-title: "Claude Code 2026 Practical Guide: How to Use Anthropic's Terminal-Native AI Coding Agent (China Edition)"
+title: "Claude Code Guide 2026: Use It in China"
 pubDatetime: "2026-07-30T06:18:32.994Z"
-description: "Claude Code is Anthropic's terminal-native AI coding agent. From installation and configuration to real-world commands, this guide shows Chinese developers how to use it without barriers via CC Switch, Alibaba Cloud Bailian, QuickRouter, and other solutions — including 5 real-world scenarios."
+description: "Claude Code practical guide: install, configure, and use it in China via CC Switch and domestic API options."
 author: "Xiaozha"
 tags: ["AI", "AI Coding", "Tutorial", "Development Tools"]
 draft: false

@@ -1,7 +1,7 @@
 ---
-title: "Cloudflare Cloud Mail: Set Up a Free Domain Email Without a Server"
+title: "Cloud Mail: Free Domain Email, No Server"
 pubDatetime: "2026-06-28T00:00:00.000Z"
-description: "Build a professional domain email for free with Cloud Mail. Supports multiple domains, unlimited addresses, and Telegram push notifications — no server required, zero cost."
+description: "Build a free domain email with Cloud Mail on Cloudflare. Multiple domains, unlimited addresses, Telegram push, no server needed."
 author: "Xiaozha"
 tags: ["Cloudflare", "Tutorial", "Free Tools"]
 draft: false

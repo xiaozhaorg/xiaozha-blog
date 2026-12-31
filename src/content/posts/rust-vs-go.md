@@ -1,8 +1,8 @@
 ---
-title: Rust vs Go 2026：谁才是后端开发之王？深度对比帮你选型
+title: Rust vs Go 2026：后端选型深度对比
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Rust 和 Go 都是现代系统级语言。本文从语言特性、性能基准、并发模型、开发效率、适用场景深度对比，附 2026 年新特性与选型决策树。
+description: Rust vs Go 2026 对比：语言特性、性能、并发模型、开发效率和适用场景，附选型决策建议。
 author: 小吒
 tags:
   - 开发工具

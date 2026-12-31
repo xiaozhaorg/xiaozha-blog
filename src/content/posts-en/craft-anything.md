@@ -1,7 +1,7 @@
 ---
-title: "Want to Recreate a Website You Like? Can AI Study It and Build It?"
+title: "Craft Anything: AI Studies a Site, Then Builds It"
 pubDatetime: "2026-12-08T03:00:00.000Z"
-description: "You see a product you like and want your own version, but you have no idea how it works internally — so you guess from the page and copy from the code. Craft Anything splits that job into four steps: study the original, have a coding agent build a new project, check it against the original, then open and refine it. A pure-Rust clean-room engine, dual MIT/Apache licensed, currently early alpha. Here's what it can do and where it stops, per the README."
+description: "Craft Anything studies the original software, has a coding agent build your version, then checks it. Rust, open source."
 author: "Xiaozha"
 tags: ["Tool", "Open Source", "AI"]
 draft: false

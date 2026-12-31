@@ -1,7 +1,7 @@
 ---
-title: "Codex CLI 从零到第一次对话：装好、登录、跑通（2026 官方流程）"
+title: "Codex CLI 教程：安装登录跑通（2026）"
 pubDatetime: "2026-12-13T12:00:00.000Z"
-description: "Codex CLI 是 OpenAI 开源的本地编程助手。这篇按官方 current 流程走一遍：macOS/Linux、Windows、npm、Homebrew 四种安装方式怎么选，ChatGPT 登录与 API key 登录各适合谁，codex 首次运行到第一次对话，六个必会斜杠命令，以及装不上、登不进、没额度怎么办。"
+description: "Codex CLI 官方流程教程：四种安装方式怎么选、ChatGPT 与 API key 登录区别、首次运行和必会命令。"
 author: 小吒
 tags:
   - AI

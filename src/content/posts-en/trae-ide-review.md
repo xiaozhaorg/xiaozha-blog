@@ -1,7 +1,7 @@
 ---
-title: "Trae IDE Deep Dive: Is ByteDance's AI-Native Editor Worth Using?"
+title: "Trae IDE Review: ByteDance's AI-Native Editor"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Trae is ByteDance's AI-native IDE. This in-depth hands-on review puts its Builder and Chat modes through their paces, compares it with Cursor and VS Code, and helps you decide whether it's worth switching."
+description: "Trae is ByteDance's AI-native IDE. Hands-on with Builder and Chat modes, compared with Cursor and VS Code."
 author: "Xiaozha"
 tags: ["AI", "AI Coding", "Development Tools"]
 draft: false

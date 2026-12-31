@@ -1,7 +1,7 @@
 ---
-title: "n8n Self-Hosted Workflow Automation: Open Source Zapier Alternative"
+title: "n8n Self-Hosted Automation: Open-Source Zapier"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Complete n8n tutorial. The open-source workflow automation tool with 400+ integrations. Visual drag-and-drop workflow building. Docker deployment and practical examples."
+description: "n8n is open-source workflow automation with 400+ integrations and unlimited self-hosted runs. Docker setup and examples."
 author: "Xiaozha"
 tags: ["Self-Hosting", "Open Source", "Tutorial"]
 draft: false

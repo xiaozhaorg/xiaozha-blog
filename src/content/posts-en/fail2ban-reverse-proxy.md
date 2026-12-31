@@ -1,7 +1,7 @@
 ---
-title: "Installed Fail2ban but the Attacks Keep Coming? The Reverse Proxy Might Be Why"
+title: "Fail2ban Not Blocking Attacks? Blame the Reverse Proxy"
 pubDatetime: "2026-11-26T00:00:00.000Z"
-description: "You installed Fail2ban, the jail shows a bunch of bans, but the attacks don't stop — and every banned IP turns out to be 127.0.0.1. Here's the plain-English reason: your log records the proxy's address, not the visitor's. Plus how to check, how to fix it, and the Docker and regex-injection surprises you will likely run into."
+description: "Fail2ban bans only 127.0.0.1 while attacks continue? Your log records the proxy IP — here is how to check and fix it."
 author: "Xiaozha"
 tags: ["Tutorial", "Open Source", "Tool"]
 draft: false

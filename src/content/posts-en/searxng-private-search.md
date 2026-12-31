@@ -1,7 +1,7 @@
 ---
 title: "SearXNG: Run Your Own Private Search Engine"
 pubDatetime: "2026-12-30T03:00:00.000Z"
-description: "Every search feeds a profile somewhere. SearXNG is a free, open-source metasearch engine: it fans your query out to multiple search services and merges the results, and the project states plainly that users are neither tracked nor profiled. Host your own instance and the search box is yours."
+description: "SearXNG is a free open-source metasearch engine you host yourself: aggregated results, no tracking or profiling."
 author: 小吒
 tags:
   - open source

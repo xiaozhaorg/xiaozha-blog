@@ -1,7 +1,7 @@
 ---
-title: "Get clear on what you want before AI writes code: Spec Kit from install to use"
+title: "Spec Kit: Write the Spec Before AI Writes Code"
 pubDatetime: "2026-11-24T00:00:00.000Z"
-description: "You describe a feature, the AI writes a pile of code, and it goes off track at step two. Spec Kit has you write the spec down first, so the AI builds against it and you can check the result for drift. This walks you through install, one full run, and when the whole ritual isn't worth it."
+description: "Spec Kit makes AI build against a written spec and check for drift. Install guide, one full run, and when it is not worth it."
 author: "Xiaozha"
 tags: ["AI Coding", "Open Source", "Tutorial"]
 draft: false

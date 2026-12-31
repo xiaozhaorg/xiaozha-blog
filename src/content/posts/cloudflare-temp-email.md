@@ -1,7 +1,7 @@
 ---
-title: 注册个网站就要验证邮箱，主邮箱快被垃圾邮件淹了？用 Cloudflare 自建临时邮箱
+title: 自建临时邮箱：Cloudflare 免费部署教程
 pubDatetime: "2026-12-20T22:00:00.000Z"
-description: "cloudflare_temp_email 是一个基于 Cloudflare 免费服务的自建临时邮箱，支持收发邮件、附件、SMTP/IMAP、Telegram、AI 提取验证码。这篇按官方 README 讲清它能干什么、怎么部署、和域名邮箱的区别，以及要注意的点。"
+description: "cloudflare_temp_email 基于 Cloudflare 免费服务自建临时邮箱，支持收发、附件、SMTP/IMAP 和验证码提取。"
 author: 小吒
 tags:
   - 工具

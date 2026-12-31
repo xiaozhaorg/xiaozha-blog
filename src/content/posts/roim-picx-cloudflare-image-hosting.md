@@ -1,7 +1,7 @@
 ---
-title: 图床又要钱又要流量费？用 Cloudflare 免费额度自己搭一个
+title: roim-picx 免费图床：Cloudflare 自建
 pubDatetime: "2026-12-20T18:00:00.000Z"
-description: "roim-picx 是一个基于 Cloudflare Worker、R2、Pages、D1 的免费图床，支持批量上传、相册管理、访问统计、过期删除、多平台登录。这篇按官方 README 讲清它能干什么、怎么部署、免费额度边界和要注意的点。"
+description: "roim-picx 基于 Cloudflare Worker、R2、D1 的免费图床，批量上传、相册管理、访问统计，免费额度自建。"
 author: 小吒
 tags:
   - 工具

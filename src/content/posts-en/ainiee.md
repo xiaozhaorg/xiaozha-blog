@@ -1,7 +1,7 @@
 ---
-title: "Games, Novels, Subtitles, Comics, Video — Can One Tool Translate Them All?"
+title: "AiNiee: Translate Games, Novels, Comics, Video"
 pubDatetime: "2026-12-08T02:00:00.000Z"
-description: "Translating a game means installing Mtool; a novel means a different tool; subtitles another; comics and video still more. Each needs its own API setup and glossary. AiNiee brings text, image, audio, and video translation into one interface with a three-step flow, and exposes MCP so an AI agent can assign the jobs. Here's what formats it actually handles, how to start, and which jobs still need a companion tool."
+description: "AiNiee brings text, image, audio, and video translation into one interface, with MCP support for AI agents."
 author: "Xiaozha"
 tags: ["Tool", "Open Source", "AI"]
 draft: false

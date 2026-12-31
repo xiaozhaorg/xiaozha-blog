@@ -1,7 +1,7 @@
 ---
 title: "RustDesk: Free Remote Desktop You Can Self-Host"
 pubDatetime: "2026-12-31T02:00:00.000Z"
-description: "RustDesk is an open-source remote desktop app positioned as a TeamViewer alternative: it works out of the box with no account, covers file transfer and clipboard sync, and if you don't trust public relays you can self-host the ID and relay servers with Docker."
+description: "RustDesk is a free open-source remote desktop and TeamViewer alternative. Self-host the ID and relay servers with Docker."
 author: 小吒
 tags:
   - open source

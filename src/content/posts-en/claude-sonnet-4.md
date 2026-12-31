@@ -1,7 +1,7 @@
 ---
-title: "Claude Sonnet 4 Deep Dive: Top-Tier Coding Performance and Claude Code Explained"
+title: "Claude Sonnet 4: Coding Power Explained"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Anthropic's Claude Sonnet 4 delivers a major leap in coding ability. This article breaks down its new features, how to use the Claude Code tool, and how it compares with GPT, so you can choose the best AI coding assistant for your needs."
+description: "Claude Sonnet 4 deep dive: new features, Claude Code usage, and how it compares with GPT for coding."
 author: "Xiaozha"
 tags: ["AI", "LLM"]
 draft: false

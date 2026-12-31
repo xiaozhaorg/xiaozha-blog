@@ -1,7 +1,7 @@
 ---
-title: "How to Install Codex in VS Code: From Setup to Your First Task"
+title: "Install Codex in VS Code: Setup to First Task"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Use OpenAI Codex inside VS Code to let AI read your whole project and edit across files. This guide covers installing the official extension, choosing a sign-in method, running your first task, and the mode/approval mechanics you need to know."
+description: "Use OpenAI Codex in VS Code to edit across files: install the extension, pick a sign-in method, run your first task."
 author: "Xiaozha"
 tags: ["AI", "Tutorial"]
 draft: false

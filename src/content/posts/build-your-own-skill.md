@@ -1,7 +1,7 @@
 ---
-title: "给 AI 写一本岗位手册：从零做出你的第一个 Skill"
+title: "Skill 教程：从零做你的第一个 Skill"
 pubDatetime: "2026-11-29T00:00:00.000Z"
-description: "Skill 到底是什么？和提示词、MCP 有什么区别？这篇用一个「自动生成 git 提交信息」的例子，从零带你做一个自己的 Skill：怎么建目录、怎么写 SKILL.md、怎么测、怎么打包给别人用。看完就能照着做出第一个。"
+description: "用「自动生成 git 提交信息」为例，从零做一个 AI Skill：建目录、写 SKILL.md、测试、打包全流程。"
 author: 小吒
 tags:
   - AI

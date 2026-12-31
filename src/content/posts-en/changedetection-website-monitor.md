@@ -1,7 +1,7 @@
 ---
 title: "changedetection.io: Get Notified When Pages Change"
 pubDatetime: "2026-12-30T06:05:00.000Z"
-description: "Watching for a price drop, a restock, or an announcement by manually refreshing is a losing game. changedetection.io is a free, open-source page-change monitor: it fetches pages on a schedule, diffs them against the last snapshot, and notifies you by email, Telegram, webhook and more — down to a single element on the page."
+description: "changedetection.io is a free, open-source page-change monitor: scheduled checks, diffs, and alerts for prices and restocks."
 author: 小吒
 tags:
   - open source

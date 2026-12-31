@@ -1,7 +1,7 @@
 ---
-title: Want to Launch a Site for Free? Three Free PHP Hosts Compared (and the Catch)
+title: "Three Free PHP Hosts Compared: Read the Fine Print"
 pubDatetime: "2026-12-20T21:10:00.000Z"
-description: "HyperPHP, TinkerHost and GoogieHost — three free PHP hosts, their policies, quotas and limits verified side by side (checked 2026-12-20). What free hosting is good for, what it isn't, how to choose, and the real limits hiding behind 'free forever'."
+description: "HyperPHP, TinkerHost and GoogieHost free PHP hosting compared: quotas, limits, and what free hosting is really good for."
 author: 小吒
 tags:
   - free

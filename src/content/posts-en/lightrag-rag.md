@@ -1,7 +1,7 @@
 ---
-title: "LightRAG: let AI connect the dots in your documents"
+title: "LightRAG: Connect the Dots in Your Documents"
 pubDatetime: "2026-11-27T00:00:00.000Z"
-description: "You dump a pile of documents into AI and ask how two companies are actually related. Plain vector search finds paragraphs that mention them but can't connect them. LightRAG adds a relationship graph alongside the vectors. Here's how to install it, when it's genuinely useful, and what you'll run into once you start."
+description: "LightRAG adds a knowledge graph to vector search so AI can trace relationships across documents. Install and use cases."
 author: "Xiaozha"
 tags: ["AI", "Open Source", "Tutorial"]
 draft: false

@@ -1,7 +1,7 @@
 ---
-title: Gemini CLI 实战：免费额度用不完的终端 AI 编程工具
+title: Gemini CLI 实战：免费终端 AI 编程工具
 pubDatetime: "2026-10-25T00:00:00.000Z"
-description: 用个人 Google 账号登录就能拿到每天 1000 次请求、100 万 token 上下文的终端 AI agent。这篇讲 Gemini CLI 的安装、三种认证方式、GEMINI.md 层级上下文、sandbox 与 YOLO 模式、MCP 配置，以及它和 Claude Code 的真实差异。
+description: Gemini CLI 终端 AI 编程工具实战：个人账号每天1000次请求，安装、认证、MCP 配置与 Claude Code 对比。
 author: 小吒
 tags:
   - 教程

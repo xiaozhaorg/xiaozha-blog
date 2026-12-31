@@ -1,7 +1,7 @@
 ---
-title: "让 AI 自己学会点网页：agent-browser 从装到用"
+title: "agent-browser：让 AI 自己点网页"
 pubDatetime: "2026-11-25T00:00:00.000Z"
-description: "你让 AI 帮你在网上办事，它却看不懂网页。agent-browser 把几万行网页代码压成一张「现在能点什么」的清单，AI 照着编号点就行。这篇从一次真实任务讲起，教你怎么装、怎么跑，以及真上手后一定会碰到的四个情况。"
+description: "agent-browser 把网页压成「现在能点什么」的清单，AI 照编号点击。这篇讲怎么装、怎么跑和常见四个坑。"
 author: 小吒
 tags:
   - AI 编程

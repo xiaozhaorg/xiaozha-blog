@@ -1,7 +1,7 @@
 ---
-title: Server Down and You're the Last to Know? Push Alerts to Your Phone With Gotify
+title: Gotify: Self-Hosted Push Alerts to Your Phone
 pubDatetime: "2026-12-20T12:00:00.000Z"
-description: "Gotify is a self-hosted message push service. Install it in a few commands, then send an alert from any script with a single curl call. This post covers what it is, how to deploy it, how to send your first message, and what iOS users can do, all from the official README and API docs."
+description: "Gotify is a self-hosted push service: install in a few commands, send alerts from any script with one curl call."
 author: 小吒
 tags:
   - tool

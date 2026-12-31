@@ -1,7 +1,7 @@
 ---
-title: "让 AI 按你的规矩办事：Agent Skills 从写到用"
+title: "Agent Skills 教程：让 AI 按规矩办事"
 pubDatetime: "2026-11-28T00:00:00.000Z"
-description: "同一件事做到第五遍，就该把它写成一个 Skill。Skill 是一份给 AI 看的岗位手册：告诉它这活怎么干、什么时候该上。这篇从那个重复的场景讲起，教你怎么写、写的时候留意什么，以及什么时候其实不用写。"
+description: "Agent Skills 是给 AI 的岗位手册：同一件事做第五遍就该写成 Skill。这篇讲怎么写、何时不用写。"
 author: 小吒
 tags:
   - AI

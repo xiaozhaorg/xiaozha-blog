@@ -1,7 +1,7 @@
 ---
-title: "GPT-5.6: Sol, Terra, or Luna? How to Pick the Right Tier"
+title: "GPT-5.6 Sol, Terra, Luna: How to Pick a Tier"
 pubDatetime: "2026-07-20T00:00:00.000Z"
-description: "GPT-5.6 isn't one model but three tiers — Sol, Terra, and Luna. Here's what each is for, the official benchmark numbers, API pricing, and how to choose."
+description: "GPT-5.6 comes in three tiers, Sol, Terra and Luna. Here is what each is for, official capability gaps and API pricing."
 author: "Xiaozha"
 tags: ["AI", "LLM"]
 draft: false

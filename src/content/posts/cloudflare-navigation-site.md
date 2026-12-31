@@ -1,7 +1,7 @@
 ---
-title: 零成本搭建个人导航站｜Cloudflare Pages + WebStack 完整指南
+title: 个人导航站搭建：Pages + WebStack 免费
 pubDatetime: "2026-09-09T00:00:00.000Z"
-description: 使用 Cloudflare Pages 零成本部署 WebStack 开源导航站，无需服务器，支持自定义域名，适合收藏整理常用网站。
+description: 用 Cloudflare Pages 零成本部署 WebStack 开源个人导航站，无需服务器，支持自定义域名，收藏一页管好。
 author: 小吒
 tags:
   - Cloudflare

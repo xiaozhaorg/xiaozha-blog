@@ -1,7 +1,7 @@
 ---
-title: 想给小圈子搭个私密聊天室，又不想养服务器？EdgeChat 跑在 Cloudflare 上
+title: EdgeChat 私密聊天室：跑在 Cloudflare
 pubDatetime: "2026-12-20T19:00:00.000Z"
-description: "EdgeChat 是一个完全跑在 Cloudflare 上的开源聊天系统，支持实时群聊私信、Telegram 双向桥接、语音文件、消息加密存储。这篇按官方 README 讲清它是什么、和 XinBlog 聊天室的区别、怎么部署，以及要注意的点。"
+description: "EdgeChat 是跑在 Cloudflare 上的开源聊天系统，群聊私信、Telegram 双向桥接、消息加密，附部署方法。"
 author: 小吒
 tags:
   - 工具

@@ -1,7 +1,7 @@
 ---
-title: "🐳 2026 Docker Registry Mirror Guide: Speed Up Pulls 10x"
+title: "2026 Docker Registry Mirrors: Fix Slow Pulls in China"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "2026 latest Docker registry mirror configuration guide. Covers Docker Engine, Containerd, and K8s. Solve pull timeout issues and boost download speed 10x."
+description: "2026 Docker registry mirror setup for Docker Engine, Containerd and K8s — fix pull timeouts and speed up downloads."
 author: "Xiaozha"
 tags: ["DevOps", "Tutorial", "Development Tools"]
 draft: false

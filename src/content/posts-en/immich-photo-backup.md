@@ -1,7 +1,7 @@
 ---
-title: "Immich Self-Hosted Photo Backup: Google Photos Alternative with AI"
+title: "Immich Self-Hosted Photos: Google Photos Alternative"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Immich is the best open-source self-hosted photo backup app with AI face recognition, auto-tagging, and map view. A complete Google Photos alternative."
+description: "Immich is an open-source self-hosted photo backup with AI face recognition, smart search and automatic phone backup."
 author: "Xiaozha"
 tags: ["Self-Hosting", "Open Source", "Tutorial"]
 draft: false

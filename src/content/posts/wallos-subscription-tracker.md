@@ -1,7 +1,7 @@
 ---
-title: 会员自动续费扣到你麻木？Wallos 自建一个续费提醒，钱花在哪一目了然
+title: Wallos 订阅管理：自动续费到期提醒
 pubDatetime: "2026-12-20T20:00:00.000Z"
-description: "Wallos 是一个开源自托管的订阅管理工具，追踪所有自动续费、到期提醒、多币种统计，支持邮件/Telegram/Gotify 等通知。这篇按官方 README 讲清它能干什么、怎么 Docker 部署、和记账 App 的区别，以及要注意的点。"
+description: "Wallos 开源自托管订阅管理：追踪自动续费、到期提醒、多币种统计，Docker 部署与通知配置讲清。"
 author: 小吒
 tags:
   - 工具

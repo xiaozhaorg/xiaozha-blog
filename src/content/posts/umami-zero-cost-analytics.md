@@ -1,7 +1,7 @@
 ---
-title: 网站访问统计想自己掌控，又不想每月花钱？Umami 用免费额度就能跑起来
+title: Umami 网站统计：开源无 Cookie 零成本部署
 pubDatetime: "2026-12-20T21:00:00.000Z"
-description: "Umami 是开源、无 Cookie 的网站统计工具（40,907★/MIT）。这篇讲清它和 Google Analytics 的区别、怎么用 Docker 自建、怎么靠 Cloudflare/Vercel + Neon 免费 Postgres 零成本部署，以及免费额度的真实边界。数据核对 2026-12-20。"
+description: "Umami 开源无 Cookie 网站统计，Docker 自建或用 Cloudflare/Vercel 加 Neon 免费额度零成本部署，讲清边界。"
 author: 小吒
 tags:
   - 工具

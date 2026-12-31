@@ -1,7 +1,7 @@
 ---
-title: "Zero-Cost Blog Hosting with Cloudflare Workers: Complete Tutorial"
+title: "Build a Free Blog on Cloudflare Workers"
 pubDatetime: "2026-07-20T00:00:00.000Z"
-description: "Step-by-step guide to building a personal blog on Cloudflare Workers for free. No server needed, global CDN, custom domain support. Launch your website at zero cost."
+description: "Build a personal blog on Cloudflare Workers for free: Wrangler, Hono, KV storage and custom domain included."
 author: "Xiaozha"
 tags: ["Cloudflare", "Tutorial", "Free Tools", "Blogging"]
 draft: false

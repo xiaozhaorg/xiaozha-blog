@@ -1,7 +1,7 @@
 ---
-title: "Docker Container Is Running, But the Browser Won't Open It? Check This First"
+title: "Docker Container Running but Browser Can't Open It?"
 pubDatetime: "2026-12-07T00:00:00.000Z"
-description: "The container shows Up, but localhost:8080 just spins or refuses to connect. This guide walks the whole chain — container status, port mapping, publish address, and firewall — so you can find the real reason a running container won't open."
+description: "Container shows Up but localhost:8080 refuses to connect? Walk the chain: status, port mapping, publish address, firewall."
 author: "Xiaozha"
 tags: ["Docker", "Tutorial", "Self-Hosted"]
 draft: false

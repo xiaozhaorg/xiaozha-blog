@@ -1,7 +1,7 @@
 ---
-title: Is Aliyun's ¥99/Year Server Worth It? Let's Break Down the Numbers
+title: Aliyun ¥99/Year Server: Is It Worth It?
 pubDatetime: "2026-12-20T22:05:00.000Z"
-description: "Aliyun ECS Economy e instance: ¥99/year (2 cores, 2 GB, 3 Mbps unmetered, 40 GB ESSD), open to new and existing users, same-price renewal locked until 2029-03-31. This guide breaks down the specs, renewal rules, use cases and what to check before buying. Data checked 2026-12-20."
+description: "Aliyun ECS at ¥99/year: 2 cores, 2 GB, 3 Mbps unmetered, 40 GB ESSD, same-price renewal to 2029. Specs and rules explained."
 author: 小吒
 tags:
   - VPS

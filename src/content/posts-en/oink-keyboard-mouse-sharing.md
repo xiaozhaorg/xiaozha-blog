@@ -1,7 +1,7 @@
 ---
-title: "Oink: One Keyboard for Two Desks, With the Clipboard Following Along"
+title: "Oink: One Keyboard and Mouse for Several PCs"
 pubDatetime: "2026-12-22T00:00:00.000Z"
-description: "Control several nearby Macs and PCs with one keyboard and mouse. The clipboard syncs, files drag across, and audio lands in one pair of headphones. Oink is a free, open-source software KVM — here's what it replaces, how to install it, and when to skip it."
+description: "Oink is a free open-source software KVM: control nearby Macs and PCs with one keyboard and mouse, with clipboard sync and file drag-and-drop."
 author: 小吒
 tags:
   - open source

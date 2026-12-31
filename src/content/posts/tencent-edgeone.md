@@ -1,7 +1,7 @@
 ---
-title: 腾讯云 EdgeOne 体验：国内免费 CDN 加速，Cloudflare 的最佳替代
+title: EdgeOne 免费 CDN：Cloudflare 平替
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: 网站用了 Cloudflare，国内访问却慢？腾讯云 EdgeOne 提供国内优质 CDN 节点和免费额度，是面向国内站点的 Cloudflare 替代方案。这篇讲清它能干什么、怎么配、免费额度够不够用。
+description: 腾讯云 EdgeOne 国内 CDN 节点加免费额度，补 Cloudflare 国内访问短板，讲清功能、配置与额度够不够。
 author: 小吒
 tags:
   - Cloudflare

@@ -1,7 +1,7 @@
 ---
-title: 转个格式、算个哈希还要开网站找？这个开源工具箱一次装齐
+title: IT-Tools 开源工具箱：86 个小工具一次装齐
 pubDatetime: "2026-12-20T10:00:00.000Z"
-description: "IT-Tools 是 CorentinTh 开源的在线工具箱，86 个工具分 10 类，编码转换、加密哈希、正则测试、JSON 处理、网络计算都有，官网直接能用的是 it-tools.tech，也能 Docker 一行自建。这篇按官方仓库讲清它有哪些工具、怎么部署、免费自建的边界在哪。"
+description: "IT-Tools 是开源在线工具箱，86 个工具涵盖编码、哈希、正则与 JSON，可直接用也能 Docker 自建，数据不出浏览器。"
 author: 小吒
 tags:
   - 工具

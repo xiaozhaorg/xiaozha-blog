@@ -1,7 +1,7 @@
 ---
-title: "🚀 Free Tunneling! Cloudflare Tunnel Tutorial — Expose Local Services to the World"
+title: "Cloudflare Tunnel Tutorial: Free Tunneling Guide"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Step-by-step guide to using Cloudflare Tunnel for free. Expose local AI services, NAS, and dev environments to the internet without a public IP."
+description: "Use Cloudflare Tunnel for free to expose local AI services, NAS and dev environments without a public IP."
 author: "Xiaozha"
 tags: ["Cloudflare", "Tutorial", "Free Tools"]
 draft: false

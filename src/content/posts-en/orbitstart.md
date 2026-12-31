@@ -1,7 +1,7 @@
 ---
-title: "Starting Work Means Opening Six Apps — Can One Click Get You There?"
+title: "OrbitStart: Launch Your Whole Workspace at Once"
 pubDatetime: "2026-12-08T05:00:00.000Z"
-description: "Editing a video means opening the editor, the footage folder, the sound-effects site, and the project directory — every single day. Desktop icons pile up, and bookmarks only manage web pages, not local files. OrbitStart organizes those entry points around real tasks into workspaces that launch the whole set at once, and can even restore window positions. A Windows tool built by a medical student in their spare time with Tauri, MIT licensed. Here's what it does and whether it's worth installing, per the README."
+description: "OrbitStart organizes apps, folders and sites into task workspaces on Windows and launches the whole set in one click. MIT licensed."
 author: "Xiaozha"
 tags: ["Tool", "Open Source", "Windows"]
 draft: false

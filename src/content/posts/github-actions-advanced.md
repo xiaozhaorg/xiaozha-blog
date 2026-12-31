@@ -1,8 +1,8 @@
 ---
-title: GitHub Actions 进阶：5 个实战技巧让你的 CI/CD 飞起来
+title: GitHub Actions 进阶：5个CI/CD技巧
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-23T00:00:00.000Z"
-description: GitHub Actions 进阶实战，讲清依赖缓存的正确做法（缓存包管理器而非 node_modules）、矩阵构建、定时任务的 UTC 陷阱、密钥管理与 OIDC、可复用工作流，附一份可直接抄的完整 workflow。
+description: GitHub Actions 进阶：依赖缓存、矩阵构建、定时任务 UTC 陷阱、OIDC 密钥管理与可复用工作流。
 author: 小吒
 tags:
   - 教程

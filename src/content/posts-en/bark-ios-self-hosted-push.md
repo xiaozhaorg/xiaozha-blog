@@ -1,7 +1,7 @@
 ---
-title: iPhone Not Getting Self-Hosted Pushes? Use Bark to Deliver Alerts to iOS, Pair It With Gotify
+title: Bark: Self-Hosted Push Alerts for iPhone
 pubDatetime: "2026-12-20T13:00:00.000Z"
-description: "Gotify's official client is Android-only. What about iPhone? This post covers the iOS half with Bark: install the app, self-host bark-server, send a single POST request from a script, and get alerts on your iPhone. Verified against official docs, including encrypted push and common gotchas."
+description: "Bark covers iOS self-hosted push: install the app, run bark-server, send one POST, get alerts on your iPhone."
 author: 小吒
 tags:
   - tool

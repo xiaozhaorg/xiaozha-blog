@@ -1,7 +1,7 @@
 ---
-title: "IDM Installation & Activation Guide (2026): The Complete Tutorial"
+title: "IDM Installation and Activation Guide (2026)"
 pubDatetime: "2026-07-29T00:00:00.000Z"
-description: "Internet Download Manager (IDM) is a powerful download accelerator. This guide walks through activating IDM with an open-source script."
+description: "Internet Download Manager is a download accelerator. This guide walks through activating IDM with an open-source script."
 author: "Xiaozha"
 tags: ["Tutorial", "Development Tools"]
 draft: false

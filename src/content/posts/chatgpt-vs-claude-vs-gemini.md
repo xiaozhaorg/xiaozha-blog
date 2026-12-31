@@ -1,8 +1,8 @@
 ---
-title: ChatGPT vs Claude vs Gemini 2026 大横评：谁是综合最强 AI？
+title: ChatGPT、Claude、Gemini 2026 横评
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: ChatGPT、Claude、Gemini 2026 综合能力大横评，从编程、推理、创意写作、多模态、API 价格五个维度对比，附选型建议与国内访问方案。
+description: ChatGPT、Claude、Gemini 2026 横评：编程、推理、写作、多模态、API 价格五维度对比加选型建议。
 author: 小吒
 tags:
   - AI

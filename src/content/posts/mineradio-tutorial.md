@@ -1,7 +1,7 @@
 ---
-title: Mineradio 音乐播放器教程（2026）：3D 立体歌词开源播放器，支持网易云 QQ 音乐同步
+title: Mineradio 教程 2026：开源 3D 歌词播放器
 pubDatetime: "2026-07-29T00:00:00.000Z"
-description: Mineradio 是一款完全开源免费的音乐播放器，支持网易云和 QQ 音乐登录同步歌单，3D 立体歌词 + 动态视觉切换，听歌体验远超普通播放器。
+description: Mineradio 是开源免费音乐播放器，支持网易云与 QQ 音乐歌单同步、3D 立体歌词，这篇讲安装与自定义歌词。
 author: 小吒
 tags:
   - 软件教程

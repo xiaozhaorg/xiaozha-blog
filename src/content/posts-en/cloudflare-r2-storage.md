@@ -1,7 +1,7 @@
 ---
-title: "Cloudflare R2 Object Storage Guide: 10GB Free, Best S3 Alternative"
+title: "Cloudflare R2: 10GB Free Object Storage vs S3"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Complete guide to Cloudflare R2 object storage. Learn S3-compatible API, CDN integration, custom domain setup, and zero egress fees. The best free AWS S3 alternative."
+description: "Cloudflare R2 guide: 10GB free storage, zero egress fees, S3-compatible API, custom domains and migration."
 author: "Xiaozha"
 tags: ["Cloudflare", "Tutorial", "Free Tools"]
 draft: false

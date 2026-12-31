@@ -1,7 +1,7 @@
 ---
-title: Cloudflare Cloud Mail：免费搭建域名邮箱，无需服务器
+title: Cloud Mail 免费域名邮箱：无需服务器
 pubDatetime: "2026-06-28T00:00:00.000Z"
-description: 使用 Cloud Mail 免费搭建域名邮箱，支持多域名、TG 推送，无需服务器，0 成本实现专业邮箱服务。
+description: Cloud Mail 基于 Cloudflare 免费搭建域名邮箱，支持多域名、无限地址和 Telegram 推送，零成本不用服务器。
 author: 小吒
 tags:
   - Cloudflare

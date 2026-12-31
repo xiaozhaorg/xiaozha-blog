@@ -1,7 +1,7 @@
 ---
-title: "Mineradio Tutorial (2026): The Open-Source 3D Lyrics Player With NetEase and QQ Music Sync"
+title: "Mineradio Tutorial 2026: Open-Source 3D Lyrics Player"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Want your NetEase and QQ Music playlists in one good-looking player? Mineradio is a free, open-source music player with 3D lyrics and dynamic visuals. Here's how to install it and add custom lyrics."
+description: "Mineradio is a free open-source player with NetEase and QQ Music sync and 3D lyrics. Install guide and custom lyrics."
 author: "Xiaozha"
 tags: ["Open Source", "Music", "Tutorial"]
 draft: false

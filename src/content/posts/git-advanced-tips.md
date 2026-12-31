@@ -2,7 +2,7 @@
 title: Git 进阶技巧：10 个让同事对你刮目相看的高级命令
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: 10 个 Git 高级命令实战：交互式 rebase 整理提交、cherry-pick 精选提交、worktree 多工作目录、bisect 二分定位 bug、reflog 找回丢失提交、log 美化输出等。
+description: 10 个 Git 高级命令实战：交互式 rebase、cherry-pick、worktree、bisect、reflog 找回丢失提交。
 author: 小吒
 tags:
   - 开发工具

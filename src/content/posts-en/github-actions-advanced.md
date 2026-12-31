@@ -1,8 +1,8 @@
 ---
-title: "GitHub Actions Advanced: 5 Practical Tips to Supercharge Your CI/CD"
+title: "GitHub Actions Advanced: 5 CI/CD Tips That Work"
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-23T00:00:00.000Z"
-description: "Advanced GitHub Actions in practice: cache the package manager store instead of node_modules, matrix builds with fail-fast disabled, the UTC trap in scheduled workflows, secret management with OIDC, and reusable workflows — plus a complete workflow you can copy."
+description: "GitHub Actions in practice: dependency caching, matrix builds, the UTC cron trap, OIDC secrets, reusable workflows."
 author: "Xiaozha"
 tags: ["DevOps", "Tutorial"]
 draft: false

@@ -1,7 +1,7 @@
 ---
-title: Kimi K3 有 2.8 万亿参数，普通开发者怎么用得上？
+title: Kimi K3 开源模型：普通开发者怎么用
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: Kimi K3 是首个开源的 3 万亿级模型，2.8 万亿参数、100 万 token 上下文。参数这么大，个人电脑跑不动，普通人到底怎么用它？这篇讲清接入方式和能力边界。
+description: Kimi K3 有 2.8 万亿参数和 100 万 token 上下文，个人电脑跑不动，这篇讲普通开发者的接入方式和能力边界。
 author: 小吒
 tags:
   - AI

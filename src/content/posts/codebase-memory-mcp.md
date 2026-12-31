@@ -1,7 +1,7 @@
 ---
-title: codebase-memory-mcp：让 AI 记住整个代码库
+title: codebase-memory-mcp：AI 记住整个代码库
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: codebase-memory-mcp 把代码库索引成本地知识图谱，再通过 MCP 给 AI 编程助手查询。这篇讲它解决什么问题、怎么装、适合谁，以及速度和支持语言的真实情况去哪查。
+description: codebase-memory-mcp 把代码库索引成本地知识图谱，经 MCP 给 AI 编程助手查询，讲清安装和适合谁。
 author: 小吒
 tags:
   - 开发工具

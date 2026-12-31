@@ -1,7 +1,7 @@
 ---
-title: "Jellyfin Media Server Guide: Free Plex Alternative with 4K Transcoding"
+title: "Jellyfin Media Server: Free Plex Alternative"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Complete Jellyfin setup guide. Docker deployment, metadata scraping, hardware transcoding, client apps. The best free open-source media server."
+description: "Jellyfin is a free open-source media server. Docker setup, metadata scraping, 4K hardware transcoding and client apps."
 author: "Xiaozha"
 tags: ["Self-Hosting", "Open Source", "Tutorial"]
 draft: false

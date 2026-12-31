@@ -1,7 +1,7 @@
 ---
-title: 零成本部署在线图片压缩工具｜Cloudflare Pages 实战
+title: 在线图片压缩工具：Cloudflare Pages 部署
 pubDatetime: "2026-09-09T00:00:00.000Z"
-description: 使用 Cloudflare Pages 部署纯前端在线图片压缩工具，支持 JPG、PNG、WebP 格式转换，无需服务器，零成本运行。
+description: 用 Cloudflare Pages 零成本部署纯前端在线图片压缩工具，支持 JPG、PNG、WebP，图片不上传服务器。
 author: 小吒
 tags:
   - Cloudflare

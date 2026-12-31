@@ -1,7 +1,7 @@
 ---
 title: "LocalSend: Send Files Between Phone and PC in One Tap"
 pubDatetime: "2026-12-28T04:40:00.000Z"
-description: "Moving photos, videos and installers from phone to computer usually means compression, a lost cable, or waiting on a cloud upload. LocalSend is the open-source AirDrop: same Wi-Fi, tap the device name, done. No account, no cloud, and it works across Windows, Mac, Android and iPhone."
+description: "LocalSend is the open-source AirDrop alternative: same Wi-Fi, tap the device, done. No account, no cloud, all platforms."
 author: 小吒
 tags:
   - open source

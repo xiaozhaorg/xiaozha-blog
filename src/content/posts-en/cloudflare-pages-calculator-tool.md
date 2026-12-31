@@ -1,7 +1,7 @@
 ---
-title: "Deploy a Free Online Calculator Tool on Cloudflare Pages"
+title: "Free Calculator Tool Site on Cloudflare Pages"
 pubDatetime: "2026-09-09T00:00:00.000Z"
-description: "Step-by-step guide to building a multi-function online calculator (mortgage, tax, BMI) on Cloudflare Pages. Pure frontend, zero server cost."
+description: "Build a multi-function online calculator on Cloudflare Pages: mortgage, tax and BMI. Pure frontend, zero server cost."
 author: "Xiaozha"
 tags: ["Cloudflare", "Free Tools", "Project"]
 draft: false

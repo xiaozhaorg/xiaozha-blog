@@ -1,8 +1,8 @@
 ---
-title: Jellyfin 影音库搭建指南：Plex 免费替代，4K 硬解全平台
+title: Jellyfin 影音库指南：Plex 免费平替
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Jellyfin 是完全免费开源的媒体服务器。本文详解 Docker 部署、媒体库配置、TMDB 元数据刮削、Intel/NVIDIA/AMD 硬件转码、全平台客户端、Cloudflare Tunnel 远程访问与命名规范。
+description: Jellyfin 是免费开源媒体服务器，这篇讲 Docker 部署、元数据刮削、4K 硬件转码和全平台客户端。
 author: 小吒
 tags:
   - 免费工具

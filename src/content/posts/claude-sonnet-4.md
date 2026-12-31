@@ -1,7 +1,7 @@
 ---
-title: Claude Sonnet 4 全面解析：编程能力登顶，Claude Code 玩法详解
+title: Claude Sonnet 4 解析：编程能力与玩法
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: Anthropic 发布 Claude Sonnet 4 编程能力大幅提升，本文详解新特性、Claude Code 工具使用、与GPT对比，帮你选择最适合的AI编程助手。
+description: Claude Sonnet 4 编程能力解析：新特性、Claude Code 玩法、与 GPT 对比，帮你选 AI 编程助手。
 author: 小吒
 tags:
   - AI

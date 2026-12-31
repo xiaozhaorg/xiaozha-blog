@@ -1,7 +1,7 @@
 ---
-title: "What Is MonkeyCode? A Browser-Based Cloud Dev Environment — and Who It's For"
+title: "What Is MonkeyCode? Cloud Dev in Your Browser"
 pubDatetime: "2026-07-06T00:00:00.000Z"
-description: "MonkeyCode is an open-source enterprise AI development platform from Chaitin — a browser-based cloud dev environment with private deployment and Chinese models. Here's what it does and how it differs from Cursor."
+description: "MonkeyCode is an open-source AI dev platform with a browser-based cloud environment and private deployment options."
 author: "Xiaozha"
 tags: ["AI", "AI Coding", "Development Tools"]
 draft: false

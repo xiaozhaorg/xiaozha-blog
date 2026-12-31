@@ -1,7 +1,7 @@
 ---
-title: 不到20MB，支持40+数据库！这款开源DBX客户端太香了
+title: DBX 数据库客户端：不到20MB支持40+库
 pubDatetime: "2026-06-02T00:00:00.000Z"
-description: Navicat太贵、DBeaver太重？这款不到20MB的开源数据库客户端DBX，免费、轻量、跨平台，支持40+数据库。
+description: DBX 是开源跨平台数据库客户端，不到20MB，支持 MySQL、PostgreSQL、Redis 等40+数据库，Navicat 免费平替。
 author: 小吒
 tags:
   - 数据库

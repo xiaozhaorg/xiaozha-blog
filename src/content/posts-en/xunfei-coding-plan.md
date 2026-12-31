@@ -1,5 +1,5 @@
 ---
-title: "¥3.9 for Unlimited Tokens! The iFlytek Xingchen Coding Plan Just Got a Full Upgrade"
+title: "iFlytek Coding Plan: ¥3.9 Unlimited Requests"
 pubDatetime: "2026-04-11T00:00:00.000Z"
 description: "The iFlytek Xingchen Coding Plan is fully upgraded — unlimited requests for just ¥3.9, plus new flagship models including GLM-5.1."
 author: "Xiaozha"

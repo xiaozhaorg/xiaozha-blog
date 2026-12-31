@@ -1,7 +1,7 @@
 ---
-title: "Tailscale Says Connected, But You Can't Reach Your Home Devices? Here's Why"
+title: "Tailscale Connected but LAN Unreachable? Fix It"
 pubDatetime: "2026-12-06T00:00:00.000Z"
-description: "Tailscale is connected, the node shows as online, but you still can't ping your home NAS, printer, or camera. This guide explains why a connected client still can't reach your LAN, and gives you three ways in — follow them and it will work."
+description: "Tailscale shows connected but your home NAS won't ping? Why it happens and three ways to bring LAN devices in."
 author: "Xiaozha"
 tags: ["Tailscale", "Tutorial", "Self-Hosted"]
 draft: false

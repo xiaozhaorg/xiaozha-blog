@@ -1,7 +1,7 @@
 ---
-title: 密码管理器自己搭，又不想开服务器？NodeWarden 把 Bitwarden 塞进 Cloudflare
+title: NodeWarden 密码管理：Cloudflare 自建
 pubDatetime: "2026-12-20T21:00:00.000Z"
-description: "NodeWarden 是一个跑在 Cloudflare Workers 上的 Bitwarden 兼容服务端，支持 TOTP、PWA 离线、通行密钥、多用户、云备份，免费额度内零成本。这篇按官方 README 讲清它和 Vaultwarden 的区别、怎么部署、功能差异和注意事项。"
+description: "NodeWarden 是跑在 Cloudflare Workers 上的 Bitwarden 兼容服务端，支持 TOTP、通行密钥，免费额度零成本。"
 author: 小吒
 tags:
   - 工具

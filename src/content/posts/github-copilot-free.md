@@ -1,7 +1,7 @@
 ---
-title: GitHub Copilot 免费版深度体验：够用吗？实测告诉你答案
+title: GitHub Copilot 免费版实测：够用吗
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: GitHub Copilot 推出免费版，本文深度体验并对比 Codeium、Tabnine 等免费替代品，告诉你免费版是否够用。
+description: GitHub Copilot 免费版深度体验，对比 Codeium、Tabnine 等免费替代，讲清额度边界与是否值得付费。
 author: 小吒
 tags:
   - AI

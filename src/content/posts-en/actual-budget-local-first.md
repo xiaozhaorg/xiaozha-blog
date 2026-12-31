@@ -1,7 +1,7 @@
 ---
 title: "Actual Budget: Keep Your Budget on Your Devices"
 pubDatetime: "2026-12-30T13:55:00.000Z"
-description: "Actual Budget is a free, open-source envelope-budgeting app: you only assign money already in your accounts, your data lives on your own devices and works offline, and multi-device sync runs through a server you host — with optional end-to-end encryption. No account, no subscription."
+description: "Actual Budget is free, open-source envelope budgeting: data stays on your devices, works offline, syncs via your own server. No subscription."
 author: 小吒
 tags:
   - open source

@@ -1,7 +1,7 @@
 ---
-title: "Agent Skills vs MCP: What's the Difference and How to Use Them Together"
+title: "Agent Skills vs MCP: What's the Difference?"
 pubDatetime: "2026-12-01T00:00:00.000Z"
-description: "MCP and Agent Skills both make AI more capable, but they solve different problems: one decides whether the AI can reach your tools, the other decides how it behaves once it gets there. This guide uses a simple intern analogy to explain the split, when to use each alone, when to combine them, and a few mistakes I made myself."
+description: "MCP decides whether AI can reach your tools; Skills decide how it behaves. When to use each, and when to combine them."
 author: "Xiaozha"
 tags: ["AI", "Open Source", "Tutorial"]
 draft: false

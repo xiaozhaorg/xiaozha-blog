@@ -1,8 +1,8 @@
 ---
-title: Cloudflare R2 对象存储完全指南：10GB 免费存储，替代 S3 的最佳选择
+title: Cloudflare R2 对象存储：10GB 免费替 S3
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: Cloudflare R2 提供 10GB 免费存储且不收出口流量费。本文详解创建存储桶、S3 兼容 API、rclone 与 AWS CLI 用法、自定义域名、公开与私有桶、Workers 图片处理，以及从 S3 迁移。
+description: Cloudflare R2 提供 10GB 免费存储且零出口流量费，详解存储桶、S3 兼容 API、自定义域名和迁移。
 author: 小吒
 tags:
   - Cloudflare

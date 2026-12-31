@@ -1,7 +1,7 @@
 ---
 title: "Vikunja: Self-Hosted Tasks, a Todoist Alternative"
 pubDatetime: "2026-12-31T06:05:00.000Z"
-description: "Vikunja is an open-source, self-hosted to-do and project manager: the same tasks switch between list, Kanban, Gantt, and table views, with subtasks, reminders, repeating tasks, and CalDAV sync — all in one Docker container, with your data staying yours."
+description: "Vikunja is open-source self-hosted task management: list, Kanban, Gantt and table views, reminders and CalDAV in one Docker container."
 author: 小吒
 tags:
   - open source

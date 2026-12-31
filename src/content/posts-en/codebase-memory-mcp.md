@@ -1,7 +1,7 @@
 ---
-title: "codebase-memory-mcp: Let AI Remember Your Entire Codebase"
+title: "codebase-memory-mcp: AI Memory for Your Codebase"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "codebase-memory-mcp indexes your codebase into a local knowledge graph and exposes it to AI assistants over MCP. This guide covers the problem it solves, how to install it, who it's for, and where to check the real speed and language support figures."
+description: "codebase-memory-mcp indexes your codebase into a local knowledge graph for AI assistants over MCP. Setup and fit."
 author: "Xiaozha"
 tags: ["MCP", "AI", "Development Tools", "Productivity"]
 draft: false

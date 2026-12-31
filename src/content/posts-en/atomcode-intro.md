@@ -1,5 +1,5 @@
 ---
-title: "AtomCode: A Powerful, Free, Open-Source AI Coding Agent That Lives in Your Terminal"
+title: "AtomCode: Free AI Coding Agent in Terminal"
 pubDatetime: "2026-07-12T00:00:00.000Z"
 description: "An AI coding agent that runs right in your terminal, supports any LLM, and is built on a 100% AI-generated codebase. Open source, free, and well worth a try."
 author: "Xiaozha"

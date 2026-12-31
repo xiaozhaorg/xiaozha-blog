@@ -1,7 +1,7 @@
 ---
-title: Filee：不用装 Office，也不用上传文件，拖一下转完 270 种格式
+title: Filee 文件转换：拖一下转270种格式
 pubDatetime: "2026-12-22T00:00:00.000Z"
-description: 一张 HEIC 想转 JPG，传在线站心里没底，装 LibreOffice 又太重。Filee 按住 Ctrl 拖到光标旁的圆环上松手就转完，全在本机。记下怎么装、哪几个功能值得反复用、以及 Win10 和 Wayland 上会碰到的坑。
+description: Filee 本地文件转换工具，不装 Office 不上传，拖拽转 270 种格式，附安装方法与 Win10/Wayland 坑。
 author: 小吒
 tags:
   - 开源工具

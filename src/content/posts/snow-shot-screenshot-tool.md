@@ -1,7 +1,7 @@
 ---
-title: Snow Shot：框一下取字不联网，把图钉在屏幕上对照着写代码
+title: Snow Shot 截图工具：本地 OCR 不联网
 pubDatetime: "2026-12-22T00:00:00.000Z"
-description: 截图之后要取字、要贴图对照、要录屏，Snow Shot 把这几件事放进一个软件。本地 OCR 和贴图置顶是我真正会用的两个功能，顺带记下完整版与 Mini 的差别和 macOS 的限制。
+description: Snow Shot 截图后本地 OCR 取字、贴图置顶对照、录屏三合一，图片不上传，另有完整版与 Mini 差别。
 author: 小吒
 tags:
   - 开源工具

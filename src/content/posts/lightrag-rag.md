@@ -1,7 +1,7 @@
 ---
-title: "让 AI 把散在文档里的关系连起来：LightRAG 从装到用"
+title: "LightRAG：让 AI 连起文档里的关系"
 pubDatetime: "2026-11-27T00:00:00.000Z"
-description: "你丢给 AI 一堆文档，问它某两家公司到底是什么关系，纯向量搜索只捞得到提到公司的段落，串不起来。LightRAG 在向量之外多建一张关系图，把点连成线。这篇从这个问题讲起：怎么装、什么时候真用得上、真跑起来会碰到什么。"
+description: "LightRAG 是港大开源 RAG 工具，在向量检索外再建知识图谱，帮 AI 串起散在文档里的关系，这篇讲安装与适用场景。"
 author: 小吒
 tags:
   - AI

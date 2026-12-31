@@ -1,7 +1,7 @@
 ---
-title: "Give Claude Code a few extra hands: gstack from install to use"
+title: "gstack: A Workflow Team for Claude Code"
 pubDatetime: "2026-11-24T00:00:00.000Z"
-description: "Your AI writes a feature, every test passes, then it breaks in production — because it reviewed its own work. gstack is a workflow for Claude Code that splits design, review, testing, and shipping into 23 commands done one step at a time. Starting with a real mess, this walks you through the install, the four commands to try first, and the gotchas on Windows."
+description: "gstack splits Claude Code work into 23 commands for design, review, testing and shipping. Install guide and first commands."
 author: "Xiaozha"
 tags: ["AI Coding", "Open Source", "Tutorial"]
 draft: false

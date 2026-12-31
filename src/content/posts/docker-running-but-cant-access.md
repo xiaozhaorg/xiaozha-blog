@@ -1,7 +1,7 @@
 ---
-title: "Docker 容器明明在跑，浏览器却打不开？多半卡在这一步"
+title: "Docker 容器在跑却打不开？排查指南"
 pubDatetime: "2026-12-07T00:00:00.000Z"
-description: "容器明明 Up 着，浏览器打开 localhost:8080 却转圈、拒绝连接。这篇一次讲透：从容器状态、端口映射到发布地址和防火墙，一条链排下来，定位容器在跑却打不开的真正原因。"
+description: "Docker 容器 Up 着浏览器却打不开？从端口映射、发布地址到防火墙，一条链定位连接被拒绝的原因。"
 author: 小吒
 tags:
   - Docker

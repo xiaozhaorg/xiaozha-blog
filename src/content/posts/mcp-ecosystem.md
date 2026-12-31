@@ -1,7 +1,7 @@
 ---
-title: MCP 生态大盘点：2026 年 AI 编程工具的"外挂"能力全解析
+title: MCP 生态盘点 2026：AI 编程工具外挂全解析
 pubDatetime: "2026-08-28T00:00:00.000Z"
-description: MCP（Model Context Protocol）已成为 AI 编程工具的事实标准外挂接口。本文盘点主流客户端支持情况、值得装的 MCP 服务器清单、配置方法与安全注意事项，帮你把 AI 编程助手从"会聊"升级成"会干活"。
+description: MCP 已成 AI 编程工具的事实标准外挂接口，这篇盘点客户端支持、值得装的 MCP 服务器、配置方法与安全事项。
 author: 小吒
 tags:
   - AI

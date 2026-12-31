@@ -1,7 +1,7 @@
 ---
-title: DeepSeek V4 编程能力实测：1/10 价格超越 GPT-5.6？详细对比来了
+title: DeepSeek V4 编程实测：1/10价格够用吗
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: DeepSeek V4 编程能力实测对比 GPT-5.6、Claude Sonnet 4，价格仅 1/10 性能却不输，本文详解 API 使用、最佳实践。
+description: DeepSeek V4 编程能力实测，对比 GPT-5.6 与 Claude，价格仅1/10，附 API 接入方法与适用场景。
 author: 小吒
 tags:
   - AI

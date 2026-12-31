@@ -1,8 +1,8 @@
 ---
-title: 腾讯马维斯Marvis体验：装上就有6个AI牛马帮你干活
+title: 腾讯 Marvis 体验：6 个 AI Agent 帮你干活
 pubDatetime: "2026-06-01T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: 腾讯 Marvis 马维斯是操作系统层级 AI 助手，内置六个专家 Agent 并行协作，能直接穿透 Windows 系统底层。本文详解多 Agent 架构、效率/隐私双模式、手机远程控制与免费额度。
+description: 腾讯 Marvis 是操作系统层级 AI 助手，六个专家 Agent 并行协作，讲清架构、双模式、手机远程控制与免费额度。
 author: 小吒
 tags:
   - AI

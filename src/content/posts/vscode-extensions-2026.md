@@ -1,8 +1,8 @@
 ---
-title: 2026 年 VS Code 必备插件推荐：让开发效率翻倍的 20 个神器
+title: 2026 VS Code 必备插件：20 个效率神器
 pubDatetime: "2026-07-21T00:00:00.000Z"
 modDatetime: "2026-10-24T00:00:00.000Z"
-description: 精选 2026 年最值得安装的 20 个 VS Code 插件，按 AI 编程、代码美化、Git 增强、效率工具、主题外观、远程开发六类，附安装命令与实用配置。
+description: 2026 年 20 个 VS Code 必备插件，按 AI 编程、Git、效率、主题、远程开发分类，附安装命令与配置。
 author: 小吒
 tags:
   - 开发工具

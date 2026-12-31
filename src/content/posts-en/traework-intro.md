@@ -1,7 +1,7 @@
 ---
-title: "What Is TraeWork? A Cloud AI Workbench — and Who It's Actually For"
+title: "What Is TraeWork? ByteDance's Cloud AI Workbench"
 pubDatetime: "2026-08-08T00:00:00.000Z"
-description: "TraeWork is ByteDance's AI office platform in the TRAE ecosystem — tasks run in the cloud, your machine is just a client. Here's what it does, how credits work, and who should use it."
+description: "TraeWork runs AI office tasks in the cloud so your machine stays free. What it does, how credits work, and who it suits."
 author: "Xiaozha"
 tags: ["AI", "Tutorial"]
 draft: false
