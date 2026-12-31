@@ -15,6 +15,15 @@ coverAlt: "云计算与服务器机房的蓝色科技灯光"
 enSlug: "bitwarden-self-host"
 ---
 
+> **一句话结论**：Vaultwarden 是 Bitwarden 服务端的 Rust 轻量实现，兼容官方全部客户端，Docker 部署、数据在自己硬盘上，高级功能不收费。**适合谁**：不想把密码库放在别人服务器上、愿意自己维护一台小机器的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 任意能跑 Docker 的服务器/树莓派，客户端覆盖 iOS/Android/桌面/浏览器插件 |
+| 价格 | 免费开源 |
+| 开源协议 | AGPL-3.0 |
+| 部署方式 | Docker Compose + Cloudflare Tunnel 暴露到公网 |
+
 1Password 家庭版一年 $36，团队版更贵。钱是小事——**你的密码库在别人服务器上**，这才是自托管派在意的地方。
 
 **Vaultwarden** 是 Bitwarden 服务端的 Rust 轻量实现：兼容官方所有客户端，资源占用只有原版的几分之一，功能完全一致。自托管免费，数据在自己硬盘上。
@@ -247,3 +256,25 @@ Vaultwarden 是自托管里**回报最快**的应用之一：半小时部署完�
 如果想让家人都用上，Vaultwarden 免费支持组织功能，一个人管理全家密码——比买 1Password 家庭版还省心。
 
 接着可以看《Pi-hole 全网广告拦截》把网络层也管起来，或者《自托管数据备份完全指南》把备份体系建好——密码库的备份优先级应该是你所有服务里最高的。
+
+## 常见问题
+
+### Vaultwarden 免费吗？和官方 Bitwarden 有什么区别？
+
+免费开源。官方自托管版资源占用重，Vaultwarden 是 Rust 轻量实现，内存只要几十 MB，TOTP、附件、紧急访问等官方收费功能这里都有，客户端还是官方那套，不用换习惯。
+
+### Vaultwarden 怎么安装？
+
+一个 docker-compose 文件起容器，访问网页端注册第一个账号（即管理员），注册完立刻把 `SIGNUPS_ALLOWED` 改成 `false` 关注册，再用 Cloudflare Tunnel 绑域名暴露到公网，不要直接开端口。
+
+### 主密码忘了能找回吗？
+
+不能。Vaultwarden 是零知识架构，服务器上只有加密数据，主密码是唯一钥匙。主密码和恢复码要写下来放物理安全的地方，data 目录也要定期备份——RSA 密钥丢了，已有数据就解不开。
+
+官网/仓库：[Vaultwarden GitHub 仓库](https://github.com/dani-garcia/vaultwarden)
+
+## 相关推荐
+
+- [NodeWarden 密码管理：Cloudflare 自建](/article/nodewarden-cloudflare-password-manager/)
+- [Cloudflare Tunnel：NAS 内网穿透到公网](/article/cloudflare-tunnel/)
+- [自托管备份指南：3-2-1 原则防硬盘损坏](/article/selfhost-backup-strategy/)

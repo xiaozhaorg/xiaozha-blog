@@ -13,6 +13,15 @@ coverAlt: "Domain registration interface illustration showing domain search and 
 enSlug: "spaceship-domain-registration"
 ---
 
+> **Bottom line**: Spaceship registers and renews domains at cost with no markup — .com was $9.48 when checked, renewal the same — and lets you point DNS anywhere. **Who it's for**: anyone holding a domain long-term who hates first-year-discount renewal traps and uses third-party DNS like Cloudflare.
+
+| Item | Details |
+|---|---|
+| Registrar | Spaceship (international registrar, spaceship.com) |
+| Price | At cost, no markup; .com $9.48 (checked 2026-12-20, confirm live price before ordering) |
+| Renewal | Also at cost — no lose-year-one, recover-on-renewal game |
+| DNS | Fully free choice; change nameservers to any DNS provider |
+
 Registering a domain, $1 for the first year looks like a steal — then renewal jumps to $15 or $20 and you realize you were hooked.
 
 Trying to transfer away means transfer fees, lock periods and a pile of obstacles.
@@ -106,3 +115,9 @@ If you want to avoid the "first-year cheap, renewal doubles" trap, Spaceship is 
 > Prices checked 2026-12-20 and subject to change — confirm on the live site before ordering.
 
 Share your domain registration experience in the comments.
+
+## Related
+
+- [.COM Domain for ¥20 First Year: Spaceship Code](/en/article/com-domain-deal/)
+- [Free Domains in 2026: A Guide for Developers](/en/article/free-domain-2026/)
+- [Gname: Register 3 Free eu.cc Domains, No Card Needed](/en/article/gname-eucc-free/)

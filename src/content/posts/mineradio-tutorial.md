@@ -13,6 +13,15 @@ coverAlt: "MacBook 旁摆放着耳机与音乐播放器界面"
 enSlug: "mineradio-tutorial"
 ---
 
+> **一句话结论**：Mineradio 是开源免费音乐播放器，能登录网易云和 QQ 音乐同步歌单，3D 立体歌词加动态视觉，颜值拉满。**适合谁**：追求播放器颜值、歌单分散在网易云和 QQ 音乐、喜欢 3D 可视化的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS（Electron） |
+| 价格 | 免费开源、无广告 |
+| 开源协议 | GPL-3.0 |
+| 部署方式 | GitHub Releases 下载安装包；另有免登录的本地版 |
+
 网易云、QQ 音乐的歌单都想听，却得在两个 App 之间来回切？播放器界面又土又满屏广告，想找个好看的还免费？
 
 **Mineradio** 把这几件事一起解决了：一款开源免费的音乐播放器，GitHub 快 9K Star，能登录网易云和 QQ 音乐，歌单直接同步，不用换平台。3D 立体歌词 + 动态视觉，界面比普通播放器好看一大截。
@@ -142,3 +151,10 @@ GitHub 上还有一个二改版本，没有登录界面，直接导入本地音�
 
 - **官方版本 GitHub**：[github.com/XxHuberrr/Mineradio](https://github.com/XxHuberrr/Mineradio)
 - **本地版本 GitHub**：[github.com/oirge/Mineradio](https://github.com/oirge/Mineradio)
+
+## 相关推荐
+
+- [22个免费软件平替付费工具合集](/article/free-software-collection/)
+- [Jellyfin 影音库指南：Plex 免费平替](/article/jellyfin-media-server/)
+- [Aerial 电视桌面：换成 Apple TV 的干净](/article/aerial-tv-clean-launcher/)
+

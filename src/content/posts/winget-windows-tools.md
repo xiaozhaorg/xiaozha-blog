@@ -15,6 +15,15 @@ coverAlt: "绿色电路板上密布的芯片与数据线特写"
 enSlug: "winget-windows-tools"
 ---
 
+> **一句话结论**：winget 是微软官方 Windows 包管理器，一条命令装、卸载、升级软件，`export`/`import` 还能把整机软件清单迁移到新电脑。**适合谁**：经常重装系统、换机器，或想把装机脚本化的 Windows 用户。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows 11 自带；Windows 10 1709+ 需装 App Installer |
+| 价格 | 免费，微软官方 |
+| 开源协议 | MIT（microsoft/winget-cli） |
+| 部署方式 | 系统自带或 Microsoft Store 装 App Installer |
+
 macOS 有 Homebrew，Linux 有 apt，Windows 现在有 **winget**——微软官方的包管理器。一条命令装软件，不用再开浏览器、找官网、防捆绑、点下一步。
 
 这篇讲清常用命令、批量装机脚本，以及它和 Scoop 该怎么选。
@@ -36,6 +45,10 @@ winget --version
 ```
 
 能输出版本号就行。注意 **winget 只认 Windows 10 1709 之后的版本**，更老的系统升不了。
+
+![winget install 在 PowerShell 中安装软件](/images/winget-windows-tools-shot1.webp)
+
+*winget install 安装过程（图源：官方仓库 microsoft/winget-cli 演示）*
 
 ## 常用命令
 
@@ -290,3 +303,28 @@ winget 让 Windows 终于有了像样的包管理器。三个最值得养成的�
 3. **定期 `winget upgrade`**，或者配个计划任务每月自动跑
 
 如果你经常重装系统或在多台 Windows 机器间切换，`winget export` / `import` 这套迁移机制值得单独记一下——它比任何"软件清单文档"都可靠。
+
+## 常见问题
+
+### winget 怎么安装？
+
+Windows 11 自带，终端输入 `winget --version` 能输出版本号即可。Windows 10 去 Microsoft Store 装 App Installer，或从 GitHub Releases 下载 msixbundle 手动装；系统需在 1709 之后。
+
+### winget 免费吗？
+
+免费，微软官方工具，开源 MIT 协议。装的软件本身是否收费取决于各软件，winget 只负责下载和静默安装。
+
+### winget 和 Scoop 选哪个？
+
+常规软件（IDE、浏览器、办公）用 winget，官方源正规、能 export/import 迁移；没管理员权限或偏爱便携绿色软件、命令行工具用 Scoop。两者可共存分工，注意同一软件别两边都装。
+
+## 资源汇总
+
+- [winget 官方文档](https://learn.microsoft.com/windows/package-manager/winget/)
+- [winget-cli 仓库](https://github.com/microsoft/winget-cli)
+
+## 相关推荐
+
+- [2026 VS Code 必备插件：20 个效率神器](/article/vscode-extensions-2026/)
+- [22个免费软件平替付费工具合集](/article/free-software-collection/)
+- [Ubuntu Server 初始化：新服务器必做 10 件事](/article/ubuntu-server-setup/)

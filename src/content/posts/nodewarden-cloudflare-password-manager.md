@@ -13,6 +13,15 @@ coverAlt: "Cloudflare 自建密码管理器示意图，展示密码库与各端�
 enSlug: "nodewarden-cloudflare-password-manager"
 ---
 
+> **一句话结论**：NodeWarden 是跑在 Cloudflare Workers 上的 Bitwarden 兼容密码服务端，不用服务器、免费额度内零成本，官方 Bitwarden 客户端可直接连接，还带 TOTP、通行密钥和离线 PWA。**适合谁**：想自建密码库又没有常驻服务器的个人和家庭用户；需要组织/SSO 的企业场景不适合。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Cloudflare Workers 服务端 + Bitwarden 官方客户端（Windows、移动端、浏览器扩展、Linux） |
+| 价格 | 免费开源，Cloudflare 免费额度内零成本（R2 需绑卡但额度内不扣费） |
+| 开源协议 | LGPL-3.0 |
+| 部署方式 | Fork 仓库后在 Cloudflare 图形化部署，或用 Wrangler 命令行部署 |
+
 密码管理器用官方云服，数据在别人那，心里不踏实。
 自己搭 Vaultwarden 吧，又得有台常驻服务器、搞反代、备案。
 还想要 TOTP、离线访问、多端同步、免费——这几个凑一块好像很难？
@@ -116,7 +125,8 @@ npm run deploy        # 默认 R2 模式
 ## 资源汇总
 
 - GitHub 仓库：https://github.com/shuaiplus/nodewarden
-- 文档 wiki：https://github.com/shuaiplus/nodewarden-wiki
+- 官方 wiki：https://nodewarden.app
+- 文档 wiki 仓库：https://github.com/shuaiplus/nodewarden-wiki
 - Cloudflare Workers 控制台：https://dash.cloudflare.com/?to=/:account/workers-and-pages/create
 - Bitwarden 官网：https://bitwarden.com/
 - Vaultwarden 仓库：https://github.com/dani-garcia/vaultwarden
@@ -144,3 +154,9 @@ npm run deploy        # 默认 R2 模式
 ---
 
 密码管理器想自己搭又不想开服务器？用 NodeWarden 把 Bitwarden 塞进 Cloudflare，免费还带 TOTP 和离线同步。觉得有用点个赞，评论区说说你在用什么管密码。
+
+## 相关推荐
+
+- [Vaultwarden 自托管密码管理：告别年费](/article/bitwarden-self-host/)
+- [Cloudflare R2 对象存储：10GB 免费替 S3](/article/cloudflare-r2-storage/)
+- [自托管备份指南：3-2-1 原则防硬盘损坏](/article/selfhost-backup-strategy/)

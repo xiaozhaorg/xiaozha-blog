@@ -13,6 +13,15 @@ coverAlt: "发光的 AI 芯片与电路板特写，象征大模型算力"
 enSlug: "deepseek-v4-coding"
 ---
 
+> **一句话结论**：DeepSeek V4 编程够用、价格只有 GPT-5.6 的约十分之一，量大单任务不复杂的活最划算，复杂架构别只看一个例子。**适合谁**：API 账单敏感、想给日常编程降本的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | API 服务（兼容 OpenAI 格式） |
+| 价格 | 输入 $0.14/1M、输出 $0.28/1M |
+| 开源协议 | 商业 API，条款见官网 |
+| 部署方式 | 换 base_url 和 api_key 即可接入 |
+
 用 GPT-5.6 写代码，一个月 API 账单看得心疼？想找个便宜又不掉链子的替代？
 
 DeepSeek V4 价格只有它的十分之一。能不能真的拿来写代码，还是便宜没好货？
@@ -110,6 +119,26 @@ print(response.choices[0].message.content)
 - 长上下文表现比 GPT 略弱
 - 中文能力很强，中文注释、中文需求沟通很顺
 - 搭配 Cursor / Cline 用，能进一步摊薄成本
+
+## 常见问题
+
+### DeepSeek V4 API 怎么接？
+
+兼容 OpenAI 格式，把 base_url 换成 https://api.deepseek.com/v1、填自己的 api_key，原有 SDK 代码基本原样能跑。
+
+### 价格真的只有十分之一吗？
+
+文中价格表：输入 $0.14/1M、输出 $0.28/1M，对比 GPT-5.6 的 $3/$12，高频调用差距直接体现在账单上。
+
+### 中文和长上下文表现怎么样？
+
+中文能力很强，注释和需求沟通顺；长上下文比 GPT 略弱，高峰期还可能限流，重要任务留好重试。
+
+## 相关推荐
+
+- ChatGPT、Claude、Gemini 2026 横评
+- [硅基流动 SiliconFlow 是什么？一文读懂](/article/siliconflow-intro/)
+- [2026 免费 AI 编程助手横评：谁更强](/article/free-ai-coding-tools-2026/)
 
 ## 资源汇总
 

@@ -16,9 +16,22 @@ coverAlt: "ArcMD local Markdown editor interface diagram"
 zhSlug: "arcmd-native-markdown-editor"
 ---
 
+> **Bottom line**: ArcMD is a local Markdown editor written in pure Go with MyGo — no Electron, no WebView — built so typing in long documents doesn't lag, with its performance methodology published alongside the numbers. **Who it's for**: anyone writing tens of thousands of words who is tired of Electron-editor sluggishness.
+
+| Item | Details |
+|---|---|
+| Platforms | macOS 13+ / Windows / Linux (README also lists Android) |
+| Price | Free and open source |
+| License | MIT |
+| Deployment | Installers from Releases, or Homebrew: `brew install --cask ciao1019/tap/arcmd` |
+
 Somewhere past a few tens of thousands of words, the cursor falls half a beat behind. You've already moved on to the next line, and the screen catches up a moment later. It's a small irritation that lands right when you're in the middle of a thought.
 
 ArcMD is built for that. It's a local Markdown editor written in pure Go with MyGo, with no Electron and no WebView, and an interface borrowing Arc's vertical sidebar and coloured Spaces. Its site is [arcmd.wl.do](https://arcmd.wl.do/) and the code is on [GitHub](https://github.com/Ciao1019/ArcMD). Checked on 2026-12-24, the repo had 2,130 stars, 151 forks and 59 open issues at v0.9.5, created on 2026-11-09 under MIT. The 4.4k figure on HelloGitHub is an older snapshot.
+
+![ArcMD editor writing view](/images/arcmd-native-markdown-editor-shot1.webp)
+
+*ArcMD's writing view: vertical sidebar with coloured Spaces, prose and code blocks on one screen (source: official repo, Ciao1019/ArcMD)*
 
 ## It publishes how the numbers were measured
 
@@ -59,3 +72,23 @@ brew install ciao1019/tap/arcmd-cli
 ```
 
 The project is at [github.com/Ciao1019/ArcMD](https://github.com/Ciao1019/ArcMD), the site at [arcmd.wl.do](https://arcmd.wl.do/), CLI docs at [arcmd.wl.do/cli](https://arcmd.wl.do/cli/), and builds at [Releases](https://github.com/Ciao1019/ArcMD/releases). Figures checked on 2026-12-24.
+
+## FAQ
+
+### Is ArcMD free?
+
+Yes — free and open source under MIT. Builds for macOS, Windows, and Linux are on GitHub Releases; the macOS desktop build needs macOS 13 or newer.
+
+### How do I install ArcMD?
+
+On macOS, `brew install --cask ciao1019/tap/arcmd`, which also links the `arcmd` CLI. Other systems pick their installer from Releases. If you only want the standalone CLI, macOS 13+ and Linux can install `arcmd-cli` separately.
+
+### Can ArcMD replace Obsidian?
+
+Different positioning: ArcMD is a local Markdown editor where files are plain .md, knowledge cards live in the Space folder, and the CLI uses Obsidian-style syntax. But it's early (v0.9.5) with nothing like Obsidian's plugin ecosystem. Try it for lag-free long documents; don't migrate your whole vault on day one.
+
+## Related reading
+
+- [Inkstone: Self-Hosted Markdown Notes on Cloudflare](/en/article/inkstone-markdown-notebook/)
+- [Memos: A Self-Hosted Timeline for Quick Notes](/en/article/memos-self-hosted-notes/)
+- [Zed Editor Review: How Fast Is It Really?](/en/article/zed-vs-vscode/)

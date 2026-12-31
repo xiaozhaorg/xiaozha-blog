@@ -10,6 +10,15 @@ coverAlt: "Data center server rack with blinking network LEDs"
 zhSlug: "cloudflare-tunnel-tutorial"
 ---
 
+> **Bottom line**: Cloudflare Tunnel is free tunneling from a one-command temporary demo to a named tunnel hosting many services long-term. **Who it's for**: anyone exposing a local AI service, NAS or dev environment to the internet safely.
+
+| Item | Details |
+|---|---|
+| Platform | Windows / macOS / Linux (cloudflared client) |
+| Price | Free (quick tunnels need no domain; long-term use needs your own) |
+| License | cloudflared is Apache-2.0 |
+| Deployment | Install cloudflared; quick tunnel or named tunnel + config.yml |
+
 You're running a local LLM or NextChat at home. You want to use it from your phone while you're out. How?
 
 Buy a public IP — your ISP may not even offer one. Use frp or ngrok — you pay, or you maintain your own server.
@@ -254,3 +263,28 @@ You don't need to. A single tunnel can proxy multiple services — just add more
 Cloudflare Tunnel is currently the best tunneling option for individual developers: free, secure, stable, and easy to configure.
 
 Whether you're exposing a local AI service, accessing a NAS remotely, or demoing a local project to a client, it handles the job effortlessly. Combined with Cloudflare Workers for hosting and Cloudflare email routing, you can build a complete personal cloud infrastructure entirely on Cloudflare's free tier.
+
+## FAQ
+
+### Is Cloudflare Tunnel free?
+
+Yes. Quick tunnels give you a trycloudflare.com URL with one command; for long-term use bind your own domain with automatic HTTPS.
+
+### How does it compare with frp and ngrok?
+
+Tunnel needs no public IP and no server of your own, with HTTPS and WAF built in; frp needs a server you maintain, and ngrok's free tier limits domains and traffic. For personal long-term use, Tunnel wins.
+
+### Is exposing services this way safe?
+
+Your real IP stays hidden behind Cloudflare's protection; add Cloudflare Access authentication and rate limiting so only authorized users get in.
+
+## Resources
+
+- Cloudflare Tunnel docs: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
+- cloudflared downloads: https://github.com/cloudflare/cloudflared/releases
+
+## Related
+
+- [Cloudflare Tunnel: Expose Your NAS, No Public IP](/en/article/cloudflare-tunnel/)
+- [Tailscale vs Cloudflare Tunnel: Which to Choose](/en/article/tailscale-vs-cloudflare-tunnel/)
+- [Cloudflare Fast IPs: Speed Up China Access](/en/article/cloudflare-ip-optimization/)

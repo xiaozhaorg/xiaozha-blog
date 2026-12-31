@@ -13,6 +13,15 @@ coverAlt: "Cloud server specs and pricing illustration showing 2 cores 2 GB, 99 
 enSlug: "aliyun-ecs-promotion"
 ---
 
+> **Bottom line**: Aliyun's Economy e instance is ¥99/year for 2 cores, 2 GB RAM, 3 Mbps fixed unmetered bandwidth, and 40 GB ESSD — open to new and existing users, with same-price renewal locked until 2029-03-31. **Who it's for**: individual developers who want a cheap home for a blog, test projects, or learning Linux.
+
+| Item | Details |
+|---|---|
+| Specs | 2-core CPU / 2 GB RAM / 3 Mbps fixed, unmetered / 40 GB ESSD Entry |
+| Price | ¥99/year; same-price renewal until 2029-03-31 if conditions are met |
+| Region & requirements | Mainland China nodes; real-name verification required; ICP filing supported |
+| Good for | Personal blogs, dev/test, lightweight projects |
+
 You want a mainland China server, and the quotes come back at hundreds a year. You pull your hand back.
 
 You see a screenshot of "Aliyun ¥99/year" and your first thought is: a scam? New users only? Renewal doubles? Specs gutted?
@@ -120,3 +129,9 @@ The official page notes "5-day no-reason refund" — check the specific terms.
 > Data checked 2026-12-20; the promo can change. Confirm on the live official page before ordering.
 
 What have you built on this machine? Share it in the comments.
+
+## Related reading
+
+- [Alibaba ESA Free CDN: Unlimited Traffic](/en/article/aliyun-esa-free-cdn/)
+- [Ubuntu Server Setup: 10 First Steps](/en/article/ubuntu-server-setup/)
+- [Free WordPress Hosting with TinkerHost: Complete Setup Guide](/en/article/free-hosting-wordpress/)

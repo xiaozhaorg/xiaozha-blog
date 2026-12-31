@@ -10,6 +10,15 @@ coverAlt: "A SKILL.md folder expanding into metadata, instructions and scripts"
 zhSlug: "agent-skills"
 ---
 
+> **Bottom line**: An Agent Skill is a folder plus a SKILL.md — a repeatable workflow written as a job manual for the AI, loaded in three layers (trigger, instructions, resources) so it doesn't blow up the context. **Who it's for**: anyone telling the AI the same rules for the fifth time.
+
+| Item | Details |
+|---|---|
+| Format | A folder with `SKILL.md`, plus optional `scripts/`, `references/`, `assets/` |
+| Price | Free, open specification |
+| Works with | AI clients that support Agent Skills (see the official site) |
+| Validation | Official reference tool: `skills-ref validate ./my-skill` |
+
 When you're doing the same thing for the fifth time, you probably think: not this again. A weekly report in a fixed format, a debugging flow for a certain API, the layout of a doc type you keep tweaking — every time you have to explain the rules to your AI from scratch, and it still may not follow them.
 
 There's an easier way: write it as a Skill.
@@ -114,3 +123,23 @@ Match `name` to the directory, say when to use it in `description`, keep the bod
 - [Agent Skills site and supported clients](https://agentskills.io/)
 - [anthropics/skills repository](https://github.com/anthropics/skills)
 - [Anthropic Engineering: Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
+
+## FAQ
+
+### Agent Skills vs MCP — what's the difference?
+
+A Skill packages procedural knowledge — workflows, rules, templates — teaching the AI how to string a job together. MCP provides external tools and live data. Officially, Skills complement MCP rather than replace it; use them together.
+
+### What do I need to install to write a Skill, and does it cost anything?
+
+Nothing to install and nothing to pay: create a folder and write a `SKILL.md` with YAML frontmatter. Validate it with the official `skills-ref validate`, then drop it into a client that supports Agent Skills.
+
+### Can I write a Skill in Chinese?
+
+Yes. Put the words users actually say — Chinese phrasing included — into the `description`, since that's what the AI matches on to decide whether to trigger; the body can be in Chinese too. Just don't stuff keywords, or you'll get false triggers.
+
+## Related reading
+
+- [Agent Skills vs MCP: What's the Difference?](/en/article/agent-skills-vs-mcp/)
+- [Build Your First AI Skill From Scratch](/en/article/build-your-own-skill/)
+- [MCP Ecosystem 2026: Plugins for AI Coding Tools](/en/article/mcp-ecosystem/)

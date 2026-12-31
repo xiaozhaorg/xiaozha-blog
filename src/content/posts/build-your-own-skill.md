@@ -13,6 +13,15 @@ coverAlt: "一个 SKILL.md 文件夹从定义、编写到测试、打包的完�
 enSlug: "build-your-own-skill"
 ---
 
+> **一句话结论**：Skill 就是一个装着说明书的文件夹，`description` 写得黏人、AI 才想得起来用；同一件事重复五次以上，就值得做成 Skill。**适合谁**：想把固定流程教给 AI、做自己第一个 Skill 的人。
+
+| 项目 | 内容 |
+|---|---|
+| 形态 | 文件夹 + `SKILL.md`（可选 scripts/references/assets） |
+| 必填字段 | `name`、`description` |
+| 价格 | 免费，规范公开 |
+| 上手方式 | 照本文 commit-message-writer 实例从零做一遍 |
+
 你有没有遇到过这种事：同一件事教了 AI 八遍，下次开个新对话，它又全忘了。或者每次都得把一大段提示词复制来复制去，烦都烦死了。
 
 Skill 就是来解决这个的。这篇我不跟你讲玄的，就用一个例子从头做到尾——**做一个"自动生成 git 提交信息"的 Skill**：从它是什么，一路写到怎么测、怎么打包给别人用。看完你就能照着做出自己的第一个 Skill。
@@ -298,3 +307,23 @@ python -m scripts.package_skill ./commit-message-writer
 - [Agent Skills 官方规范](https://agentskills.io/specification)——字段怎么写、目录怎么放，以它为准
 - [Anthropic 官方 skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator)——本文测试流程的出处，含完整脚本
 - [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)——讲渐进式披露和反复迭代的工程博客
+
+## 常见问题
+
+### Skill 免费吗？需要装什么？
+
+规范是公开的，写 Skill 本身不花钱，就是建个文件夹写 `SKILL.md`。校验可用官方 `skills-ref validate`，打包用 skill-creator 的脚本压成 `.skill` 文件分发。
+
+### Skill 的 description 怎么写才会被触发？
+
+同时回答三件事：它做什么、什么时候用、用户会怎么说，并把各种说法都列上，写得稍微「黏人」一点。只写一句功能介绍，AI 根本想不起来用它。
+
+### Skill 和 MCP 有什么区别？
+
+Skill 是教 AI 怎么干活的岗位手册，MCP 是给 AI 接的工具和接口，两者是配合关系不是替代。手册教它怎么用工具完成复杂工作。
+
+## 相关推荐
+
+- [Agent Skills 教程：让 AI 按规矩办事](/article/agent-skills/)
+- [Agent Skills 和 MCP 有什么区别？](/article/agent-skills-vs-mcp/)
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)

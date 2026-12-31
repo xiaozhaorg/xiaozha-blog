@@ -10,6 +10,14 @@ coverAlt: "Blue tech lighting of cloud computing and a server room"
 zhSlug: "mealie-recipe-app"
 ---
 
+> **Bottom line**: Mealie is open-source, self-hosted recipe management with web import, meal planning, and shopping lists — your data, no ads. **Who it's for**: home cooks whose saved recipes are scattered everywhere and who want a weekly plan plus an automatic shopping list.
+
+| Item | Details |
+|---|---|
+| Platform | Web (responsive, works in mobile browsers) |
+| Price | Free and open source |
+| License | AGPL-3.0 |
+| Deployment | Docker Compose, mapped to port 9925 by default |
 
 Mealie is an open-source, self-hosted recipe app that helps you manage all of your favorite recipes in one place. If you're tired of the endless ads on Xiachufang (下厨房) or Douguo (豆果美食) and want full ownership of your personal recipe collection, Mealie is the perfect replacement — your data stays on your own server, under your control.
 
@@ -22,6 +30,10 @@ Mealie is an open-source, self-hosted recipe app that helps you manage all of yo
 - **Shopping lists**
 - **Multi-user support**
 - **Mobile-friendly interface**
+
+![Mealie recipe page with ingredients, steps, and cook times](/images/mealie-recipe-app-shot1.webp)
+
+*Mealie's recipe detail page (source: official site mealie.io)*
 
 ## Docker Deployment
 
@@ -52,9 +64,39 @@ Mealie is an open-source, self-hosted recipe app that helps you manage all of yo
 - **Tag categories:** Chinese, Western, Sichuan, and more
 - **Print optimization:** one recipe per page
 
+![Mealie meal planner week view](/images/mealie-recipe-app-shot2.webp)
+
+*Mealie's meal planner (source: official site mealie.io)*
+
 ## What Are the Best Practices?
 
 - Save all of your everyday recipes
 - Create a shared family account
 - Plan the coming week's meals on Sunday
 - Track ingredients by shelf life
+
+## FAQ
+
+### How do I install Mealie?
+
+One Docker Compose file is enough — the full compose is in this guide. After startup, open port 9925; the first account registered becomes the admin, then turn public signup off.
+
+### Is Mealie free?
+
+Yes — free and open source (AGPL-3.0) when self-hosted. Interface language can be switched in Settings; imported recipe content keeps the source site's language.
+
+### Can it import recipes from websites?
+
+Paste a URL and Mealie parses ingredients and steps automatically. Mainstream recipe sites work well; pages that hide their HTML generally do not. Always proofread the ingredient list after import.
+
+## Resources
+
+- [Mealie official site](https://mealie.io/)
+- [GitHub repository](https://github.com/mealie-recipes/mealie)
+
+## Related
+
+- [22 Self-Hosted Open Source Apps Worth Running](/en/article/self-host-apps/)
+- [NAS DIY Guide: Hardware to System Setup](/en/article/nas-diy-guide/)
+- [Immich Self-Hosted Photos: Google Photos Alternative](/en/article/immich-photo-backup/)
+

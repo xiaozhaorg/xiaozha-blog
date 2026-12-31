@@ -16,6 +16,15 @@ coverAlt: "开发者双手放在笔记本键盘上编写代码的特写"
 enSlug: "docker-compose-tutorial"
 ---
 
+> **一句话结论**：Docker Compose 把多容器应用写进一份 YAML，一条 `docker compose up -d` 全部拉起，环境从此可以进 Git 复现。**适合谁**：要跑 Web 应用加数据库、缓存等多个容器，或想把自托管服务配置固定下来的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS（Docker Desktop）/ Linux |
+| 价格 | 免费（Docker Desktop 商业使用条款见官网） |
+| 开源协议 | Apache-2.0 |
+| 部署方式 | 随 Docker 安装的 Compose 插件，`docker compose` 命令调用 |
+
 跑过真实 Web 应用的人都懂那种痛：装数据库、配缓存、搭 Web 服务器，然后在自己笔记本、同事笔记本、生产服务器上把整套流程再走一遍。**Docker Compose** 就是让这件事有个好结局的工具。
 
 这篇带你用大约五分钟，从零到一个能跑的多容器环境。内容涵盖安装、第一个 `docker-compose.yml`、每天都会用的命令、一个完整的 WordPress + MySQL 项目、YAML 字段速查，以及区分"玩具项目"和"生产级栈"的最佳实践。
@@ -382,3 +391,25 @@ docker compose -f docker-compose.yml up -d
 Docker Compose 的核心价值不是"少打几条命令"，而是**把环境定义成了可以进版本控制的文件**。同一个 `docker-compose.yml`，在自己笔记本、同事机器、生产服务器上跑出完全相同的一套栈——这件事的价值远超省下的打字时间。
 
 如果你刚接触自托管，建议下一篇直接看《自托管 20 个必备开源应用》，里面每个应用都附了现成的 Compose 配置，可以直接抄。
+
+## 常见问题
+
+### Docker Compose 免费吗？
+
+Compose 本身开源免费（Apache-2.0），随 Docker 一起装。要注意的是 Docker Desktop 对大型企业的商业使用有付费条款，个人和小型团队一般在免费范围内，具体以 Docker 官网为准；Linux 上直接装 Docker Engine + Compose 插件则完全免费。
+
+### Docker Compose 怎么安装？
+
+现代 Docker 已把 Compose 作为插件内置：macOS/Windows 装 Docker Desktop 就有，Linux 按本文命令装 `docker-compose-plugin`。装完跑 `docker compose version` 能输出版本号即就绪，不用再单独装旧版 `docker-compose` 命令。
+
+### Docker Compose 和 Kubernetes 有什么区别？
+
+Compose 面向单机：一个 YAML 文件管一台机器上的多个容器，适合开发环境和个人自托管。Kubernetes 面向集群：多台机器调度、自动扩缩容、自愈，能力强但运维重。单机项目用 Compose 就够了，硬上 K8s 是给自己加活。
+
+## 相关推荐
+
+- [Docker 容器在跑却打不开？排查指南](/article/docker-running-but-cant-access/)
+- [2026 Docker 国内镜像源加速配置指南](/article/docker-mirror-2026/)
+- [自托管开源应用 22 个：告别订阅拿回数据](/article/self-host-apps/)
+
+**官网/仓库**：[Docker Compose 官方文档](https://docs.docker.com/compose/) · [GitHub 仓库](https://github.com/docker/compose)

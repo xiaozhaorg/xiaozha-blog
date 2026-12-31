@@ -15,6 +15,15 @@ ogImage: "/images/mcp-ecosystem-real.webp"
 coverAlt: "坐在长椅上操作平板电脑的人形机器人"
 ---
 
+> **一句话结论**：MCP 已是 AI 编程工具的事实标准外挂接口，主流客户端全支持，先接 Context7 和一个数据库 MCP 就能明显提升体验。**适合谁**：用 Claude Code、Cline、Cursor 等 AI 编程工具，想让 AI 查文档、查数据库、跑浏览器的人。
+
+| 项目 | 内容 |
+|---|---|
+| 是什么 | 模型上下文协议（Model Context Protocol），Anthropic 2024 年底开源，2025 年移交 Linux 基金会 |
+| 价格 | 协议本身免费；各 MCP 服务器以开源免费为主 |
+| 开源协议 | 见官网（modelcontextprotocol.io） |
+| 怎么装 | 在客户端的 MCP 面板或配置文件里添加服务器，常用 `npx xxx-mcp` 启动 |
+
 给 AI 接个工具，为什么各家的接法都不一样？MCP 到底是个什么标准，值不值得现在就上手？
 
 这篇把 MCP 生态完整盘一遍：主流客户端支不支持、有哪些值得装的服务器、怎么配。
@@ -103,3 +112,29 @@ MCP 正在从"AI 编程工具专用"走向"所有 AI 应用通用"：浏览器�
 ## 小结
 
 MCP 生态已经足够成熟，值得花半小时把主力工具接上：一个 Context7 加一个数据库 MCP，就能让 AI 编程体验上一个台阶。想从零体验的话，回看 [Cline 实战](/article/cline-tutorial/) 或 [Claude Code 实战指南](/article/claude-code-tutorial/) 先把客户端跑起来，再接 MCP 不迟。
+
+## 常见问题
+
+### MCP 怎么安装？
+
+不用单独装 MCP 本身，它是协议。你在客户端（Claude Code、Cline、Cursor 等）的 MCP 设置里添加服务器即可，图形面板点选或配置文件写 JSON，服务器常用 `npx xxx-mcp` 启动。
+
+### MCP 免费吗？
+
+协议免费，官方和大多数社区 MCP 服务器也免费开源。个别接第三方服务的服务器可能受该服务自身收费影响，装前看清说明。
+
+### 装 MCP 安全吗？
+
+每个 MCP 都是一次权限授权。只装可信来源、Filesystem 只授权需要的目录、数据库写操作和 Git 推送保持人工确认，这是正文里强调的三条红线。
+
+## 资源汇总
+
+- [MCP 官网](https://modelcontextprotocol.io/)
+- [官方服务器仓库](https://github.com/modelcontextprotocol/servers)
+
+## 相关推荐
+
+- [Agent Skills 和 MCP 有什么区别？](/article/agent-skills-vs-mcp/)
+- [Cline 教程：开源免费的 AI 编程代理](/article/cline-tutorial/)
+- [codebase-memory-mcp：AI 记住整个代码库](/article/codebase-memory-mcp/)
+

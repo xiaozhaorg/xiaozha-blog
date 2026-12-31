@@ -14,6 +14,15 @@ coverAlt: "发光的 AI 芯片与电路板特写，象征大模型算力"
 enSlug: "claude-sonnet-4"
 ---
 
+> **一句话结论**：Claude Sonnet 4 是编程第一梯队模型，跨文件重构、架构理解和代码审查是强项，配合 Claude Code 用最顺。**适合谁**：对代码质量要求高、想拿真实项目任务验证 AI 编程能力的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Claude 网页/API，及 Claude Code 终端工具 |
+| 价格 | 订阅与 API 单价以 Anthropic 官网定价页为准 |
+| 开源协议 | 非开源（Anthropic 闭源模型） |
+| 接入方式 | Anthropic API（Python SDK 等）或 Claude Code |
+
 写代码想找个靠谱的 AI，又怕它只会补全几行、改个大项目就歇菜？
 
 **Claude Sonnet 4** 主打的就是编程。它在 SWE-bench Verified 这类软件工程基准上一直排在前列——具体分数各家发布时会更新，以 [Anthropic 官方页面](https://www.anthropic.com/claude/sonnet)为准，别记文章里的某个数字。
@@ -95,3 +104,23 @@ Claude Sonnet 4 是当下编程能力第一梯队的模型，配合 Claude Code 
 - Claude：https://claude.ai/
 - Claude Code 安装：https://docs.anthropic.com/en/docs/claude-code
 - API 定价：https://www.anthropic.com/pricing
+
+## 常见问题
+
+### Claude Sonnet 4 免费吗？
+
+有免费档可用但额度有限，稳定使用要订阅或走 API 按量付费；具体价格每季度都在变，去 Anthropic 官网定价页看实时数字。
+
+### 怎么安装 Claude Code 用 Sonnet 4？
+
+`npm install -g @anthropic-ai/claude-code` 后在项目目录运行 `claude` 即可；国内用户需配镜像和模型接入，参考站内 Claude Code 教程。也可以直接用 Anthropic API 的 Python SDK 调用。
+
+### 和 GPT、DeepSeek 比选哪个？
+
+跨文件重构和代码审查选 Sonnet 4，生态和工具链选 GPT，预算优先选价格低得多的 DeepSeek，复杂架构设计要自己验。拿真实任务实测最准。
+
+## 相关推荐
+
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)
+- ChatGPT、Claude、Gemini 2026 横评
+- [DeepSeek V4 编程实测：1/10价格够用吗](/article/deepseek-v4-coding/)

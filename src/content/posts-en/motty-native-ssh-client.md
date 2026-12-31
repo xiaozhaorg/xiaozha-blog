@@ -16,6 +16,15 @@ coverAlt: "Motty native SSH client interface diagram"
 zhSlug: "motty-native-ssh-client"
 ---
 
+> **Bottom line**: Motty is a native SSH client that folds terminal, SFTP, port forwarding, and VNC/RDP into one window, with a file panel that follows your terminal directory. **Who it's for**: ops folks and developers with a pile of servers who are tired of juggling terminal and file-transfer windows.
+
+| Item | Details |
+|---|---|
+| Platform | Windows / macOS / Linux, plus a Docker web build |
+| Price | Free and open source |
+| License | Apache-2.0 |
+| Deployment | Installers from Releases, or via brew / Scoop |
+
 Ever had one of those afternoons? You're changing an nginx config, so a terminal window is open. Then you need to upload a file, so WinSCP or FileZilla comes up and you type the address, the username, the password all over again. Then you want a quick look at the monitoring panel, so a browser tab joins the pile.
 
 Three windows side by side, and you have to hunt for where the cursor is.
@@ -23,6 +32,10 @@ Three windows side by side, and you have to hunt for where the cursor is.
 What makes it worse is when the client is just a terminal, yet Task Manager shows a whole row of processes and the fans start spinning. For a few lines of shell commands. Really?
 
 Motty puts that mess into one window. Its site is [motty.page](https://motty.page), the code is on [GitHub](https://github.com/t8y2/motty), and it's written in Go on the Viva framework with no webview. Checked on 2026-12-24, the repo had 5,406 stars, 506 forks and 693 open issues. The latest release was v0.5.3, published the day before, under Apache-2.0.
+
+![Motty main window: SFTP file panel, terminal, and AI assistant](/images/motty-native-ssh-client-shot1.webp)
+
+*Motty's main window — files, terminal, and AI assistant together (source: official repository)*
 
 ## The file panel follows your terminal
 
@@ -35,6 +48,10 @@ Overwriting a file is handled carefully too. It writes a partial file in the sam
 Hit a root-owned config under `/etc` that your SSH user can't write? There's a sudo toggle beside the file panel title. Turn it on, enter your password once, and that panel plus its transfers switch to a privileged SFTP server. It's off by default, the password lives only for the connection and is never saved, and the terminal itself never gets elevated. Windows servers and SCP-only servers can't use it.
 
 The built-in editor handles UTF-8 files up to 1 MiB with line numbers, syntax colours, find and replace, regex, and a hash of the remote file before and after saving. Fine for a fifty-line config. You won't need to drag VS Code into it.
+
+![Motty SFTP file panel](/images/motty-native-ssh-client-shot2.webp)
+
+*Motty's file panel (source: official repository)*
 
 ## You don't retype fifty hosts
 
@@ -73,3 +90,24 @@ Windows installers need Windows 8 or newer, with Windows 10 1809+ for the local 
 My advice is to try it on a throwaway test host for a couple of days first. Once it feels right, import the real host list.
 
 The project is at [github.com/t8y2/motty](https://github.com/t8y2/motty), docs at [motty.page](https://motty.page/en/docs), and builds at [Releases](https://github.com/t8y2/motty/releases). Figures checked on 2026-12-24.
+
+## FAQ
+
+### How do I install Motty?
+
+Releases has per-platform packages: Windows installer/portable zip, macOS dmg/zip, Linux deb/rpm/tar.gz/AppImage. macOS users can `brew install --cask motty`; Windows has a Scoop bucket.
+
+### Is Motty free?
+
+Yes — Apache-2.0 open source. It is still young (v0.5.3, plenty of open issues), so try it on a test host for a couple of days before importing your real hosts.
+
+### Can it import hosts from Xshell or PuTTY?
+
+Yes — OpenSSH config, PuTTY, Xshell, MobaXterm, and a dozen more sources. Note that SecureCRT and FinalShell imports carry connection info only; passwords must be re-entered.
+
+## Related
+
+- [RustDesk: Free Remote Desktop You Can Self-Host](/en/article/rustdesk-self-hosted-remote-desktop/)
+- [Tailscale vs Cloudflare Tunnel: Which to Choose](/en/article/tailscale-vs-cloudflare-tunnel/)
+- [Ubuntu Server Setup: 10 First Steps](/en/article/ubuntu-server-setup/)
+

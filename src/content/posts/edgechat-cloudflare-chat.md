@@ -13,6 +13,15 @@ coverAlt: "Cloudflare 自建聊天室界面示意图，展示群聊、私信与 
 enSlug: "edgechat-cloudflare-chat"
 ---
 
+> **一句话结论**：EdgeChat 是完全跑在 Cloudflare 上的开源团队聊天系统，群聊私信、Telegram 双向桥接、消息加密存储，不用维护常驻服务器。**适合谁**：想给小圈子或团队一个独立聊天空间、又有 Cloudflare 账号的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Web / PWA / Android 客户端 |
+| 价格 | 开源免费，跑在 Cloudflare 免费额度内基本零成本 |
+| 开源协议 | GPL-3.0 |
+| 部署方式 | Fork 仓库 + GitHub Actions 自动部署到自己的 Cloudflare 账号 |
+
 团队想有个自己的聊天空间，用微信吧消息乱、用 Telegram 吧又想有个独立网页入口。
 自己搭聊天室？一想到要维护服务器、搞数据库、配 WebSocket 就头大。
 还想要消息加密存、能和现有 Telegram 群打通、手机电脑都能用？
@@ -52,6 +61,10 @@ enSlug: "edgechat-cloudflare-chat"
 
 技术栈：Vue 3 + Cloudflare Workers + Hono + Durable Objects + D1 + KV + R2。
 
+!EdgeChat 群聊界面：左侧会话列表，右侧群消息与语音消息
+
+*EdgeChat 群聊主界面（图源：官方仓库 aozorae/Edgechat）*
+
 ## 加密这块要说清楚
 
 官方写得很诚实，我照实转述：
@@ -88,6 +101,10 @@ npm run dev:demo
 演示站是纯前端模拟，不连真实后端，刷新或点「重置演示数据」恢复初始状态。
 
 **手动部署 / Docker**：见官方 [DOCKER.md](https://github.com/aozorae/Edgechat/blob/master/DOCKER.md) 和部署文档。
+
+![EdgeChat 管理后台界面](/images/edgechat-cloudflare-chat-shot2.webp)
+
+*EdgeChat 管理后台（图源：官方仓库 aozorae/Edgechat）*
 
 ## 几个要注意的地方
 
@@ -128,3 +145,9 @@ npm run dev:demo
 ---
 
 想给小圈子搭个自己的聊天室？用 EdgeChat 跑在 Cloudflare 上，零服务器运维，消息加密存。觉得有用点个赞，评论区说说你的聊天方案。
+
+## 相关推荐
+
+- [XinBlog 开源博客：全套功能跑 Cloudflare](/article/xinblog/)
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)
+- [自托管开源应用 22 个：告别订阅拿回数据](/article/self-host-apps/)

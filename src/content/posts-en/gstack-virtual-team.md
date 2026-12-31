@@ -10,6 +10,15 @@ coverAlt: "Multiple AI role icons forming a virtual engineering team"
 zhSlug: "gstack-virtual-team"
 ---
 
+> **In one line**: gstack is an open-source workflow for Claude Code — 23 commands split thinking, reviewing, testing and shipping across roles so AI-written code is easier to review and safer to release. **Who it's for**: developers maintaining production projects with Claude Code who fear green tests that still explode in production.
+
+| Item | Details |
+|---|---|
+| Platform | Claude Code first; Codex/Cursor/Copilot/Gemini experimental |
+| Price | Free and open source |
+| License | MIT |
+| Deployment | Clone into the skills directory and run setup; needs Git and Bun v1.4.2+ |
+
 Have you ever had AI write you a feature that looked fine — then it broke the moment it hit production, even though every test passed green? You ask it to review its own code, and it sings its own praises.
 
 [gstack](https://github.com/garrytan/gstack) is built for exactly that mess. Its author is a founder who open-sourced the Claude Code workflow he uses every day: 23 slash commands, all Markdown, MIT licensed, free. In plain terms, it gives AI a small team with clearly split jobs.
@@ -95,3 +104,23 @@ It won't help you fix more bugs, but it makes the code you write easier to revie
 - [garrytan/gstack — official repository](https://github.com/garrytan/gstack)
 - [Official eval results and correction](https://github.com/garrytan/gstack-evals)
 - [Installation and platform notes](https://github.com/garrytan/gstack/blob/main/docs/install.md)
+
+## FAQ
+
+### Is gstack free?
+
+Yes — MIT licensed, and all 23 commands are Markdown. It sends no telemetry by default, and update checks and cross-model review can be turned off.
+
+### Can I use it without Claude Code?
+
+Setup also supports Codex, OpenCode, Cursor, Copilot and Gemini hosts, but most are experimental with advisory rather than enforced safety rules. Claude Code on macOS or Linux is the fully supported path.
+
+### Which commands should I start with?
+
+The official advice is four: `/office-hours` to sharpen requirements, `/review` to audit changes, `/qa` to verify in a real browser, and `/ship` to release and open the PR.
+
+## Related reading
+
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)
+- [Agent Skills: Make AI Follow Your Rules](/en/article/agent-skills/)
+- [Codex CLI Guide: Install, Sign In, Run (2026)](/en/article/codex-cli-getting-started/)

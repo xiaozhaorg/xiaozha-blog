@@ -13,6 +13,15 @@ coverAlt: "MacBook 屏幕上显示着编程代码的编辑器界面"
 enSlug: "astro-vs-nextjs"
 ---
 
+> **一句话结论**：内容型站点选 Astro（默认零 JS、构建出纯 HTML），复杂全栈应用和 React 团队选 Next.js。**适合谁**：正在给博客、文档站或内容站选框架的人。
+
+| 项目 | 内容 |
+|---|---|
+| Astro 定位 | 内容优先，Islands 架构按需加载 JS |
+| Next.js 定位 | 全栈 React，SSR/SSG/ISR 多种渲染模式 |
+| 价格 | 两者均免费开源 |
+| 部署方式 | 静态托管 / Vercel 等，见各自官网 |
+
 要建个博客或内容站，选 Astro 还是 Next.js？
 
 一个说"零 JS、性能炸裂"，一个说"React 生态、全栈通吃"，两边粉丝都吵翻了，你到底信谁？
@@ -100,3 +109,23 @@ Astro 引入了 Server Islands 和国际化路由改进，让动态内容处理�
 如果你需要构建复杂的全栈应用，或者团队已经深度使用 React，**Next.js 依然是更稳妥的选择**。
 
 对于中等复杂度的项目，两者都能胜任，可以根据团队熟悉度决定。
+
+## 常见问题
+
+### 做博客选 Astro 还是 Next.js？
+
+纯博客、文档、营销页这类内容型站点选 Astro：默认不发客户端 JS，首屏直接吐 HTML，SEO 和加载路径都更短。需要登录、后台、实时数据的复杂应用再选 Next.js。
+
+### Astro 和 Next.js 哪个性能更好？
+
+没有通用跑分，FCP、Lighthouse 数字取决于页面内容、图片、字体和托管线路。能确定的只有架构差别：Astro 默认零 JS，Next.js 随页面加载 React 运行时。要比就拿自己的页面各跑一遍实测。
+
+### 已经是 React 团队，还值得换 Astro 吗？
+
+看项目类型。内容站可以换，Astro 也支持在页面里混用 React 组件；如果核心是复杂交互和全栈 API，留在 Next.js 复用现有生态更省事。
+
+## 相关推荐
+
+- [Astro 双语站 SEO 踩坑：5 个问题](/article/astro-seo-pitfalls/)
+- [Vercel 与 Cloudflare Pages 对比](/article/vercel-vs-cloudflare/)
+- [XinBlog 开源博客：全套功能跑 Cloudflare](/article/xinblog/)

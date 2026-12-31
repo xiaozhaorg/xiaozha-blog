@@ -13,6 +13,15 @@ coverAlt: "MacBook 屏幕上显示着密密麻麻的代码与语法高亮"
 enSlug: "astro-seo-pitfalls"
 ---
 
+> **一句话结论**：Astro 双语站的 SEO 坑大多不报错、页面照常打开，只有把 hreflang、sitemap、noindex 全量对账才能发现。**适合谁**：用 Astro 做多语言站、或刚从别的框架迁移过来的站长。
+
+| 项目 | 内容 |
+|---|---|
+| 适用场景 | Astro 双语/多语言内容站 |
+| 覆盖问题 | hreflang 尾斜杠、标签页死链、404 进 sitemap、noindex 与 sitemap 不成对、CRLF 解析失效 |
+| 排查方式 | 遍历构建产物全量对账，不靠抽样 |
+| 修复成本 | 多数是一行配置，难在发现 |
+
 这个博客最早跑在 NotionNext 上，今年重构到了 Astro 7。重构完功能都正常，`astro check` 零错误，构建 259 页全出，看着挺健康。
 
 然后我做了一次全量校验——把构建产物里每一条 hreflang 链接、每一个 sitemap 条目、每一个 noindex 页面拉出来对账——**查出 60 条死链和一堆收录问题**。
@@ -299,3 +308,25 @@ for (const p of pages) {
 迁移类项目最危险的心态是"构建通过了就是好了"。构建只验证**页面能生成**，不验证**页面之间的关系是对的**——而 SEO 全在关系里：canonical 指向谁、hreflang 互指谁、sitemap 收录谁、noindex 排除了谁。
 
 花半小时写个对账脚本，比之后几个月在 Search Console 里一点点捞错误便宜得多。
+
+## 常见问题
+
+### Astro 双语站 hreflang 为什么会失效？
+
+最常见是手写拼接的 alternate URL 少了尾斜杠，目标地址先 308 跳转再到规范页。Google 要求 hreflang 目标必须是规范 URL、不能带跳转，带跳转的声明会被静默判无效，Search Console 还不报错。
+
+### sitemap 里出现 noindex 页面会怎样？
+
+这本身就是一条 Search Console 报错。给薄内容页加 noindex 时，必须同步把它们从 sitemap 里过滤掉，两边用同一套判定标准，不能只改一边。
+
+### 怎么排查这类不报错的 SEO 问题？
+
+别抽样。写脚本遍历构建产物，把每条 hreflang、每个 sitemap 条目、每个 noindex 页面拉出来和真实页面集合对账；本文 60 条 hreflang 死链就是这么查出来并清零的。
+
+官网/文档：[Astro 官方文档](https://docs.astro.build/)
+
+## 相关推荐
+
+- [Astro vs Next.js：2026 静态博客选谁](/article/astro-vs-nextjs/)
+- [llms.txt 与 GEO 实战：让 AI 引用你的站](/article/geo-llms-txt/)
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)

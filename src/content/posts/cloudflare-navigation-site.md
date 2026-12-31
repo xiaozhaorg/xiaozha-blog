@@ -14,6 +14,15 @@ coverAlt: "浏览器导航页面截图展示多分类网站链接"
 enSlug: "cloudflare-navigation-site"
 ---
 
+> **一句话结论**：WebStack 开源导航模板 + Cloudflare Pages 免费托管，半小时搭好自己的收藏导航站，无需服务器和数据库。**适合谁**：收藏夹越攒越乱、想一页管好常用网站的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 纯静态站（HTML/CSS/JS），手机电脑都能打开 |
+| 价格 | 免费（Pages 免费额度内） |
+| 开源协议 | WebStack 为 MIT |
+| 部署方式 | Fork 仓库后连接 Cloudflare Pages 自动部署 |
+
 收藏夹里的网站越来越多，找起来越来越麻烦。AI 工具、在线工具、开发资源混在一起，效率很低。
 
 与其继续整理收藏夹，不如自己搭一个导航站。今天用 Cloudflare Pages + WebStack，零成本搞定。
@@ -34,6 +43,10 @@ enSlug: "cloudflare-navigation-site"
 - **响应式设计**：手机、电脑、平板都能正常显示
 - **分类管理**：支持多级分类，方便整理
 - **搜索功能**：内置站内搜索，快速找到目标网站
+
+![WebStack 导航站界面：左侧分类栏加右侧网站卡片](/images/cloudflare-navigation-site-shot1.webp)
+
+*WebStack 官方演示站的导航界面（图源：官方仓库 WebStackPage）*
 
 **资源地址**：
 - WebStack GitHub 仓库：https://github.com/WebStackPage/WebStackPage.github.io
@@ -146,3 +159,24 @@ enSlug: "cloudflare-navigation-site"
 用 Cloudflare Pages 搭建个人导航站，零成本、零维护、随时访问。比浏览器收藏夹更高效，比第三方导航站更自由。
 
 花半小时搭一个，以后找网站再也不用翻收藏夹了。
+
+## 常见问题
+
+### 搭这个导航站真的免费吗？
+
+免费。WebStack 是 MIT 开源模板，托管用 Cloudflare Pages 免费额度，不需要买服务器；自定义域名是可选项。
+
+### 不会写代码能装吗？
+
+能。主要步骤是 Fork 仓库、在 Pages 里连接部署，再改配置文件里的链接列表，不需要写程序；改完推送到 GitHub 会自动重新部署。
+
+### 和浏览器收藏夹比有什么优势？
+
+任何设备打开网址就能用，不绑浏览器；分类和搜索按自己的习惯排，还能把链接分享给团队一起用。
+
+
+## 相关推荐
+
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)
+- [22个免费软件平替付费工具合集](/article/free-software-collection/)
+- [Vercel 与 Cloudflare Pages 对比](/article/vercel-vs-cloudflare/)

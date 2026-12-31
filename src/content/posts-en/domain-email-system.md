@@ -10,6 +10,15 @@ coverAlt: "Email settings interface showing custom domain configuration"
 zhSlug: "domain-email-system"
 ---
 
+> **Bottom line**: With a domain you can get `hello@yourdomain.com` for free — Cloudflare Email Routing is the simplest forwarding setup, OquMail gives fuller send/receive. **Who it's for**: indie site owners, freelancers, and small teams who want a professional address without running a mail server.
+
+| Item | Details |
+|---|---|
+| Requirement | Your own domain (Cloudflare option needs DNS on Cloudflare) |
+| Price | Free tiers on both options (check official sites) |
+| License | Hosted services, not open source — see official terms |
+| Setup | DNS records only, no server needed |
+
 Need to close a deal but a Gmail address undersells you? Want `hello@yourdomain.com` — but assume it means buying a server and configuring a mail stack?
 
 Your existing domain is enough. This guide covers two ways to set up domain email — Cloudflare Email Routing and OquMail — how to pick, how to configure, how to manage aliases, and how to fight spam.
@@ -105,3 +114,25 @@ If an alias gets spammed, just disable it — your main email stays clean.
 ## Summary
 
 Setting up domain email is cheap and effective. Cloudflare Email Routing takes minutes. A custom domain email makes your personal brand more professional and communication more convenient.
+
+## FAQ
+
+### Is domain email really free?
+
+Both Cloudflare Email Routing and OquMail have free tiers that cover personal use. Your main cost is the domain renewal itself. Free limits change — check each provider's site for current terms.
+
+### Can Cloudflare Email Routing send mail?
+
+By itself it only forwards incoming mail: messages to `hello@yourdomain.com` land in your Gmail. To send, add the address as a "send as" alias in Gmail and verify it. For native full send/receive, pick something like OquMail.
+
+### Can I do this without a domain?
+
+No — you need a domain you control and can edit DNS for. If you don't have one yet, see the free-domain roundup in the related links below.
+
+## Related
+
+- [Cloud Mail: Free Domain Email, No Server](/en/article/cloudflare-cloud-mail/)
+- [Self-Host Temporary Email on Cloudflare Free](/en/article/cloudflare-temp-email/)
+- [Free Domains in 2026: A Guide for Developers](/en/article/free-domain-2026/)
+
+**Official links**: [Cloudflare Email Routing docs](https://developers.cloudflare.com/email-routing/) · [OquMail](https://oqumail.com/)

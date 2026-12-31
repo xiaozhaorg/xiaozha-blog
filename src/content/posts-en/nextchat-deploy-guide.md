@@ -10,6 +10,15 @@ coverAlt: "Glowing AI chat interface on screen"
 zhSlug: "nextchat-deploy-guide"
 ---
 
+> **One-line verdict**: NextChat is an open-source AI chat client that puts OpenAI, Claude, DeepSeek, Gemini, and 16+ other providers behind one interface — one-click Vercel deployment, local data storage, and you only pay API usage. **Who it's for**: anyone juggling several model APIs who doesn't want a separate subscription per chat product and cares about conversation privacy.
+
+| Item | Details |
+|---|---|
+| Platform | Web / PWA / desktop clients (Windows, macOS, Linux) |
+| Price | Free and open source; you only pay for model API usage |
+| License | MIT |
+| Deployment | One-click on Vercel, or self-host with Docker |
+
 You use ChatGPT, Claude, and Gemini — but each has its own website, its own login, and its own $20/month subscription. Switching between them is a chore, and everything you type lives on someone else's server.
 
 **NextChat** (formerly ChatGPT-Next-Web) fixes all of that. It is a lightweight, open-source AI chat client that unifies **16+ major LLM providers** — OpenAI, Claude, DeepSeek, Gemini, and more — behind a single, clean interface. Your conversations are stored **locally** in your browser, your API keys stay in your own deployment, and the whole thing runs for free on Vercel's free tier.
@@ -56,6 +65,10 @@ NextChat is deceptively full-featured. The features you will actually use:
 | **Sync** | Optional WebDAV / Upstash backup so history survives browser wipes |
 | **Multi-platform** | Web, PWA (installable), and a tiny desktop client |
 
+![NextChat main interface and Masks prompt library, with the conversation list on the left and role templates in the center](/images/nextchat-deploy-guide-shot1.webp)
+
+*NextChat main interface and Masks role templates (source: official repository ChatGPTNextWeb/NextChat)*
+
 ---
 
 ## How to Deploy on Vercel in One Click?
@@ -88,6 +101,10 @@ Wait a few seconds for the fork to complete.
 Vercel assigns you a URL like `https://nextchat-yourname.vercel.app`. Open it, enter the `CODE` password you set, and you're chatting.
 
 > **Note:** If you skip `CODE`, the deployment is publicly accessible and anyone who finds the URL can use your API credits. Always set a password, even for personal use.
+
+![NextChat settings page and prompt list, with language, theme, and model options in one panel](/images/nextchat-deploy-guide-shot2.webp)
+
+*NextChat settings page and prompt list (source: official repository ChatGPTNextWeb/NextChat)*
 
 ---
 
@@ -340,5 +357,26 @@ The quickest way to try it: fork the repo, deploy on Vercel with `OPENAI_API_KEY
 
 ## Resources
 
+- Website: https://nextchat.club
 - [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat)
 - [vercel.com/new](https://vercel.com/new)
+
+## FAQ
+
+### Is NextChat free?
+
+The client itself is free and open source (MIT), and deploying on Vercel's free tier costs nothing. Your only real expense is model API usage — with a budget provider like DeepSeek or Gemini's free tier, personal use typically costs very little.
+
+### How do I install NextChat?
+
+The fastest route is to fork the official repository and deploy on Vercel in one click, setting just `OPENAI_API_KEY` and the `CODE` access password. If you prefer full control, run it with Docker on your own server. This guide covers both.
+
+### Does NextChat support Chinese?
+
+Yes. The interface includes Simplified Chinese (alongside Traditional Chinese, English, Japanese, and more), and the built-in Masks library includes Chinese-language role templates for copywriting, resumes, and similar tasks.
+
+## Related reading
+
+- [Ollama Guide: Run Local LLMs in 5 Minutes](/en/article/ollama-local-llm/)
+- [What Is SiliconFlow? AI Infrastructure Explained](/en/article/siliconflow-intro/)
+- [ChatGPT vs Claude vs Gemini 2026 Compared](/en/article/chatgpt-vs-claude-vs-gemini/)

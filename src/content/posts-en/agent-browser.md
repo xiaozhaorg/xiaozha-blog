@@ -10,6 +10,15 @@ coverAlt: "Shell commands driving a browser, page elements tagged with @e1 refs"
 zhSlug: "agent-browser"
 ---
 
+> **Bottom line**: agent-browser compresses a web page into a numbered list of "what you can click right now," so AI clicks by number instead of reading the whole page source or relying on brittle CSS selectors. **Who it's for**: anyone having an AI agent operate web pages without hard-coding scripts per site.
+
+| Item | Details |
+|---|---|
+| Platforms | macOS / Linux / Windows via npm; numbered refs need a Chrome-based browser |
+| Price | Free and open source |
+| License | Apache-2.0 |
+| Deployment | `npm install -g agent-browser`, then `agent-browser install` to fetch its dedicated Chrome |
+
 Have you ever asked AI to handle something online for you — check an order status that's buried three clicks deep, or find the real button in a pile of pop-ups and "Accept Cookies" banners?
 
 Most of the time it gets stuck at step one: it knows words, but can't "see" a web page. Tell it to click "Submit" and it has no idea where that button is hiding.
@@ -125,3 +134,23 @@ It's useful, but it isn't magic. Refs tied to Chrome, dead on page change, block
 - [agent-browser official repo](https://github.com/vercel-labs/agent-browser)
 - [Official docs](https://agent-browser.dev)
 - [Official changelog](https://github.com/vercel-labs/agent-browser/blob/main/CHANGELOG.md)
+
+## FAQ
+
+### How do I install agent-browser?
+
+Two commands: `npm install -g agent-browser`, then `agent-browser install` to download its dedicated Chrome (first run only). macOS can use Homebrew, Linux can add `--with-deps` for system dependencies, and `npx agent-browser open example.com` lets you try it with no install at all.
+
+### Is agent-browser free?
+
+Yes — free and open source under Apache-2.0, maintained by Vercel Labs. The only cost is whatever AI model you call; the tool itself charges nothing.
+
+### agent-browser vs Playwright — which should I use?
+
+Use Playwright for fixed flows run thousands of times, like scraping and regression tests. Use agent-browser when the AI has to decide what to click next; it's an operating surface for agents, not a replacement for hard-coded scripts.
+
+## Related reading
+
+- [Agent Skills vs MCP: What's the Difference?](/en/article/agent-skills-vs-mcp/)
+- [codebase-memory-mcp: AI Memory for Your Codebase](/en/article/codebase-memory-mcp/)
+- [Codex CLI Guide: Install, Sign In, Run (2026)](/en/article/codex-cli-getting-started/)

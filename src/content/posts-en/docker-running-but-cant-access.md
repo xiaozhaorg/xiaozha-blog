@@ -10,6 +10,15 @@ coverAlt: "A running Docker container with a broken port gate on the path betwee
 zhSlug: "docker-running-but-cant-access"
 ---
 
+> **Bottom line**: A running container doesn't mean the port is reachable — check status, port mapping, publish address, firewall, and the app's listen address in that order; nine times out of ten the port was never published. **Who it's for**: anyone whose self-hosted service refuses connections in the browser.
+
+| Item | Details |
+|---|---|
+| Use case | Container is Up but `localhost:port` won't open |
+| Price | Free (Docker itself) |
+| Tools | `docker ps`, `docker port`, `docker logs`, `curl` |
+| Most common cause | Port not published with `-p`, or mapping reversed |
+
 "The container is Up. Why won't `localhost:8080` open in the browser?"
 
 It's right there in `docker ps`, status green. You refresh three times. Still spinning. Then: "This site can't be reached."
@@ -161,6 +170,26 @@ One rule to remember: **first `curl localhost:port` on the server to confirm the
 - [Docker docs: Port publishing and mapping](https://docs.docker.com/engine/network/port-publishing/)
 - [Docker docs: docker port](https://docs.docker.com/reference/cli/docker/container/port/)
 - [Docker docs: Packet filtering and firewalls](https://docs.docker.com/engine/network/packet-filtering-firewalls/)
-- Related: [Docker Compose: from zero to real projects](/article/docker-compose-tutorial/)
+- Related: [Docker Compose: from zero to real projects](/en/article/docker-compose-tutorial/)
 
 Stuck somewhere else? Drop your `docker ps` output in a comment and let's look at it together.
+
+## FAQ
+
+### Container is Up but the port won't open — what first?
+
+Run `docker ps` and check the `PORTS` column for something like `0.0.0.0:8080->80/tcp`. Empty means the port was never published — the most common cause. Recreate with `-p host-port:container-port`, or edit your Compose file and run `docker compose up -d`.
+
+### What's the difference between `-p 8080:80` and `-p 80:8080`?
+
+Left is the host port (what you type in the browser), right is the port the service listens on inside the container. Reverse them and nothing answers on the port you open. Read it outside-in: outside 8080 forwards to inside 80.
+
+### curl works locally but not from outside — now what?
+
+The container and mapping are fine; the path is blocked further out. On cloud servers check the security group allows the port (often only 22 is open by default), then the OS firewall. Also make sure you didn't publish to `127.0.0.1`, which only allows the host itself.
+
+## Related
+
+- [Docker Compose Tutorial: Container Orchestration in 5 Min](/en/article/docker-compose-tutorial/)
+- [2026 Docker Registry Mirrors: Fix Slow Pulls in China](/en/article/docker-mirror-2026/)
+- [Ubuntu Server Setup: 10 First Steps](/en/article/ubuntu-server-setup/)

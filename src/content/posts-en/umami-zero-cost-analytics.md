@@ -14,6 +14,15 @@ coverAlt: "Website analytics dashboard illustration showing visitors, sources an
 enSlug: "umami-zero-cost-analytics"
 ---
 
+> **Bottom line**: Umami is open-source, cookie-free web analytics — self-host with Docker for full data ownership, or run it free on Vercel + Neon; plenty for visitors, sources and top pages. **Who it's for**: bloggers and small-site owners who don't want GA or cookie banners.
+
+| Item | Details |
+|---|---|
+| Platform | Web (your server, or Vercel/Cloudflare) |
+| Price | Free software; $0 self-hosted or within free tiers |
+| License | MIT |
+| Setup | Docker Compose, or fork and deploy to Vercel + Neon |
+
 You launched the site. Now you want to know whether anyone actually visits, where they come from, and which pages they read.
 
 You add Google Analytics and get a giant script, cookie banners everywhere, and a privacy headache. You try a domestic analytics tool and find your data living on someone else's server, with ads creeping in.
@@ -39,6 +48,10 @@ Core features:
 Its positioning is clear: **enough analytics, without bothering your users**. It won't dump ad attribution, audience profiles and everything else on you like GA does. You want "how many, from where" — it gives you exactly that.
 
 Repo data (checked 2026-12-20): `umami-software/umami`, **40,907 stars** / 8,887 forks / MIT / TypeScript / last commit 2026-12-19 — actively maintained.
+
+![Umami dashboard with visitors, views, bounce rate and sources](/images/umami-zero-cost-analytics-shot1.webp)
+
+*Umami analytics dashboard (source: official Umami docs)*
 
 ## Two paths: self-host or free tier
 
@@ -155,3 +168,9 @@ Every analytics tool under-counts due to ad blockers, and Umami is no exception.
 If you want to own your site's visitor data without a monthly bill, Umami is the most painless option right now: Docker self-hosting for full control, or Vercel + Neon for a zero-cost start. Before you dive in, remember free policies shift — bookmark the official links above and re-check them periodically.
 
 Found a better zero-cost analytics combo? Let me know in the comments.
+
+## Related
+
+- [Uptime Kuma: Free Self-Hosted Monitoring](/en/article/uptime-kuma-monitor/)
+- [Beszel: Lightweight Monitoring for Small Servers](/en/article/beszel-lightweight-server-monitoring/)
+- [Vercel vs Cloudflare Pages](/en/article/vercel-vs-cloudflare/)

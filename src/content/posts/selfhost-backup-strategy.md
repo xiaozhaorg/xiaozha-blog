@@ -14,6 +14,16 @@ coverAlt: "硬盘内部的盘片与磁头臂，暗调光线下的精密机械结
 enSlug: "selfhost-backup-strategy"
 ---
 
+> **一句话结论**：自托管备份靠 3-2-1 原则加 Restic 加密增量备份，再配自动调度和恢复演练，硬盘挂了也能捞回来。**适合谁**：照片、密码、影音库都放在自己服务器上，还没认真做过异地备份的人。
+
+| 项目 | 内容 |
+|---|---|
+| 核心工具 | Restic（加密、增量、去重） |
+| 价格 | Restic 免费开源；异地仓库可用 R2 免费额度 |
+| 开源协议 | BSD-2-Clause |
+| 部署方式 | 单二进制安装，cron 定时自动跑 |
+
+
 你花两周搭好了 Immich、Jellyfin、Vaultwarden，照片、电影、密码全在里面。然后某天早上硬盘挂了。
 
 自托管社区有句老话：**没有备份的 RAID 不是备份。** 更极端一点：没有验证过的备份不算备份。
@@ -291,3 +301,25 @@ Uptime Kuma 超过 24 小时没收到这个 ping 就告警——意味着备份�
 做到这五条，你的自托管数据就真的安全了。剩下的——加密、多后端、Kopia——都是锦上添花。
 
 上一篇《自托管 20 个必备开源应用》告诉你装什么，这一篇告诉你怎么守住。两边都做到，自托管才完整。
+
+官网：[restic.net](https://restic.net)　仓库：[github.com/restic/restic](https://github.com/restic/restic)
+
+## 常见问题
+
+### Restic 免费吗？
+
+免费开源（BSD-2-Clause），单二进制直接装。异地仓库放 Cloudflare R2 可以吃免费额度，个人数据量基本零成本。
+
+### 备份多久跑一次？
+
+本文方案是每天凌晨 cron 自动跑：先 dump 数据库，再 Restic 备份，最后按 7 天日备、4 周周备、6 月月备清理。关键是自动，别靠手动想起来。
+
+### Restic 和 Kopia 哪个好？
+
+两者都是加密增量备份。Restic 更成熟、后端支持广，本文以它为例；Kopia 有图形界面和更细的策略。选哪个都行，别只装不用——恢复演练才是分水岭。
+
+## 相关推荐
+
+- [自托管开源应用 22 个：告别订阅拿回数据](/article/self-host-apps/)
+- [Uptime Kuma：免费自建网站监控](/article/uptime-kuma-monitor/)
+- [Docker Compose 入门教程：5分钟容器编排](/article/docker-compose-tutorial/)

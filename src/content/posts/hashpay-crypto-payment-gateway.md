@@ -13,6 +13,15 @@ coverAlt: "加密货币收款网关界面示意图，展示多链支付与收款
 enSlug: "hashpay-crypto-payment-gateway"
 ---
 
+> **一句话结论**：HashPay 是跑在 Cloudflare Workers 上的开源加密货币收款网关，多链、交易所和 Telegram 收款都支持，不用买服务器。**适合谁**：已有商城或数字商品业务、想自己掌控 USDT 收款通道的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Cloudflare Workers + D1 + Queues |
+| 价格 | 开源免费；Cloudflare 免费额度内零成本，超额付费 |
+| 开源协议 | Apache-2.0 |
+| 部署方式 | README 一键部署，配置机器人 Token 与加密密钥 |
+
 给自己的网站加个 USDT 收款，到底有多麻烦？
 
 找第三方支付平台，要注册账号、提交资料、等审核；想自己接链上支付，又得研究每条链的转账、确认数、回调验签。折腾一圈，最后发现收款这笔钱还没到账，先被服务器和接口配置劝退了。
@@ -133,3 +142,9 @@ HashPay 把"自己搭一条数字货币收款通道"这件事，从买服务器�
 ### 用户付完钱，怎么确认订单成功？
 
 以商户收到的回调通知为准，并校验签名、时间戳、订单金额和重复通知；浏览器跳转页面只能当参考，不能当付款成功的依据。官方提供加密回调与失败重试机制。
+
+## 相关推荐
+
+- [CFFK 发卡商城：Cloudflare 免费部署](/article/cffk-storefront-cloudflare/)
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)
+- [XinBlog 开源博客：全套功能跑 Cloudflare](/article/xinblog/)

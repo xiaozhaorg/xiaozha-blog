@@ -10,6 +10,15 @@ coverAlt: "A SKILL.md folder going from definition and writing to testing and pa
 zhSlug: "build-your-own-skill"
 ---
 
+> **Bottom line**: A Skill is a folder containing an instruction manual, and a sticky `description` is what makes the AI remember to use it. If you repeat the same task five times or more, it is worth turning into a Skill. **Who it's for**: Anyone who wants to teach the AI a fixed workflow and build their first Skill.
+
+| Item | Details |
+|---|---|
+| Form | A folder plus `SKILL.md` (optional scripts/references/assets) |
+| Required fields | `name`, `description` |
+| Price | Free; the spec is public |
+| Getting started | Follow the commit-message-writer example in this post end to end |
+
 Ever had this happen: you taught the AI the same thing eight times, and the next time you open a new chat, it's forgotten all of it. Or you end up pasting the same giant prompt over and over — it gets old fast.
 
 That's what Skills are for. No jargon here — this guide sticks with one example start to finish, **building a "generate my git commit message" Skill**: what a Skill is, how to test it, how to package it for someone else. Follow along and you'll have your own first Skill.
@@ -295,3 +304,23 @@ One line to remember: **treat a Skill as a job manual for a smart new colleague 
 - [Agent Skills specification](https://agentskills.io/specification) — the authoritative source for how to write the fields and lay out the folder
 - [Anthropic's official skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) — where this guide's testing workflow comes from, with the full scripts
 - [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) — engineering blog on progressive disclosure and iterating
+
+## FAQ
+
+### Are Skills free? What do I need to install?
+
+The spec is public and writing a Skill costs nothing — it is just a folder with a `SKILL.md`. Validate with the official `skills-ref validate` and package with the skill-creator script into a `.skill` file for distribution.
+
+### How do I write a description that actually triggers?
+
+Answer three things at once: what it does, when to use it, and how the user would phrase it — and list the phrasings, slightly "sticky" on purpose. A one-line feature blurb means the AI never thinks of using it.
+
+### What is the difference between a Skill and MCP?
+
+A Skill is the job manual that teaches the AI how to work; MCP is the tools and interfaces plugged into it. They complement each other — the manual teaches how to use the tools for a complex job.
+
+## Related
+
+- [Agent Skills: Make AI Follow Your Rules](/en/article/agent-skills/)
+- [Agent Skills vs MCP: What's the Difference?](/en/article/agent-skills-vs-mcp/)
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)

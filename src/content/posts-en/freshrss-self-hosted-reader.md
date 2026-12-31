@@ -14,6 +14,15 @@ coverAlt: "FreshRSS gathering multiple subscription feeds into one reading inter
 zhSlug: "freshrss-self-hosted-reader"
 ---
 
+> **One-line verdict**: FreshRSS runs your RSS reader on your own server — subscriptions, read state, and tags stay on your machine, with no algorithmic feed and no subscription cap. **Who it's for**: people following many blogs and news sites who are tired of algorithmic feeds and have a NAS or small server.
+
+| Item | Details |
+|---|---|
+| Platform | Self-hosted web service, third-party mobile/desktop clients |
+| Price | Free and open source |
+| License | GNU AGPL 3 |
+| Deployment | Official Docker setup, or manual install on PHP 8.2+ |
+
 The blogs, news sites and podcasts you follow are scattered across a dozen bookmarks. Checking for updates means opening each one, and most of the time nothing has changed — while the ones that did update, you never knew about. Algorithmic feeds save the effort, but the trade is that you read what the algorithm serves, and the authors you actually chose get buried underneath.
 
 An earlier post here, [NewsNow](/en/article/newsnow-hot-news-aggregator), covers "what is everyone talking about today". If what you want is "the sources I picked, tell me the moment they publish", that is RSS territory, and FreshRSS is the open-source way to run that reader on your own server.
@@ -21,6 +30,11 @@ An earlier post here, [NewsNow](/en/article/newsnow-hot-news-aggregator), covers
 ## What it does well
 
 FreshRSS is a self-hosted RSS aggregator; its own pitch is lightweight, easy to work with, powerful and customizable. It runs on your server or NAS, fetches updates from every blog, news site and podcast you subscribe to, and merges them into one chronological reading list. What you have read, what you starred, how you tagged it — all of that lives on your machine. No third party mining your reading habits for recommendations, and no free-tier cap on subscriptions.
+
+
+![FreshRSS reading interface: subscription categories on the left, chronological article list on the right](/images/freshrss-self-hosted-reader-shot1.webp)
+
+*The FreshRSS main reading interface (source: official website freshrss.org)*
 
 A few details worth knowing:
 
@@ -49,6 +63,26 @@ Two traps the official docs call out explicitly:
 It fits people who follow a pile of blogs and news sites, are tired of algorithmic feeds, and already have a NAS or a small server. Set it up once, then it is just open and read: no ads, no recommendations, no "you might also like".
 
 It is not for casual news browsing — a trending-list aggregator or a ready-made news app is less work — nor for anyone who wants nothing to do with running a server. Cloud RSS services ask for your subscription data, but they are genuinely zero-maintenance. The FreshRSS barrier is not using it; it is the twenty minutes of setup and upkeep, and whether you are willing to spend them.
+
+## FAQ
+
+### Is FreshRSS free?
+
+Yes — GNU AGPL 3 open source, self-hosted on your server or NAS, with no subscription-count paywall. The only cost is the machine itself.
+
+### How do I install FreshRSS?
+
+The official Docker setup is the easy path. Manual installs need PHP 8.2 or newer; SQLite is plenty for personal use, with PostgreSQL, MariaDB, or MySQL for larger setups.
+
+### Does FreshRSS support Chinese?
+
+Yes. The interface ships in 20+ languages and the Simplified Chinese translation is quite complete.
+
+## Related reading
+
+- [NewsNow: All Trending Lists on One Clean Page](/en/article/newsnow-hot-news-aggregator/)
+- [Karakeep Self-Hosted Bookmarks With AI Tagging](/en/article/karakeep-bookmarks/)
+- [Memos: A Self-Hosted Timeline for Quick Notes](/en/article/memos-self-hosted-notes/)
 
 ## Get it
 

@@ -10,6 +10,15 @@ coverAlt: "Concept image of an artificial intelligence neural network glowing in
 zhSlug: "xunfei-coding-plan"
 ---
 
+> **Bottom line**: iFlytek Xingchen Coding Plan switched to per-request billing — the ¥3.9 Worry-Free tier has unlimited requests and includes flagship models like GLM-5.1 and Qwen3-Coder. **Who it's for**: heavy AI-coding users and students tired of API quotas and unpredictable bills who need stable access from China.
+
+| Item | Details |
+|---|---|
+| Platform | Xingchen MaaS platform (subscribe on PC, plug into AI coding tools) |
+| Price | Worry-Free tier ¥3.9, unlimited requests; higher tiers on the official site |
+| Billing | Per request; higher tiers use a 5-hour sliding window + weekly/monthly resets |
+| Models | GLM-5.1, Qwen3-Coder-Next, Qwen3.5-397B-A17B, and more |
+
 ## Shrimp Farming Is the New Developer Daily
 
 "Raising shrimp" is quickly becoming a developer's new daily routine.
@@ -26,7 +35,6 @@ Today, the iFlytek Xingchen Coding Plan is getting a major upgrade.
 
 Beyond a complete overhaul of the billing model, it's the first to bring in Zhipu's newest flagship model, GLM-5.1, along with other top-tier models like Qwen3.5-397B-A17B — letting developers "raise shrimp" more efficiently and freely, and build more AI applications.
 
-![image](/images/remote/1677442136019-21780ecad995.webp)
 
 ## How Does ¥3.9 Unlimited Work?
 
@@ -36,7 +44,6 @@ With this upgrade, billing has shifted from **per-token** to **per-request**.
 
 On the surface it's just a change in billing unit, but for developers it's a genuine paradigm shift — you stop obsessing over "how many resources did I burn" and start thinking about "how many requests did I complete."
 
-![image](/images/remote/1531403009284-440f080d1e12.webp)
 
 ▲ The upgraded Coding Plan tiers
 
@@ -103,3 +110,27 @@ On PC, head to the Xingchen MaaS platform's official website ([https://maas.xfyu
 Alternatively, register first, then click "Invite Notification" in the top-right corner and enter the invite code:
 
 **Invite code: MAAS-C4669BE4**
+
+## FAQ
+
+### Is ¥3.9 really unlimited?
+
+Per the official upgrade notes, the Worry-Free tier is ¥3.9 with unlimited requests and no request-count throttling. Higher tiers use a 5-hour sliding window plus weekly/monthly resets; check the official site for current pricing.
+
+### Which models are included?
+
+GLM-5.1, Qwen3-Coder-Next, and Qwen3.5-397B-A17B, switchable within one plan: GLM-5.1 for complex work, the lean Qwen3-Coder-Next for everyday completion, Qwen3.5 for multimodal tasks.
+
+### How do I subscribe?
+
+Subscribe to Coding Plan on the Xingchen MaaS platform website from a PC, or register first and enter the invite code under "Invite Notification". Occasional AI-coding users may be fine on free quotas.
+
+## Resources
+
+- [Xingchen MaaS platform](https://maas.xfyun.cn/modelSquare)
+
+## Related reading
+
+- [2026 Free AI Coding Assistants Compared](/en/article/free-ai-coding-tools-2026/)
+- [What Is SiliconFlow? AI Infrastructure Explained](/en/article/siliconflow-intro/)
+- [Ollama Guide: Run Local LLMs in 5 Minutes](/en/article/ollama-local-llm/)

@@ -13,6 +13,15 @@ coverAlt: "自建临时邮箱界面示意图，展示收件箱、验证码提取
 enSlug: "cloudflare-temp-email"
 ---
 
+> **一句话结论**：cloudflare_temp_email 用自己的域名在 Cloudflare 免费服务上自建临时邮箱，能收发、提验证码、接 Telegram。**适合谁**：注册验证不想污染主邮箱、又嫌公共临时邮箱被拉黑的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Cloudflare Workers + Pages + D1/KV + Email Routing |
+| 价格 | 免费额度内零成本（域名自备） |
+| 开源协议 | MIT |
+| 部署方式 | CLI、Cloudflare 控制台或 GitHub Actions |
+
 注册个不知名网站就要填邮箱，填主邮箱吧，之后垃圾邮件收不完。
 用公共临时邮箱吧，域名被各大网站拉黑，验证码收不到，还担心隐私。
 想用自己的域名搞个临时邮箱，又不想养邮件服务器？
@@ -28,6 +37,10 @@ enSlug: "cloudflare-temp-email"
 项目在 GitHub 的 `dreamhunter2333/cloudflare_temp_email`。截至 2026-12-20 是 12,267 星，TypeScript 写的，MIT 协议，最近一次提交 2026-12-20——非常活跃。[仓库地址](https://github.com/dreamhunter2333/cloudflare_temp_email) · [文档](https://temp-mail-docs.awsl.uk/en/) · [在线演示](https://mail.awsl.uk/)
 
 官方免责：仅用于学习和个人用途，别拿去干违法的事。
+
+![cloudflare_temp_email 收件箱界面：邮件列表与验证码提取](/images/cloudflare-temp-email-shot1.webp)
+
+*自建临时邮箱的收件箱界面（图源：官方仓库截图）*
 
 ## 能干什么
 
@@ -113,3 +126,9 @@ https://temp-mail-docs.awsl.uk/en/guide/quick-start
 ---
 
 注册验证不想再污染主邮箱？用 cloudflare_temp_email 在 Cloudflare 上自建临时邮箱，免费、用自己的域名。觉得有用点个赞，评论区说说你的防垃圾邮件招数。
+
+## 相关推荐
+
+- [Cloud Mail 免费域名邮箱：无需服务器](/article/cloudflare-cloud-mail/)
+- [域名邮箱搭建：免费自定义邮箱指南](/article/domain-email-system/)
+- [2026年免费域名资源合集｜个人开发者建站必备](/article/free-domain-2026/)

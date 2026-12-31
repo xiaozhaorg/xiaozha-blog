@@ -14,9 +14,23 @@ coverAlt: "RustDesk connecting two computers through a self-hosted relay server 
 zhSlug: "rustdesk-self-hosted-remote-desktop"
 ---
 
+> **Bottom line**: RustDesk is a free, open-source remote desktop — connect with an ID and one-time password, and self-host the relay if you want. **Who it's for**: helping family with their PCs or reaching your own machine without commercial-use warnings and ads.
+
+| Item | Details |
+|---|---|
+| Platform | Windows / macOS / Linux / Android / iOS |
+| Price | Open-source edition free; Pro is paid |
+| License | AGPL-3.0 |
+| Deployment | Clients work out of the box; relay self-hostable via Docker |
+
+
 The annoying part of remote desktop was never whether it connects — it's everything before that. TeamViewer flags you for "commercial use," other tools want logins and show ads, and Microsoft's built-in option wants a Pro edition of Windows plus network fiddling. If all you want is to install something on your parents' PC or reach the machine you left on at home, that's a lot of gates to pass.
 
 RustDesk is the best-regarded open-source alternative of the last few years. It's written in Rust, and both client and server are open source. The big win is that it works out of the box: install the client on both ends, type in the other side's ID and one-time password, and you're in — no account registration. There are desktop builds for Windows, macOS, and Linux, and phone clients that can control a computer.
+
+![RustDesk connection manager](/images/rustdesk-self-hosted-remote-desktop-shot1.webp)
+
+*The RustDesk connection manager (source: official rustdesk/rustdesk repository)*
 
 ## Why it's pleasant day to day
 
@@ -48,3 +62,23 @@ In short: for personal remote access and family tech support, RustDesk just work
 
 Website: https://rustdesk.com
 Repository: https://github.com/rustdesk/rustdesk
+
+## FAQ
+
+### Is RustDesk free?
+
+The open-source edition is free and plenty for personal and family use. Device management, address-book sync and permission groups are in the paid Pro edition.
+
+### How do I install RustDesk?
+
+Install the client on both ends and connect with the ID and one-time password — no account needed. On macOS, grant screen-recording and accessibility permissions first.
+
+### Is RustDesk a TeamViewer alternative?
+
+Yes, without commercial-use detection or ads. The trade-off: the open-source edition has no account system or web console, so managing dozens of machines means Pro or per-device setup.
+
+## Related reading
+
+- [LocalSend: Send Files Between Phone and PC in One Tap](/en/article/localsend-file-transfer/)
+- [NectarLink: Phone Notifications and Files on Your PC](/en/article/nectarlink-phone-pc-link/)
+- [Syncthing: Sync Folders Without a Cloud Drive](/en/article/syncthing-file-sync/)

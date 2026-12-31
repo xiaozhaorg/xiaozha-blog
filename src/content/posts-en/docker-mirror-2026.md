@@ -10,7 +10,15 @@ coverAlt: "Cloud computing abstract image with clouds and server room"
 zhSlug: "docker-mirror-2026"
 ---
 
-![Cloud computing abstract image with clouds and server room](/images/remote/1518432031352-d6fc5c10da5a.webp)
+> **Bottom line**: If Docker pulls time out from China, configure several registry mirrors for failover — Alibaba Cloud's personal accelerator is the first choice for individuals. **Who it's for**: anyone pulling images with Docker Engine, Docker Desktop, or containerd/K8s from inside China.
+
+| Item | Details |
+|---|---|
+| Use case | Docker Hub pull timeouts and slow downloads |
+| Price | Public mirrors and Alibaba Cloud accelerator are free (check each provider) |
+| Applies to | Docker Engine / Docker Desktop / containerd |
+| How | `registry-mirrors` in `daemon.json`, or containerd `config.toml` |
+
 
 If you use Docker in China, you have probably hit this wall: `docker pull nginx` hangs on `Pulling fs layer` forever and finally throws an `i/o timeout` or `TLS handshake timeout`. Access to Docker Hub from inside the country is hit-or-miss and seriously hurts developer productivity.
 
@@ -279,3 +287,11 @@ Configuring a registry mirror is now mandatory for using Docker in China in 2026
 Once your mirrors are set up, Docker feels silky smooth — `docker pull` is no longer a "go grab a coffee" ordeal.
 
 Xiaozha Blog will keep sharing hands-on guides on Docker, Kubernetes, and cloud-native tech. Bookmark and follow for more.
+
+## Related
+
+- [Docker Compose Tutorial: Container Orchestration in 5 Min](/en/article/docker-compose-tutorial/)
+- [Docker Container Running but Browser Can't Open It?](/en/article/docker-running-but-cant-access/)
+- [22 Self-Hosted Open Source Apps Worth Running](/en/article/self-host-apps/)
+
+**Official reference**: [Docker registry mirror docs](https://docs.docker.com/docker-hub/image-library/mirror/)

@@ -15,6 +15,15 @@ coverAlt: "云端服务器机房的蓝色存储阵列灯光"
 enSlug: "cloudflare-workers-blog"
 ---
 
+> **一句话结论**：Workers + KV 能零成本搭出带动态逻辑的博客，但纯 Markdown 静态博客直接用 Cloudflare Pages 更省事。**适合谁**：想免费建站、又想搞懂 Workers 怎么跑的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Cloudflare Workers + KV（边缘运行） |
+| 价格 | 免费额度内 0 元（10 万次请求/天） |
+| 开源协议 | 商业服务，免费套餐条款见官网 |
+| 部署方式 | Wrangler CLI 部署，可绑自定义域名 |
+
 Cloudflare 被网友亲切地称为「赛博活佛」，因为它的 Free 账号提供了大量实用功能。今天我们就来用 Cloudflare Workers 搭建一个完全免费的个人博客，无需购买服务器，享受全球 CDN 加速。
 
 先说明一点：**这篇会带你完整走一遍 Workers 方案，但最后我会告诉你为什么大多数人的博客应该用 Pages 而不是 Workers。** 看完再决定，别急着 `wrangler deploy`。
@@ -319,3 +328,28 @@ Workers 的能力是真的强——10ms 冷启动、全球 300+ 节点、免费�
 4. **要存图片/文件 → 加 R2**，见《Cloudflare R2 对象存储完全指南》
 
 零成本建站这件事，Workers 和 Pages 都能做到。选对方案，比选对框架更重要。
+
+## 常见问题
+
+### Cloudflare Workers 建博客真的免费吗？
+
+免费额度每天 10 万次请求、KV 读 10 万次、写 1000 次，个人博客很难超。域名可选，不买也能用 workers.dev 子域名。
+
+### Workers 和 Pages 建博客选哪个？
+
+纯静态 Markdown 博客选 Pages，Git 推送即部署；要在线编辑、评论、权限这类运行时逻辑，才值得用 Workers + KV。
+
+### 免费版最容易撞的限制是什么？
+
+单请求 10ms CPU 时间。纯文本处理够用，图片缩放、大 JSON 解析这类重计算会超，KV 写也别放在每次请求里。
+
+## 相关推荐
+
+- [Cloudflare 数据层：D1/KV/Queues 选型](/article/cloudflare-data-layer/)
+- [Vercel 与 Cloudflare Pages 对比](/article/vercel-vs-cloudflare/)
+- [Cloudflare R2 对象存储：10GB 免费替 S3](/article/cloudflare-r2-storage/)
+
+## 资源汇总
+
+- [Cloudflare Workers 官方文档](https://developers.cloudflare.com/workers/)
+- [Cloudflare Pages 官方文档](https://developers.cloudflare.com/pages/)

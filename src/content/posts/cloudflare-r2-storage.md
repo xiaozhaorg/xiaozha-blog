@@ -15,6 +15,15 @@ coverAlt: "云端服务器机房的蓝色存储阵列灯光"
 enSlug: "cloudflare-r2-storage"
 ---
 
+> **一句话结论**：Cloudflare R2 提供 10GB 永久免费存储且出口流量免费，S3 兼容 API 可直接替换 AWS S3。**适合谁**：给小站存图片、做备份、怕流量费失控的个人开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Cloudflare 对象存储，S3 兼容 API |
+| 价格 | 10GB 免费，超出 $0.015/GB/月，出口流量 $0 |
+| 开源协议 | 商业云服务（客户端工具如 rclone 为开源） |
+| 部署方式 | Dashboard 建桶 + API Token，rclone/AWS CLI 访问 |
+
 Cloudflare R2 提供 **10GB 免费存储 + 零出口流量费**，是目前个人开发者能拿到的最良心的对象存储。这篇把创建、API 访问、客户端工具、自定义域名、公开/私有、图片处理到迁移一次讲完。
 
 ## R2 是什么，为什么用它
@@ -329,3 +338,27 @@ R2 的关键价值是**零出口流量费**——这一项就把它和 S3 拉开
 用起来的路径：建桶 → 拿 API Token → 配 rclone → 绑自定义域名 → （可选）接 Workers 做图片处理。半小时能跑通，之后就是一个免费、不限流量、全球 CDN 加速的存储服务。
 
 接着可以看《Cloudflare 数据层三件套》给 Workers 应用加数据库，或者《Cloudflare Tunnel 免费内网穿透》把本地服务暴露到公网。
+
+## 常见问题
+
+### R2 真的免费吗？要绑卡吗？
+
+10GB 存储在免费额度内，出口流量永久免费；超出免费额度才按量计费并需要绑卡，个人用量基本都在免费区间。
+
+### 从 S3 迁过来难吗？
+
+不难。R2 兼容 S3 API，应用代码只改 endpoint 和密钥；存量数据用 rclone 或官方迁移工具搬，几十 GB 也能断点续传。
+
+### 文件能公开给访客下载吗？
+
+能。给桶绑定自定义域名即可公开访问并走 Cloudflare CDN；私有文件则用预签名 URL 限时分享。
+
+## 资源汇总
+
+- Cloudflare R2 官方文档：https://developers.cloudflare.com/r2/
+
+## 相关推荐
+
+- [Cloudflare 数据层：D1/KV/Queues 选型](/article/cloudflare-data-layer/)
+- [roim-picx 免费图床：Cloudflare 自建](/article/roim-picx-cloudflare-image-hosting/)
+- [Cloudflare Tunnel：NAS 内网穿透到公网](/article/cloudflare-tunnel/)

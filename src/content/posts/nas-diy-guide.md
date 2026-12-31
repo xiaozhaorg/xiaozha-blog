@@ -14,6 +14,15 @@ coverAlt: "服务器机房中排列整齐的机柜与网络设备"
 enSlug: "nas-diy-guide"
 ---
 
+> **一句话结论**：两千块的低功耗小主机加 TrueNAS Scale，就能搭出存照片、跑影音库、自动备份的家庭数据中心，没有订阅费。**适合谁**：受够网盘限速和相册订阅、想把照片电影和备份收回自己硬盘的家庭用户。
+
+| 项目 | 内容 |
+|---|---|
+| 预算 | 入门 2000 元内 / 进阶约 5000 元 |
+| 推荐系统 | TrueNAS Scale（免费）；省心选群晖 |
+| 存储 | ZFS 存储池，RAIDZ1 或 Mirror |
+| 远程访问 | Cloudflare Tunnel 或 Tailscale，不做端口映射 |
+
 网盘限速、相册要钱、电影没地方放——攒一台自己的 NAS，这些问题一次解决。数据在自己硬盘上，没有订阅费，没有容量焦虑。
 
 这篇从硬件选购讲到系统安装和常用应用，照着走能搭出一台可用的家庭数据中心。
@@ -274,3 +283,29 @@ restic -r s3:https://<account-id>.r2.cloudflarestorage.com/nas-backup \
 6. **最后配异地备份**——别跳这步
 
 硬件会过时，但你存在上面的照片和文档不会。数据安全这件事，装完系统第一天就该做，而不是等硬盘响了才想起来。
+
+## 常见问题
+
+### DIY NAS 大概要花多少钱？
+
+入门档 2000 元内（N100 集成板 + 8GB 内存 + 2×4TB 镜像），进阶级约 5000 元。硬盘别省钱，NAS 盘针对 7×24 优化，值得多花一点。
+
+### TrueNAS、Unraid、群晖选哪个？
+
+数据完整性优先选 TrueNAS Scale（ZFS 快照校验强、免费）；硬盘想一块块灵活加选 Unraid（付费）；完全不想折腾选群晖，花钱买省心。
+
+### NAS 还需要备份吗？
+
+需要。RAID/ZFS 防的是硬盘损坏，防不了误删和勒索。配自动快照，关键数据再异地同步一份，遵循 3-2-1 原则。
+
+## 资源汇总
+
+- [TrueNAS 官网](https://www.truenas.com/truenas-scale/)
+- [OpenMediaVault 官网](https://www.openmediavault.org/)
+
+## 相关推荐
+
+- [自托管开源应用 22 个：告别订阅拿回数据](/article/self-host-apps/)
+- [Immich 自建相册：Google Photos 免费平替](/article/immich-photo-backup/)
+- [Jellyfin 影音库指南：Plex 免费平替](/article/jellyfin-media-server/)
+

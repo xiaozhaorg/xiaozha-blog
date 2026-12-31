@@ -13,6 +13,15 @@ coverAlt: "Cloudflare self-hosted password manager with vault synced across clie
 zhSlug: "nodewarden-cloudflare-password-manager"
 ---
 
+> **One-line verdict**: NodeWarden is a Bitwarden-compatible password server running on Cloudflare Workers — no server to maintain, free within the free tier, official Bitwarden clients connect directly, with TOTP, passkeys, and an offline PWA included. **Who it's for**: individuals and families who want a self-hosted vault without an always-on server; it is not a fit for enterprise use that needs organizations or SSO.
+
+| Item | Details |
+|---|---|
+| Platform | Cloudflare Workers server + official Bitwarden clients (Windows, mobile, browser extension, Linux) |
+| Price | Free and open source; zero cost within Cloudflare's free tier (R2 needs a card but doesn't charge within the allowance) |
+| License | LGPL-3.0 |
+| Deployment | Fork the repo and deploy graphically on Cloudflare, or via the Wrangler CLI |
+
 Official cloud password manager, and your data sits on someone else's infrastructure — uncomfortable.
 Self-host Vaultwarden, but that means an always-on server, a reverse proxy, and domain filing.
 You also want TOTP, offline access, multi-device sync, and free — a hard combination?
@@ -116,7 +125,8 @@ Have a card? R2 gives bigger attachments and more space. No card? KV, with a 25M
 ## Resources
 
 - GitHub repo: https://github.com/shuaiplus/nodewarden
-- Docs wiki: https://github.com/shuaiplus/nodewarden-wiki
+- Official wiki: https://nodewarden.app
+- Docs wiki repo: https://github.com/shuaiplus/nodewarden-wiki
 - Cloudflare Workers dashboard: https://dash.cloudflare.com/?to=/:account/workers-and-pages/create
 - Bitwarden: https://bitwarden.com/
 - Vaultwarden repo: https://github.com/dani-garcia/vaultwarden
@@ -142,3 +152,9 @@ Open-source and free (LGPL-3.0). Free within Cloudflare's free tier. R2 requires
 ---
 
 Want a self-hosted password manager without a server? Put NodeWarden on Cloudflare — free, with TOTP and offline sync. Found it useful? Tell me how you manage passwords in the comments.
+
+## Related reading
+
+- [Vaultwarden: Self-Hosted Password Manager](/en/article/bitwarden-self-host/)
+- [Cloudflare R2: 10GB Free Object Storage vs S3](/en/article/cloudflare-r2-storage/)
+- [Self-Hosted Backup Guide: The 3-2-1 Rule](/en/article/selfhost-backup-strategy/)

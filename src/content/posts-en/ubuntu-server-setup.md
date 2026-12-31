@@ -10,6 +10,15 @@ coverAlt: "Server room with neatly arranged racks and network equipment"
 zhSlug: "ubuntu-server-setup"
 ---
 
+> **Bottom line**: Spend the first ~20 minutes on a new Ubuntu server on these 10 steps — updates, non-root user, SSH keys, firewall, auto-updates, Docker, Fail2ban, swap, monitoring — before installing apps. **Who it's for**: anyone spinning up a VPS for self-hosting or deploying sites/APIs.
+
+| Item | Details |
+|---|---|
+| System | Ubuntu Server (22.04 / 24.04 LTS, etc.) |
+| Price | Free and open source; server cost extra |
+| License | Mostly GPL and other open-source licenses |
+| How | Run each step over SSH; one-shot script at the end |
+
 A fresh Ubuntu Server is a blank page. The default install is functional but it is **not** production-ready: it ships with `root` SSH enabled on a public port, no firewall, no time sync, no auto-updates, and only the most basic monitoring. The first 30 minutes you spend hardening it will save you hours of incident response later.
 
 This guide walks through the **10 things I do on every new Ubuntu server** before I install the first application. Whether you are spinning up a VPS for a hobby project, a Docker host for self-hosted apps, or a production box, this checklist applies.
@@ -669,3 +678,25 @@ A hardened server is the foundation of every reliable deployment. In this guide 
 Plus a **one-line setup script** that runs all ten steps unattended, with sensible defaults and environment-variable overrides for the username, port, timezone, and swap size.
 
 The next step is to put your server to work. If you want inspiration, check out our tutorials on [Immich self-hosted photo backup](/en/article/immich-photo-backup/)), [Jellyfin media server](/en/article/jellyfin-media-server/)), [Ollama local LLMs](/en/article/ollama-local-llm/)), and [Cloudflare R2 object storage](/en/article/cloudflare-r2-storage/)). Happy hosting! 🐧
+
+## FAQ
+
+### Which setup steps come first?
+By risk: SSH key login, firewall, automatic security updates and a non-root user are the must-dos; Docker, swap and monitoring as needed.
+
+### What should I check before disabling SSH password login?
+Make sure your public key is installed and actually logs you in first — once `PasswordAuthentication no` takes effect, a bad key locks you out. Same caution for the one-shot script.
+
+### What servers does this checklist fit?
+A fresh VPS, a home mini-PC, or any Ubuntu Server about to host apps or sites — about 20 minutes, with a one-shot script at the end.
+
+## Related
+
+- [Docker Compose Tutorial](/en/article/docker-compose-tutorial/)
+- [Uptime Kuma: Free Self-Hosted Monitoring](/en/article/uptime-kuma-monitor/)
+- [22 Self-Hosted Open Source Apps](/en/article/self-host-apps/)
+
+## Resources
+
+- Ubuntu Server: https://ubuntu.com/server
+- Ubuntu documentation: https://documentation.ubuntu.com/

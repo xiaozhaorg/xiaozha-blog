@@ -13,6 +13,15 @@ coverAlt: "A humanoid robot sitting on a wooden bench by a window, reading a tab
 zhSlug: "geo-llms-txt"
 ---
 
+> **One-line verdict**: Getting cited by AI comes down to three things: allow AI search citation crawlers, give AI a site briefing via llms.txt, and publish content with real information value. **Who it's for**: personal bloggers and docs-site owners who want to show up in ChatGPT, DeepSeek, and other AI answers.
+
+| Item | Details |
+|---|---|
+| Applies to | Personal blogs, docs sites, content sites |
+| Cost | Free; configuration only, about an hour |
+| Spec | llms.txt spec at llmstxt.org |
+| Deployment | Put llms.txt at the site root; declare crawler rules explicitly in robots.txt |
+
 When people hit a problem these days, the first move is increasingly not opening Google. It is asking ChatGPT, DeepSeek, or Perplexity.
 
 That creates a new problem for personal blogs. Traditional SEO is about ranking in a list of search results. Being cited inside an AI answer follows a different logic. Your post can rank first on Google and still never get quoted by an AI — because the crawler never read your site, or read it and still could not tell what the site is about.
@@ -274,9 +283,6 @@ llms.txt and robots.txt have a **recognition cycle of roughly 2-4 weeks** — AI
 
 Nor is it a rescue. The underlying logic of AI citation is "your content is more credible after cross-source verification." llms.txt only makes it easier for AI to find and read you as a source. Weak content stays weak no matter how it is configured; strong content gets the best return from this one hour of work.
 
----
-
-**Related reading**: this extends the site's SEO series — see [Astro bilingual site SEO pitfalls](/en/article/astro-seo-pitfalls/) for traditional search optimization. To run the site itself on a free tier, see [building a navigation site on Cloudflare Pages](/en/article/cloudflare-navigation-site/), and for acceleration in China, [Cloudflare China acceleration](/en/article/cloudflare-ip-optimization/).
 
 ---
 
@@ -284,3 +290,23 @@ Nor is it a rescue. The underlying logic of AI citation is "your content is more
 
 - [llmstxt.org](https://llmstxt.org/)
 - [Rich Results Test](https://search.google.com/test/rich-results)
+
+## FAQ
+
+### Does adding llms.txt guarantee AI citations?
+
+No. It only makes your site easier for AI to find and understand, with a recognition cycle of roughly 2-4 weeks. Citations ultimately depend on content quality and cross-source credibility.
+
+### Does blocking GPTBot stop ChatGPT from citing me?
+
+No. GPTBot is a training crawler; ChatGPT search citation uses OAI-SearchBot. Block training crawlers and allow citation crawlers — the two are independent.
+
+### Should llms.txt list every page on my site?
+
+No. List roughly the top 5% of your content plus navigation pages; link order acts as weighting, and dumping every URL dilutes the focus.
+
+## Related reading
+
+- [Astro Bilingual SEO: 5 Pitfalls to Avoid](/en/article/astro-seo-pitfalls/)
+- [Free Navigation Site with Pages and WebStack](/en/article/cloudflare-navigation-site/)
+- [Cloudflare Fast IPs: Speed Up China Access](/en/article/cloudflare-ip-optimization/)

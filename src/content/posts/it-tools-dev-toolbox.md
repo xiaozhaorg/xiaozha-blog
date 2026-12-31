@@ -13,6 +13,15 @@ coverAlt: "在线开发者工具箱界面示意图，展示分类导航与多种
 enSlug: "it-tools-dev-toolbox"
 ---
 
+> **一句话结论**：IT-Tools 把 86 个常用小工具装进一个页面，纯前端运行、数据不出浏览器，官网直接用也能一行 Docker 自建。**适合谁**：经常要转 Base64、算哈希、格式化 JSON，又不想每次搜广告工具站的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Web（浏览器本地运行） |
+| 价格 | 免费开源 |
+| 开源协议 | GPL-3.0 |
+| 部署方式 | 官网直接用，或 Docker 一行命令自建 |
+
 转个 Base64、算个 MD5、格式化一下 JSON，你是不是也这样：先搜"在线工具"，点进一个满是广告的站，找个输入框还要先关掉三个弹窗？
 
 更烦的是这类工具站，你永远记不住上次用的是哪个域名。下次要用，重新搜一遍，又是一堆陌生网站。有的还偷偷把你的数据传到服务器——一段密钥、一个 token，你敢往里贴吗？
@@ -28,6 +37,10 @@ enSlug: "it-tools-dev-toolbox"
 官网是 [it-tools.tech](https://it-tools.tech)，打开就能用，不用注册、不用登录。它用 Vercel 持续部署，页面干净，没有那些烦人的广告位。
 
 关键是**纯前端**：绝大多数工具在本地浏览器里算，你贴进去的文本、密码、密钥不会上传到服务器。这点对处理敏感数据很重要。
+
+!IT-Tools 界面，左侧分类导航与工具卡片
+
+*IT-Tools 的分类导航与工具列表（图源：官方仓库 banner 中的界面截图）*
 
 ## 它装了哪些工具
 
@@ -107,3 +120,9 @@ docker run -d --name it-tools --restart unless-stopped -p 8080:80 ghcr.io/corent
 ---
 
 还在为每个小操作搜网站、关弹窗？把 IT-Tools 装进 NAS，86 个工具一次配齐，用完再也不用找。觉得有用点个赞，评论区说说你最常用哪个工具。
+
+## 相关推荐
+
+- [NewsNow 热榜聚合：八个平台一页刷完](/article/newsnow-hot-news-aggregator/)
+- [Snow Shot 截图工具：本地 OCR 不联网](/article/snow-shot-screenshot-tool/)
+- [Stirling PDF 自托管工具箱：文件不外传](/article/stirling-pdf-toolbox/)

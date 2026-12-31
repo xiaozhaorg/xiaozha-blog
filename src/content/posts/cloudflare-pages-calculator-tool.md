@@ -14,6 +14,15 @@ coverAlt: "代码编辑器界面显示计算器项目代码"
 enSlug: "cloudflare-pages-calculator-tool"
 ---
 
+> **一句话结论**：纯前端多功能计算器（房贷、个税、BMI、日期、单位换算）部署到 Cloudflare Pages，零成本上线、还能接广告。**适合谁**：想低成本试水工具站副业的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 浏览器（HTML/CSS/JS 纯前端）+ Cloudflare Pages |
+| 价格 | 免费（Pages 免费额度内） |
+| 开源协议 | 自写代码，协议自定 |
+| 部署方式 | GitHub 连接 Pages，推送自动部署 |
+
 想做个在线工具站赚点广告费，一算账——买服务器、租域名、配环境，还没赚到钱先投一笔，就算了？
 
 其实用 Cloudflare Pages，零成本就能把一个工具站跑起来。
@@ -136,3 +145,27 @@ calculator-tool/
 用 Cloudflare Pages 部署工具站，成本为零，上手简单，适合想做副业但不想投入太多精力的小伙伴。关键是先做一个实用的工具，然后持续优化和推广。
 
 有什么问题欢迎留言讨论。
+
+## 常见问题
+
+### 做这个计算器站要花多少钱？
+
+零成本起步。代码是纯前端，托管在 Cloudflare Pages 免费额度内；想绑自己的域名才需要买域名。
+
+### 不会框架能做吗？
+
+能。文章里用的就是原生 HTML/CSS/JS，不用 Vue 或 React，代码体积小、加载快，照着模块拆文件即可。
+
+### 工具站靠什么赚钱？
+
+主要靠搜索流量加广告：先把每个工具页的标题、描述和移动端体验做好，流量稳定后再接 AdSense 等广告联盟。
+
+## 资源汇总
+
+- Cloudflare Pages 官方文档：https://developers.cloudflare.com/pages/
+
+## 相关推荐
+
+- [在线图片压缩工具：Cloudflare Pages 部署](/article/cloudflare-image-compressor/)
+- [共享倒计时器搭建：Cloudflare Pages 免费](/article/cloudflare-shared-countdown/)
+- [Vercel 与 Cloudflare Pages 对比](/article/vercel-vs-cloudflare/)

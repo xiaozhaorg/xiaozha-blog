@@ -14,9 +14,22 @@ coverAlt: "Actual Budget dividing monthly income into budget envelopes, with dat
 zhSlug: "actual-budget-local-first"
 ---
 
+> **Bottom line**: Actual Budget is a free, open-source envelope-budgeting app — your budget lives on your own devices, works offline, and needs no account or subscription. **Who it's for**: anyone who wants to budget seriously without handing their transaction history to a cloud service.
+
+| Item | Details |
+|---|---|
+| Platforms | Windows / macOS / Linux desktop; web app on phones |
+| Price | Free and open source (optional PikaPods hosting for a small monthly fee) |
+| License | MIT |
+| Deployment | Install the desktop app, or self-host the Docker sync server |
+
 Budgeting has an awkward bargain at its core: to find out where your money goes, you first hand your entire transaction history to some company's cloud — and pay a monthly subscription for the privilege, with your own history held hostage if you stop. Financial data is about the last thing you should casually outsource.
 
 Actual Budget takes the opposite route. It's a free, open-source budgeting app with no account to create and no subscription to pay: your budget lives on your own devices and works offline. The project says over 140,000 people use it, and the community ships a new release every month.
+
+![Actual Budget main budget view](/images/actual-budget-local-first-shot1.webp)
+
+*Actual Budget's main budget view: money assigned to category envelopes month by month (source: official site, actualbudget.org)*
 
 ## The difference: envelope budgeting
 
@@ -56,3 +69,23 @@ In short: if you want to budget seriously without handing your financial data an
 
 Website: https://actualbudget.org
 Repository: https://github.com/actualbudget/actual
+
+## FAQ
+
+### Is Actual Budget free? Is it a YNAB alternative?
+
+Yes — free and open source, no subscription. It uses the same envelope-budgeting method as YNAB and even ships a YNAB import tool, so existing users can migrate their budget instead of starting over.
+
+### How do I install Actual Budget?
+
+For a single computer, just install the Windows/macOS/Linux desktop app. For phone entry and multi-device sync, run the official Docker sync server (port 5006 by default) and add the web app to your phone's home screen; if you'd rather not touch a command line, the project recommends PikaPods hosting.
+
+### Where does my data live, and does it work offline?
+
+On your own devices, and yes, it works offline. With a self-hosted sync server you can enable end-to-end encryption so even the server can't read your budget. The trade-off: backups are on you, and a forgotten encryption password is unrecoverable.
+
+## Related reading
+
+- [Wallos: Self-Hosted Subscription Tracking](/en/article/wallos-subscription-tracker/)
+- [22 Self-Hosted Open Source Apps Worth Running](/en/article/self-host-apps/)
+- [Paperless-ngx: Scan It In, Search It Later](/en/article/paperless-ngx-documents/)

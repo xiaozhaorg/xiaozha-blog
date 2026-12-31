@@ -47,7 +47,7 @@ enSlug: "newsnow-hot-news-aggregator"
 
 对只想"一页看完今天热榜"的人，它解决的就是"入口干净、一次刷完"这一件事。
 
-![NewsNow 界面，多个平台热榜卡片并排展示](/images/newsnow-hot-news-aggregator-shot1.webp)
+!NewsNow 界面，多个平台热榜卡片并排展示
 *NewsNow 热榜界面。图源：官方仓库*
 
 ## 怎么部署

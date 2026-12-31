@@ -13,6 +13,15 @@ coverAlt: "Browser-based PDF toolkit interface with local file processing, no se
 zhSlug: "pdfcraft-browser-pdf-tools"
 ---
 
+> **Bottom line**: PDFCraft is an open-source PDF toolkit that runs entirely in your browser — merge, split, compress, convert and encrypt locally via WebAssembly, with not a single byte uploaded. **Who it's for**: anyone handling sensitive PDFs like contracts or ID scans who does not want to upload them to a stranger's site or install software.
+
+| Item | Details |
+| --- | --- |
+| Platform | Web browser (use online, or self-host) |
+| Price | Free and open source |
+| License | AGPL-3.0 |
+| Deployment | Online / Docker / static hosting (Vercel, Netlify, Cloudflare Pages, etc.) |
+
 A contract, an ID scan, a financial report need compressing — would you upload them to one of those free PDF sites?
 Did you stop to think how long the file sits on their server, or whether it gets used for training?
 You want something you can trust, but the good tools are paid and the free ones are half-broken?
@@ -44,6 +53,10 @@ Lots of tools. Here are the common ones by the README's categories:
 A nice detail: standard-angle rotation preserves form fields, bookmarks, internal links, attachments, and metadata — things many tools destroy on rotation.
 
 **On the tool count**, the two official sources disagree, so here's the honest version: the repo description says "90+ tools," the README body says "80+ tools." Check the repo and live site for the actual current number — I won't pick one for them.
+
+![PDFCraft workflow editor chaining merge and compress nodes](/images/pdfcraft-browser-pdf-tools-shot1.webp)
+
+*The PDFCraft workflow editor: chain operations like merge and compress into a pipeline. Source: [official repository README](https://github.com/PDFCraftTool/pdfcraft)*
 
 ## How to use it
 
@@ -118,3 +131,9 @@ The responsive web UI opens on a phone browser. But PDF processing is resource-h
 ---
 
 Dare to process your next PDF without uploading it? Use PDFCraft in your own browser — not a byte leaves the device. Found it useful? Tell me which PDF tool you use most in the comments.
+
+## Related reading
+
+- [Stirling PDF: A Self-Hosted PDF Toolbox](/en/article/stirling-pdf-toolbox/)
+- [Paperless-ngx: Scan It In, Search It Later](/en/article/paperless-ngx-documents/)
+- [Filee: Convert 270 Formats Locally by Drag and Drop](/en/article/filee-drag-drop-converter/)

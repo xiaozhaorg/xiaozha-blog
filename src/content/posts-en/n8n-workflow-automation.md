@@ -10,6 +10,15 @@ coverAlt: "Laptop with data charts on office desk"
 zhSlug: "n8n-workflow-automation"
 ---
 
+> **Bottom line**: n8n is a self-hostable workflow automation tool with 400+ integrations and a visual drag-and-drop editor — free unlimited executions when self-hosted, the open Zapier alternative. **Who it's for**: anyone hitting Zapier's task limits, unwilling to route business data through a third-party SaaS, or needing custom code in their automations.
+
+| Item | Details |
+|---|---|
+| Platform | Web (self-hosted service) |
+| Price | Free unlimited executions self-hosted; cloud pricing on the official site |
+| License | Sustainable Use License (fair-code, see official site) |
+| Deployment | Docker Compose; PostgreSQL + Redis recommended for production |
+
 You've probably built a Zapier automation before: "When I get an email → create a row in a spreadsheet." It works — until you hit the free tier's 100-task limit, run up against the 50-workflow cap on the paid plan, or wonder why a third-party SaaS needs to see every piece of data flowing through your business.
 
 **n8n** is the answer to all of those complaints: a fair-code, self-hostable workflow automation tool with **400+ integrations**, a visual drag-and-drop editor, and — because it runs on your own server — **no per-workflow task limits and no data that leaves your infrastructure**. It's the open-source Zapier alternative that developers actually enjoy using.
@@ -17,6 +26,10 @@ You've probably built a Zapier automation before: "When I get an email → creat
 This complete tutorial covers what n8n is, the core concepts, Docker deployment with PostgreSQL and Redis, and three real-world workflow examples you can build today: scheduled RSS to Telegram, a webhook that writes form data to a database, and an AI-powered article summarizer.
 
 ---
+
+![n8n workflow canvas with connected trigger and processing nodes](/images/n8n-workflow-automation-shot1.webp)
+
+*n8n's node canvas editor (source: official repository)*
 
 ## What Is n8n and Why Self-Host It?
 
@@ -476,3 +489,29 @@ By now you can:
 The fastest way to learn is to pick one boring task you do by hand every week — copying data between apps, checking a feed, forwarding notifications — and automate it in n8n tonight. Start with the RSS → Telegram example; it's the smallest workflow that teaches you triggers, expressions, and credentials in one go.
 
 n8n is one of the stars of the [self-hosted app ecosystem](/en/article/self-host-apps/)). If you're deploying it on a fresh server, our [Ubuntu setup guide](/en/article/ubuntu-server-setup/)) and [Docker Compose tutorial](/en/article/docker-compose-tutorial/)) will get you to the finish line, and a [Cloudflare Tunnel](/en/article/cloudflare-tunnel-tutorial/)) gives you a safe public URL. Happy automating! ⚙️
+
+## FAQ
+
+### How do I install n8n?
+
+Docker Compose — this guide includes a production setup with PostgreSQL and Redis. Get `WEBHOOK_URL` right, and never change `N8N_ENCRYPTION_KEY` after generating it.
+
+### Is n8n free?
+
+Self-hosted n8n is free with unlimited executions and workflows. It uses the Sustainable Use License (fair-code): personal and internal use is fine; check the official terms for commercial resale scenarios.
+
+### n8n vs Zapier vs Node-RED?
+
+Pick n8n for unlimited executions and data ownership, Zapier for maximum integrations with zero maintenance, and Node-RED for hardware sensors and MQTT.
+
+## Resources
+
+- [n8n official site](https://n8n.io/)
+- [GitHub repository](https://github.com/n8n-io/n8n)
+
+## Related
+
+- [Docker Compose Tutorial: Container Orchestration in 5 Min](/en/article/docker-compose-tutorial/)
+- [Self-Hosted Backup Guide: The 3-2-1 Rule](/en/article/selfhost-backup-strategy/)
+- [Tailscale vs Cloudflare Tunnel: Which to Choose](/en/article/tailscale-vs-cloudflare-tunnel/)
+

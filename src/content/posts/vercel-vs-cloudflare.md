@@ -15,6 +15,15 @@ coverAlt: "云朵与服务器机房的云计算部署概念图"
 enSlug: "vercel-vs-cloudflare"
 ---
 
+> **一句话结论**：Vercel 赢在 Next.js/React 深度整合和开发体验，代价是免费档 100GB 带宽和禁止商用；Cloudflare Pages 赢在无限带宽、全球节点和免费额度，代价是生态更底层。**适合谁**：在两者之间选静态站/前端部署平台的个人开发者和小团队。
+
+| 项目 | 内容 |
+|---|---|
+| 对比对象 | Vercel vs Cloudflare Pages |
+| 价格 | 都有免费档（带宽/构建/商用限制见正文） |
+| 开源协议 | 均为商业云平台，非开源 |
+| 部署方式 | 连接 Git 仓库，推送自动部署 |
+
 最近几年部署过静态站的人，多半都纠结过同一个问题：**Vercel** 还是 **Cloudflare Pages**。两者个人项目都免费，都接 Git 仓库、推送即部署，都承诺全球边缘分发和自动 HTTPS。
 
 2026 年到底该用哪个？老实说：**看项目**。Vercel 是 Next.js 和重 React 应用的天然归属；Cloudflare Pages 是带宽无限、由 Workers 驱动的劳力模范，内容型站点和流量突发的站点用它更香。
@@ -224,3 +233,25 @@ Pages Functions 就是 Workers 的简化封装，`functions/` 目录下的文件
 如果还在纠结，一个简单的判断：**你的站主要给人看内容，还是给人用功能？** 看内容选 Cloudflare Pages，用功能（尤其 Next.js）选 Vercel。
 
 本站用的就是 Cloudflare Pages，配合 R2 做存储。相关部署细节可以看《Cloudflare Workers 免费搭建个人博客》和《Cloudflare 数据层三件套》。
+
+## 常见问题
+
+### Vercel 和 Cloudflare Pages 哪个免费额度大？
+Cloudflare Pages 免费带宽无限、商用不禁；Vercel Hobby 免费带宽 100GB/月且禁止商业使用。构建次数、函数调用等细项见正文对比表，最新口径以两家官网为准。
+
+### 个人博客选 Vercel 还是 Cloudflare Pages？
+纯静态内容站选 Cloudflare Pages 更省心，尤其域名已经在 Cloudflare；Next.js 重应用、要用 ISR 等框架特性选 Vercel。
+
+### 能不能两个都用？
+可以。常见做法是主站放一家、另一个放预览或备用，或者按项目分：内容站走 Pages，Next.js 应用走 Vercel，域名 DNS 统一管理即可。
+
+## 相关推荐
+
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)
+- [Astro vs Next.js：2026 静态博客选谁](/article/astro-vs-nextjs/)
+- [Umami 网站统计：开源无 Cookie 零成本部署](/article/umami-zero-cost-analytics/)
+
+## 资源汇总
+
+- Vercel 官网：https://vercel.com
+- Cloudflare Pages 文档：https://developers.cloudflare.com/pages/

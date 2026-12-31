@@ -10,6 +10,15 @@ coverAlt: "Conceptual image of an AI neural network glowing in blue light"
 zhSlug: "gpt56-release"
 ---
 
+> **In one line**: GPT-5.6 comes in three tiers — Sol for heavy work, Terra for everyday use, Luna for cheap high-volume tasks — and starting in the middle is usually the smart move. **Who it's for**: anyone picking an API model tier who does not want to pay for capability they will not use.
+
+| Item | Details |
+|---|---|
+| Models | Sol (flagship) / Terra (balanced) / Luna (budget) |
+| API price | Input $5 / $2.5 / $1, output $30 / $15 / $6 per million tokens (see official pricing) |
+| License | Proprietary commercial models |
+| Access | OpenAI API, same integration pattern as before |
+
 GPT-5.6 is out — and it isn't one model. It's three: Sol, Terra, and Luna.
 
 The names are confusing, and the prices differ. Should you switch from the model you're using now? How do you wire up the API? Which tier actually fits you?
@@ -80,8 +89,28 @@ Sol handles heavy work, Terra handles daily work, Luna handles cheap and fast wo
 
 Which tier are you using? Share your real-world experience in the comments.
 
+## FAQ
+
+### Is GPT-5.6 free?
+
+The API is pay-per-token at the rates above; which tiers are included in ChatGPT subscriptions is listed on OpenAI's official site.
+
+### Which tier should I try first?
+
+Start with Terra: OpenAI positions it at GPT-5.5-level performance for half the price. Move up to Sol for complex coding and long reasoning chains, down to Luna for cheap, high-volume tasks.
+
+### Is migrating to the API much work?
+
+No. Integration follows the same pattern as earlier models, so migration effort is low; see the OpenAI API docs for parameters and examples.
+
 ## Resources
 
 - [OpenAI](https://openai.com)
 - [Official pricing](https://openai.com/api/pricing/)
 - [API documentation](https://platform.openai.com/docs)
+
+## Related reading
+
+- [ChatGPT vs Claude vs Gemini 2026 Compared](/en/article/chatgpt-vs-claude-vs-gemini/)
+- [2026 Free AI Coding Assistants Compared](/en/article/free-ai-coding-tools-2026/)
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)

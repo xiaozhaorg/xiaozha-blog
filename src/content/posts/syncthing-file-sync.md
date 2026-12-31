@@ -14,6 +14,15 @@ coverAlt: "Syncthing 多设备文件夹自动同步示意图"
 enSlug: "syncthing-file-sync"
 ---
 
+> **一句话结论**：Syncthing 是开源点对点文件同步，指定文件夹后几台设备自动对齐，不注册、不上云、不限容量，代价是两端得同时在线。**适合谁**：台式机加笔记本双持、想把手机照片自动同步到电脑或 NAS、且有一台常开设备当枢纽的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS / Linux / NAS 官方包；安卓用社区 Syncthing-Fork，iPhone 仅第三方客户端 |
+| 价格 | 免费开源，容量上限就是自己的硬盘 |
+| 开源协议 | MPL-2.0 |
+| 部署方式 | 每台设备装客户端，互加设备 ID 后选共享文件夹 |
+
 台式机上改完的表格，到了笔记本上还是昨天那版。手机里拍的照片，电脑相册永远缺最近几张。靠 U 盘和聊天软件来回倒，倒着倒着就分不清哪份是最新的。
 
 上一篇写的 [LocalSend](/article/localsend-file-transfer) 解决的是「临时传一个文件」。如果你要的是「这个文件夹在几台设备上永远一样」，那是 Syncthing 的活：开源的点对点文件同步，指定一个文件夹，它在后台自动把几台设备对齐。
@@ -25,6 +34,10 @@ enSlug: "syncthing-file-sync"
 传输全程 TLS 加密，设备之间直连，文件不经过任何第三方服务器。容量上限就是你自己的硬盘，没有会员等级，也没有「免费空间已满」的弹窗。项目 2013 年就开始了，MPL-2.0 开源，十多年下来一直有人维护，这点比很多昙花一现的同步工具靠谱。
 
 管理界面是个本地网页，浏览器打开 127.0.0.1:8384 就能看同步状态、加设备、选文件夹，不用学命令行。
+
+![Syncthing 本地管理界面：文件夹同步状态与远程设备列表](/images/syncthing-file-sync-shot1.webp)
+
+*Syncthing 的本地管理界面（图源：官网 syncthing.net）*
 
 几个实用的细节：
 
@@ -58,3 +71,23 @@ Syncthing 没有云端替你暂存。手机和电脑错开时间开机，文件�
 - 官网：[syncthing.net](https://syncthing.net)
 - 仓库：[github.com/syncthing/syncthing](https://github.com/syncthing/syncthing)（MPL-2.0 开源）
 - 文档：[docs.syncthing.net](https://docs.syncthing.net)，手机端客户端也在文档的社区列表里
+
+## 常见问题
+
+### Syncthing 免费吗？
+
+免费开源（MPL-2.0），没有会员等级和容量上限，文件在设备间直连传输，不经过第三方服务器。
+
+### 手机能用吗？
+
+安卓用社区维护的 Syncthing-Fork（F-Droid 可下），记得排除电池优化；iPhone 没有官方客户端，第三方应用受 iOS 后台限制，同步可靠性不如安卓。
+
+### 它能代替网盘和备份吗？
+
+不能完全代替。没有云端暂存，两端不同时在线就同步不了；而且同步不是备份，误删和损坏也会同步过去，重要资料仍要另外备份。
+
+## 相关推荐
+
+- LocalSend：手机电脑互传文件，点一下就到
+- [NectarLink：手机通知文件都进电脑](/article/nectarlink-phone-pc-link/)
+- [22个免费软件平替付费工具合集](/article/free-software-collection/)

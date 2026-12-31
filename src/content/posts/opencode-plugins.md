@@ -13,6 +13,18 @@ coverAlt: "OpenCode 终端界面与插件清单，展示 7 个常用插件的用
 enSlug: "opencode-plugins"
 ---
 
+> **一句话结论**：这 7 个 OpenCode 插件分别解决会话中断、上下文膨胀、记忆、多会话、看速度、SSH 和少写代码，别一口气全装，按痛点逐个加。**适合谁**：已经在用 OpenCode 跑长任务、多会话并行，或经常连远程机器改代码的人。
+
+| 项目 | 说明 |
+|---|---|
+| 平台 | OpenCode 终端 TUI（macOS / Windows / Linux，官网另有桌面版）；插件为社区 npm 包 |
+| 价格 | OpenCode 本体免费，模型调用费用取决于所接服务商；各插件收费与否见其仓库 |
+| 开源协议 | OpenCode 本体 MIT；各插件协议见其仓库 |
+| 部署方式 | 本地安装：`opencode plugin add <包名>`，按痛点逐个添加 |
+
+![OpenCode 终端 TUI 会话界面](/images/opencode-plugins-shot1.webp)
+*OpenCode 终端 TUI 的会话界面，本文插件就装在这个界面里。图源：OpenCode 官方仓库 README*
+
 OpenCode 用久了，会碰上几个固定毛病。
 
 会话跑着跑着停了，得手动回去续。上下文越滚越大，token 烧得快又慢不下来。想看当前每秒吐多少 token，没地方看。开了好几个会话，切来切去找不到。SSH 连远程机器改代码，每次都要重连。
@@ -76,10 +88,31 @@ opencode plugin add <包名>
 - 插件不是官方内置功能，出问题先看插件自己的仓库，别提给 OpenCode 主项目。
 - 上下文裁剪这类插件会改变 Agent 看到的内容，行为有变化很正常——发现答非所问，先想是不是裁剪过头了。
 
+## 常见问题
+
+### OpenCode 插件怎么安装？
+
+一条命令：`opencode plugin add <包名>`，包名照本文每个插件标题里写的填。建议按痛点一个一个加，装之前先用 `npm view <包名>` 核一下最新版本，出问题也好定位是哪个插件干的。
+
+### OpenCode 和这些插件免费吗？
+
+OpenCode 本体免费开源（MIT）。本文 7 个是社区插件、经 npm 安装，各自的协议和条款见其仓库；真正可能花钱的是模型调用，费用取决于你接的服务商，以官网和服务商页面为准。
+
+### 这些插件有中文界面吗？
+
+本文核对的 7 个插件官方描述都是英文，是否提供中文界面要看各插件仓库的说明，别默认有。介意的话装之前先去对应包的仓库确认。
+
 ## 资源
 
 - OpenCode 官网：https://opencode.ai/
+- OpenCode 官方仓库：https://github.com/anomalyco/opencode
 - OpenCode 插件文档：https://opencode.ai/docs/plugins/
 - npm 包检索：https://www.npmjs.com/
 
 版本号和描述来自 npm registry，核对日期 2026-12-08。发现哪个用着不对劲，去对应包的仓库提 Issue——别闷头忍着。
+
+## 相关推荐
+
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)
+- [Codex CLI 教程：安装登录跑通（2026）](/article/codex-cli-getting-started/)
+- [MCP 生态盘点 2026：AI 编程工具外挂全解析](/article/mcp-ecosystem/)

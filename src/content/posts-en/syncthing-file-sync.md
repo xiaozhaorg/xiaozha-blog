@@ -14,6 +14,15 @@ coverAlt: "Syncthing keeping a folder in sync across devices"
 zhSlug: "syncthing-file-sync"
 ---
 
+> **Bottom line**: Syncthing is open-source peer-to-peer file sync — pick a folder and your devices keep it identical automatically, no account, no cloud, no capacity cap; the catch is both ends must be online. **Who it's for**: desktop-plus-laptop owners, people auto-syncing phone photos to a PC or NAS, ideally with one always-on device as the hub.
+
+| Item | Details |
+|---|---|
+| Platform | Official builds for Windows / macOS / Linux / NAS; community Syncthing-Fork on Android, third-party only on iPhone |
+| Price | Free and open source; capacity is your own disk |
+| License | MPL-2.0 |
+| Setup | Install on each device, exchange device IDs, choose shared folders |
+
 The spreadsheet you finished on your desktop is still yesterday's version on your laptop. Your computer's photo library is always missing the most recent shots from your phone. Moving things around with USB sticks and chat apps only makes it harder to tell which copy is current.
 
 The previous post, [LocalSend](/en/article/localsend-file-transfer), covers sending one file on the spot. If what you want is "this folder is identical on all my devices, always", that is Syncthing's job: open-source peer-to-peer file synchronization that keeps a chosen folder aligned across devices in the background.
@@ -25,6 +34,10 @@ There is no account and no cloud. Install Syncthing on each device and it genera
 All traffic is TLS-encrypted and goes directly between your devices, never through a third-party server. Your storage cap is your own disk. There is no membership tier and no "free space full" popup. The project started in 2013, is open source under MPL-2.0, and is still actively maintained more than a decade later, which matters for something you trust with your files.
 
 The management UI is a local web page at 127.0.0.1:8384, where you can check sync status, add devices and choose folders. No command line required.
+
+![Syncthing local management UI: folder sync status and remote devices](/images/syncthing-file-sync-shot1.webp)
+
+*Syncthing's local management interface (source: official site syncthing.net)*
 
 A few details worth knowing:
 
@@ -58,3 +71,23 @@ For one-off transfers, LocalSend is enough. For remote access and share links, t
 - Website: [syncthing.net](https://syncthing.net)
 - Repository: [github.com/syncthing/syncthing](https://github.com/syncthing/syncthing) (MPL-2.0)
 - Docs: [docs.syncthing.net](https://docs.syncthing.net), including the community client list for phones
+
+## FAQ
+
+### Is Syncthing free?
+
+Yes — free and open source (MPL-2.0), no tiers or capacity caps, and files move device-to-device without a third-party server.
+
+### Does it work on phones?
+
+Android uses the community Syncthing-Fork (on F-Droid; exclude it from battery optimization). iPhone has no official client, and third-party apps are limited by iOS background rules, so sync is less reliable than on Android.
+
+### Can it replace cloud storage and backups?
+
+Not fully. There's no cloud staging, so nothing syncs while a device is offline; and sync is not backup — deletions and corruption sync too, so important data still needs a real backup.
+
+## Related
+
+- [LocalSend: Send Files Between Phone and PC in One Tap](/en/article/localsend-file-transfer/)
+- [NectarLink: Phone Notifications and Files on Your PC](/en/article/nectarlink-phone-pc-link/)
+- [22 Free Apps That Replace Paid Tools](/en/article/free-software-collection/)

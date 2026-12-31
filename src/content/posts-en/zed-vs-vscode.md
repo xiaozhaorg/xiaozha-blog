@@ -10,6 +10,15 @@ coverAlt: "Color-highlighted program source code in a dark-themed code editor"
 zhSlug: "zed-vs-vscode"
 ---
 
+> **Bottom line**: Zed is a Rust-built, GPU-accelerated editor from the Atom team — noticeably faster than VS Code at startup and with large files, with native collaboration and AI built in. **Who it's for**: developers tired of VS Code sluggishness who use mainstream languages and don't depend on many extensions.
+
+| Item | Details |
+|---|---|
+| Platform | macOS first (Windows/Linux in development; check the official site) |
+| Price | Free and open source |
+| License | GPL-3.0 and others (see the official repo) |
+| Deployment | Download the installer from the official site |
+
 Does VS Code feel sluggish on big projects? Does your fan spin up just opening a repo?
 
 Zed is rewritten in Rust and promises raw speed plus native collaboration. How much faster is it really — and is it worth switching?
@@ -19,6 +28,10 @@ Here is my hands-on take.
 Built by the original Atom team and rewritten in Rust, Zed is all about raw speed and native collaboration. Here is my hands-on take on whether it can really replace VS Code.
 
 This article is a deep, hands-on review of Zed's features, looking at whether it can really replace VS Code.
+
+![Zed editor interface](/images/zed-vs-vscode-shot1.webp)
+
+*The Zed editor (source: official repo zed-industries/zed)*
 
 ## 1. What Are the Core Features?
 
@@ -84,3 +97,28 @@ Zed is an editor worth getting excited about. In terms of performance and collab
 If you're on macOS and mostly work with mainstream languages (Rust, Go, TypeScript, Python), Zed is already good enough to be your daily driver.
 
 For developers who depend heavily on plugins, it's worth holding off and migrating once the ecosystem matures.
+
+## FAQ
+
+### Is Zed free?
+
+Yes — free and open source, downloadable from the official site. AI features connect to OpenAI, Anthropic, or local Ollama models; model costs follow each provider's pricing.
+
+### Does Zed support Chinese?
+
+The UI is primarily English; check the official site for the latest localization status. If you mix Chinese comments with code, pick a font with proper CJK fallback to avoid tofu boxes.
+
+### Can it fully replace VS Code?
+
+It leads on performance, collaboration, and built-in AI, but the extension ecosystem, some language debugging, and SSH remote development still trail VS Code. Mainstream languages with light extension needs: viable as a daily driver. Heavy extension dependence: pair it with VS Code or wait.
+
+## Resources
+
+- [Zed website](https://zed.dev)
+- [Zed official repo](https://github.com/zed-industries/zed)
+
+## Related reading
+
+- [Cursor Review: Can It Replace VS Code?](/en/article/cursor-vs-vscode/)
+- [20 Must-Have VS Code Extensions for 2026](/en/article/vscode-extensions-2026/)
+- [ArcMD: A Fast Native Markdown Editor](/en/article/arcmd-native-markdown-editor/)

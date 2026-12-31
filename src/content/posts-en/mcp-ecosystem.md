@@ -10,6 +10,15 @@ ogImage: "/images/mcp-ecosystem-en-real.webp"
 coverAlt: "A humanoid robot sitting on a bench using a tablet"
 ---
 
+> **Bottom line**: MCP is now the de facto plug-in standard for AI coding tools, supported by every mainstream client; start with Context7 plus one database MCP. **Who it's for**: anyone using Claude Code, Cline, or Cursor who wants the AI to look up docs, query databases, or drive a browser.
+
+| Item | Details |
+|---|---|
+| What it is | Model Context Protocol, open-sourced by Anthropic in late 2024, moved to the Linux Foundation in 2025 |
+| Price | The protocol is free; most MCP servers are open source and free |
+| License | See the official site (modelcontextprotocol.io) |
+| How to install | Add servers in your client's MCP panel or config file, often launched via `npx xxx-mcp` |
+
 In the previous post about [Cline in practice](/en/article/cline-tutorial/)), I mentioned MCP integration. This post takes a full tour of the MCP ecosystem — it's now the single most important way to extend AI coding tools.
 
 ## What Exactly Is MCP?
@@ -94,3 +103,29 @@ MCP is moving from "for AI coding tools" to "for all AI applications": browsers,
 ## Summary
 
 The MCP ecosystem is mature enough that it's worth 30 minutes to wire up your main tools: one Context7 plus one database MCP already takes the AI coding experience to another level. To start from zero, go back to [Cline in practice](/en/article/cline-tutorial/)) or the [Claude Code hands-on guide](/en/article/claude-code-tutorial/)) to get a client running first, then add MCPs.
+
+## FAQ
+
+### How do I install MCP?
+
+There is nothing to install for MCP itself — it is a protocol. You add servers in your client's MCP settings (Claude Code, Cline, Cursor, etc.), either in a GUI panel or a JSON config, and servers usually launch via `npx xxx-mcp`.
+
+### Is MCP free?
+
+The protocol is free, and official plus most community MCP servers are free and open source. A few servers wrapping third-party services may inherit those services' pricing — check before installing.
+
+### Is it safe to install MCP servers?
+
+Every MCP server is a permission grant. Stick to trusted sources, scope Filesystem access to the folders you need, and keep human confirmation on for database writes and Git pushes.
+
+## Resources
+
+- [MCP official site](https://modelcontextprotocol.io/)
+- [Official servers repository](https://github.com/modelcontextprotocol/servers)
+
+## Related
+
+- [Agent Skills vs MCP: What's the Difference?](/en/article/agent-skills-vs-mcp/)
+- [Cline: Free Open-Source AI Coding Agent](/en/article/cline-tutorial/)
+- [codebase-memory-mcp: AI Memory for Your Codebase](/en/article/codebase-memory-mcp/)
+

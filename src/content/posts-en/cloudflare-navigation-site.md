@@ -10,6 +10,15 @@ coverAlt: "Browser navigation page showing categorized website links"
 zhSlug: "cloudflare-navigation-site"
 ---
 
+> **Bottom line**: The open-source WebStack navigation template plus free Cloudflare Pages hosting gives you your own bookmark start page in about half an hour, with no server or database. **Who it's for**: anyone whose browser bookmarks have become unmanageable.
+
+| Item | Details |
+|---|---|
+| Platform | Pure static site (HTML/CSS/JS), works on phone and desktop |
+| Price | Free (within the Pages free tier) |
+| License | WebStack is MIT |
+| Deployment | Fork the repo and connect it to Cloudflare Pages |
+
 Bookmarks get messy fast. AI tools, online tools, dev resources all mixed together — finding anything takes forever.
 
 Instead of continuing to fight with your bookmarks, build a navigation site. Today we'll set one up using Cloudflare Pages + WebStack, zero cost.
@@ -32,6 +41,10 @@ Using the open-source **WebStack** project — a pure static navigation site tem
 - **Search built-in**: Quick site search to find targets
 
 **Resources**:
+![WebStack navigation UI: category sidebar with site cards](/images/cloudflare-navigation-site-shot1.webp)
+
+*The WebStack demo navigation interface (source: official WebStackPage repo)*
+
 - WebStack GitHub: https://github.com/WebStackPage/WebStackPage.github.io
 - WebStack Hugo version: https://github.com/shenweiyan/WebStack-Hugo
 - Live demo: https://webstack.cc
@@ -117,3 +130,24 @@ Add Cloudflare Analytics or Umami to track popular links.
 ## Summary
 
 Building a navigation site with Cloudflare Pages costs nothing and takes minutes. It's more efficient than browser bookmarks and more flexible than third-party navigation sites.
+
+## FAQ
+
+### Is this navigation site really free to run?
+
+Yes. WebStack is an MIT-licensed template and Cloudflare Pages hosts it within the free tier — no server to buy; a custom domain is optional.
+
+### Can I set it up without coding?
+
+Yes. Fork the repo, connect it in Pages, then edit the link list in the config file. Push to GitHub and Pages redeploys automatically.
+
+### How is it better than browser bookmarks?
+
+It works on any device from a URL, isn't tied to one browser, categories and search follow your own habits, and you can share the link with a team.
+
+
+## Related
+
+- [Build a Free Blog on Cloudflare Workers](/en/article/cloudflare-workers-blog/)
+- [22 Free Apps That Replace Paid Tools](/en/article/free-software-collection/)
+- [Vercel vs Cloudflare Pages in 2026](/en/article/vercel-vs-cloudflare/)

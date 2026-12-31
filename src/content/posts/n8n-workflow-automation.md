@@ -15,6 +15,15 @@ coverAlt: "办公桌上笔记本电脑与数据图表的工作场景"
 enSlug: "n8n-workflow-automation"
 ---
 
+> **一句话结论**：n8n 是可自托管的工作流自动化工具，400+ 集成可视化拖拽编排，自托管免费无限次执行，是 Zapier 的开源平替。**适合谁**：被 Zapier 任务数上限卡住、不想让业务数据流经第三方 SaaS、需要写代码做定制处理的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Web（自托管服务） |
+| 价格 | 自托管免费无限执行；云版见官网 |
+| 开源协议 | Sustainable Use License（fair-code，见官网） |
+| 部署方式 | Docker Compose，生产建议 PostgreSQL + Redis |
+
 你大概率用过 Zapier："收到邮件 → 在表格里加一行"。挺好用——直到撞上免费版 100 次任务的上限，或者开始琢磨：为什么我业务的每条数据都要流经一个第三方 SaaS？
 
 **n8n** 是这件事的开源答案：400+ 应用集成、可视化拖拽编排、支持自己写代码节点，而且自托管免费无限次执行。
@@ -37,6 +46,10 @@ n8n（读作 "n-eight-n"）是一个工作流自动化平台。你把"触发器 
 
 **选 n8n 的理由**：执行次数不值钱（Zapier 的任务数是最容易超的）、数据不想过第三方、需要写代码做定制处理。
 **选 Zapier 的理由**：集成数量碾压、不想维护任何东西、愿意为省事付钱。
+
+![n8n 工作流画布：触发器和处理节点用线连接](/images/n8n-workflow-automation-shot1.webp)
+
+*n8n 的节点画布编辑器（图源：官方仓库）*
 
 ## 核心概念有哪些？
 
@@ -389,3 +402,29 @@ n8n 的核心价值：**把"无限次执行"和"数据在自己手里"同时给�
 上手路径：Docker Compose 起 PostgreSQL + Redis 版 → 先做定时 RSS → Telegram 建立信心 → 再试 Webhook 写数据库 → 最后玩 AI 节点。四个场景走完，你就知道该拿它自动化什么了。
 
 部署细节配合《Docker Compose 入门到实战》，远程访问看《Tailscale vs Cloudflare Tunnel》，备份照《自托管数据备份完全指南》——n8n 里存着你所有服务的凭证，备份优先级比别的应用高一级。
+
+## 常见问题
+
+### n8n 怎么安装？
+
+Docker Compose 即可，本文给了 PostgreSQL + Redis 的生产版配置。注意 `WEBHOOK_URL` 要填对、`N8N_ENCRYPTION_KEY` 生成后永远别改。
+
+### n8n 免费吗？
+
+自托管免费且无限次执行、无限工作流。授权是 Sustainable Use License（fair-code），个人和内部使用没问题，商业转售等场景看官网条款。
+
+### n8n 和 Zapier、Node-RED 怎么选？
+
+要无限执行加数据自主选 n8n；要最多集成、完全不想维护选 Zapier；主要接硬件传感器和 MQTT 选 Node-RED。
+
+## 资源汇总
+
+- [n8n 官网](https://n8n.io/)
+- [GitHub 仓库](https://github.com/n8n-io/n8n)
+
+## 相关推荐
+
+- [Docker Compose 入门教程：5分钟容器编排](/article/docker-compose-tutorial/)
+- [自托管备份指南：3-2-1 原则防硬盘损坏](/article/selfhost-backup-strategy/)
+- [Cloudflare Tunnel vs Tailscale](/article/tailscale-vs-cloudflare-tunnel/)
+

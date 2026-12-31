@@ -10,8 +10,20 @@ coverAlt: "Color-highlighted program source code in a dark-themed code editor"
 zhSlug: "trae-ide-review"
 ---
 
+> **Bottom line**: Trae is ByteDance's AI-native IDE; Builder mode generates a whole project from a prompt, with strong Chinese support and a low free entry point, while large projects and extensions lag Cursor/VS Code. **Who it's for**: Chinese-speaking developers, rapid prototyping, and small projects.
+
+| Item | Details |
+|---|---|
+| Platform | macOS / Windows (Linux: see official site) |
+| Price | Free-first; quotas per official site |
+| License | Commercial, not open source (VS Code-based) |
+| Setup | Download from the official site; import VS Code/Cursor settings |
 
 Trae is an AI-native IDE from ByteDance. This guide covers its core modes, a demo-scale hands-on run, and the verifiable differences from Cursor. Features and quotas change fast — check the official site for exact figures.
+
+![TRAE IDE window with project entry points and the agent panel](/images/trae-ide-review-shot1.webp)
+
+*TRAE desktop IDE window and agent panel (source: official TRAE docs)*
 
 ## 1. What Core Modes Does Trae Have?
 
@@ -91,3 +103,20 @@ https://www.trae.ai/
 - macOS (Apple Silicon / Intel)
 - Windows
 - Linux (in development)
+
+## FAQ
+
+### Is Trae free?
+It's free-first — no payment needed to start. Exact quotas and paid tiers change often; check the official site.
+
+### How do I install Trae? Is Linux supported?
+Download the macOS (Apple Silicon/Intel) or Windows build from the official site; you can import VS Code/Cursor settings. For Linux, see the official site's latest note.
+
+### Trae or Cursor?
+Trae for Chinese interaction, free entry and Builder-mode prototyping; Cursor for extension ecosystem and large-project maturity. Try both on a real project before switching.
+
+## Related
+
+- [Cursor Review: Can It Replace VS Code?](/en/article/cursor-vs-vscode/)
+- [Codex CLI Guide](/en/article/codex-cli-getting-started/)
+- [What Is TraeWork?](/en/article/traework-intro/)

@@ -14,6 +14,15 @@ coverAlt: "云端服务器机房的蓝色存储阵列灯光"
 enSlug: "cloudflare-cloud-mail"
 ---
 
+> **一句话结论**：Cloud Mail 是基于 Cloudflare Workers 的开源域名邮箱，一个域名就能开无限邮箱地址、收发邮件、推送到 Telegram，不用买服务器。**适合谁**：想拥有 `@你的域名` 专业邮箱的个人和小型项目。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Cloudflare Workers + D1/KV/R2，网页端收发 |
+| 价格 | 免费（在 Cloudflare 免费额度内，个人使用基本够用） |
+| 开源协议 | MIT |
+| 部署方式 | Fork 官方仓库部署到 Workers，或用现成演示站注册体验 |
+
 想拥有一个 `@你的域名.com` 的专业邮箱，一看要买服务器、配邮件服务，成本高、配置还复杂，就放弃了？
 
 这篇给一个完全免费、不用服务器的方案——**Cloud Mail**，基于 Cloudflare 搭建，支持多域名、无限邮箱地址，还能把新邮件推送到 Telegram。能不能用、怎么注册、自己的域名怎么绑，一次讲清。
@@ -60,6 +69,10 @@ Cloud Mail 是一个基于 Cloudflare Workers 构建的免费邮箱服务，它�
 ### 第三步：完成注册
 
 点击「注册」按钮，等待系统创建邮箱账户。
+
+![Cloud Mail 网页邮箱收件箱界面](/images/cloudflare-cloud-mail-shot1.webp)
+
+*Cloud Mail 收件箱：左侧多邮箱切换，右侧邮件列表（图源：官方仓库 maillab/cloud-mail 项目展示图）*
 
 ## 注册完怎么用？
 
@@ -111,3 +124,25 @@ Cloud Mail 是一个基于 Cloudflare Workers 构建的免费邮箱服务，它�
 Cloud Mail 为个人和小型项目提供了一个完美的免费域名邮箱解决方案，无需服务器、0 成本、配置简单，还支持多域名和 TG 推送功能。如果你正在寻找一个轻量级的邮箱方案，不妨试试 Cloud Mail！
 
 > --- 声明：本文基于公开教程整理，免费服务可能随时调整，请以官方最新信息为准。
+
+## 常见问题
+
+### Cloud Mail 免费吗？要服务器吗？
+
+免费且不用服务器，跑在 Cloudflare Workers 上，数据存 D1/KV、附件走 R2，都在免费额度内。免费服务可能有流量限制，重要邮件建议定期导出备份。
+
+### 怎么用自己的域名？
+
+域名先托管到 Cloudflare，再按官方文档配置 Email Routing/MX、SPF、DKIM 记录，并在 Cloud Mail 里添加自定义域名。只想体验也可以先用演示站的现成后缀注册。
+
+### 和自建邮件服务器、付费邮箱比怎么样？
+
+Cloud Mail 成本最低、配置最简单、零维护，适合个人和小型项目；企业和团队对稳定性和信誉要求高，还是付费邮箱或自建更稳妥。
+
+## 相关推荐
+
+- [域名邮箱搭建：免费自定义邮箱指南](/article/domain-email-system/)
+- [自建临时邮箱：Cloudflare 免费部署教程](/article/cloudflare-temp-email/)
+- [2026年免费域名资源合集｜个人开发者建站必备](/article/free-domain-2026/)
+
+**官网/仓库**：[maillab/cloud-mail](https://github.com/maillab/cloud-mail) ｜ [部署文档](https://docs.skymail.ink)

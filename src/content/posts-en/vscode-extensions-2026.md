@@ -10,6 +10,14 @@ coverAlt: "A MacBook with headphones and a music player interface beside it"
 zhSlug: "vscode-extensions-2026"
 ---
 
+> **Bottom line**: 20 VS Code extensions across AI coding, code quality, productivity, themes, and remote development — if you only install three, pick GitLens, Prettier + ESLint, and Remote - SSH. **Who it's for**: anyone setting up VS Code fresh, or trimming a bloated extension list.
+
+| Item | Details |
+|---|---|
+| Coverage | 20 extensions in 5 categories, with install commands and configs |
+| Price | Mostly free; Copilot/Tabnine have paid tiers |
+| Install | `code --install-extension <ID>`, batch script at the end |
+| Sync | Settings Sync covers settings, keybindings, and extensions |
 
 The real power of VS Code comes from its rich extension ecosystem.
 
@@ -32,6 +40,10 @@ Clean, consistent code is easier to read, review, and maintain. These tools keep
 - **ESLint** – JavaScript linting and static analysis.
 - **Stylelint** – Linting for CSS and Less.
 - **SonarLint** – Multi-language code quality checks that catch bugs as you type.
+
+![GitLens commit graph in VS Code](/images/vscode-extensions-2026-shot1.webp)
+
+*The GitLens commit graph (source: official GitLens repo)*
 
 ## 3. Productivity Tools
 
@@ -61,3 +73,28 @@ Whether you're working on a server or a local project, these tools smooth out th
 - **Live Server** – Launch a local development server with live reload.
 
 That's the full list — 20 extensions spanning AI coding, formatting, productivity, themes, and remote development. Whatever you do in VS Code, there's something here to make your editor work harder for you.
+
+## FAQ
+
+### How do I batch-install VS Code extensions?
+
+Every extension installs via `code --install-extension <ID>`; the batch scripts in this article set up a new machine in one run. With Settings Sync on, your extension list syncs automatically too.
+
+### Do too many extensions slow VS Code down?
+
+Yes — each one adds startup time and memory, and they can conflict. Twenty well-chosen extensions beat a hundred random ones; use Profiles to enable project-specific ones per project, and prune unfamiliar entries under `@installed` regularly.
+
+### Free AI completion or Copilot?
+
+Codeium is free and unlimited for individuals; Copilot still leads on completion quality and has a free monthly quota to try. Tabnine's local model suits locked-down corporate projects, and CodeGeeX is an open-source option.
+
+## Resources
+
+- [VS Code website](https://code.visualstudio.com/)
+- [VS Code Marketplace](https://marketplace.visualstudio.com/vscode)
+
+## Related reading
+
+- [Zed Editor Review: How Fast Is It Really?](/en/article/zed-vs-vscode/)
+- [Cursor Review: Can It Replace VS Code?](/en/article/cursor-vs-vscode/)
+- [Git Advanced Tips: 10 Commands Worth Knowing](/en/article/git-advanced-tips/)

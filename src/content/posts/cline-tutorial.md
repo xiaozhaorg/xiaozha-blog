@@ -14,6 +14,15 @@ coverAlt: "两人围在笔记本电脑前讨论代码，一手指向屏幕"
 enSlug: "cline-tutorial"
 ---
 
+> **一句话结论**：Cline 是开源免费的 AI 编程代理，Claude Code 平替——模型任意换、每步操作要你审批，接本地或国内 API 就能做到数据不出境。**适合谁**：预算敏感、代码不能出境、想在 VS Code 里用 Agent 的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | VS Code / Cursor 扩展 |
+| 价格 | 本体免费，只付所选模型的 API 费用（接本地模型零成本） |
+| 开源协议 | Apache-2.0 |
+| 部署方式 | 扩展市场搜索 Cline 安装，再配置模型端点 |
+
 上篇 [Claude Code 实战指南](/article/claude-code-tutorial/) 里说过，预算敏感、要求数据不出境的同学可以选 Cline，这篇就把它展开讲透。
 
 ## 一、Cline 到底是什么？
@@ -69,6 +78,10 @@ Cline 的 API Provider 选 `OpenAI Compatible`，把 Base URL 和 API Key 填上
 
 有海外网络和信用卡的直接选 `Anthropic` 官方端点，模型能力最强（Claude 系列），适合追求上限的同学。数据出境的问题自己权衡。
 
+![Cline 请求执行命令时等待用户批准的界面](/images/cline-tutorial-shot1.webp)
+
+*Cline 执行终端命令前会先请求批准，权限全透明（图源：VS Code 扩展市场 Cline 官方页面）*
+
 ## 五、Plan / Act 双模式怎么用？
 
 Cline 的命令行输入框旁有两个模式开关：
@@ -107,3 +120,25 @@ Cline 原生支持 MCP（Model Context Protocol），配置入口在设置里的
 Cline 的意义在于把"AI 编程代理"从收费墙里解放了出来：模型可换、数据可控、权限透明，配上国内 API 或本地 Ollama 就是一套完全合规的开发环境。
 
 如果你的场景是"代码不想出国"，这套组合拳值得一用；如果你想要最强模型效果，回看 [Claude Code 实战指南](/article/claude-code-tutorial/)。下一篇可以聊聊 MCP 生态大盘点，把 AI 编程工具的"外挂"能力一次讲全。
+
+## 常见问题
+
+### Cline 免费吗？
+
+本体开源免费，你只为自己选的模型 API 付费；接 Ollama 本地模型完全零成本，接国内 API 也就几分钱一次对话。
+
+### 怎么安装？有中文吗？
+
+VS Code 或 Cursor 扩展市场搜索 `Cline`，装安装量最高那个，侧边栏出现图标即可。界面以英文为主，模型回复语言取决于你接的模型，国内模型中文没问题。
+
+### Cline 和 Claude Code 哪个好？
+
+要省、要数据安全选 Cline；要最强模型效果、不在乎出海选 Claude Code。Cline 能力上限受所选模型限制，Claude Code 原生 Claude 最强。
+
+## 相关推荐
+
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)
+- [Ollama 本地部署大模型教程：5 分钟跑起来](/article/ollama-local-llm/)
+- [Codebase Memory MCP 实践](/article/codebase-memory-mcp/)
+
+**官网/仓库**：[cline/cline](https://github.com/cline/cline) ｜ [VS Code 扩展市场](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)

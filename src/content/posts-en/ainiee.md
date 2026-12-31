@@ -10,6 +10,15 @@ coverAlt: "AiNiee interface showing text, image, audio, and video translation ta
 zhSlug: "ainiee"
 ---
 
+> **Bottom line**: AiNiee puts text, image, audio, and video translation in one interface, with one-click glossary extraction, original-format export, and an MCP server so agents can assign it jobs. **Who it's for**: anyone translating games, novels, subtitles, or comics who is tired of switching tools for each type.
+
+| Item | Details |
+|---|---|
+| Platforms | Desktop app (installers on the Releases page) |
+| Price | Free and open source; translation/transcription/image APIs need your own paid keys |
+| License | AGPL-3.0 |
+| Deployment | Download from Releases, configure your API, drag files in |
+
 Translating a game? Install Mtool to extract the text.
 
 Translating a novel? Different tool. Subtitles? Another one. Comics and video? More tools again. Each one means re-entering your API key and rebuilding the glossary. Halfway through, you're exhausted before the translation even starts.
@@ -17,6 +26,10 @@ Translating a novel? Different tool. Subtitles? Another one. Comics and video? M
 Can one tool handle all of it?
 
 **AiNiee** does exactly that: text, image, audio, and video translation in a single interface, drag-and-drop, three steps. Here's what it eats, based on the official README — and which jobs still need a companion tool.
+
+![AiNiee text translation interface](/images/ainiee-shot1.webp)
+
+*AiNiee's text-translation screen: books, documents, subtitles, and game text project types in one view (source: official repo, NEKOparapa/AiNiee)*
 
 ## Can One Interface Really Handle Four Translation Types?
 
@@ -84,3 +97,23 @@ The agent calls AiNiee's translation, transcription, and image-generation abilit
 - MCP connection config: https://github.com/NEKOparapa/AiNiee/blob/main/Backend/MCP.md
 
 Data from the official README, checked 2026-12-08 (6.6k stars, AGPL-3.0, last commit 2026-12-05). Start with an EPUB or a few subtitle files, and only move on to games once the flow works.
+
+## FAQ
+
+### Is AiNiee free?
+
+The software is free and open source (AGPL-3.0), but translation, transcription, and image generation call your own model APIs, which you pay for. Pointing it at a local model (Ollama, LM Studio) avoids that cost.
+
+### How do I install and start using AiNiee?
+
+Download the installer from the repo's Releases page, configure your translation API key, put the source files in a fresh folder, drag it into the window, and hit start. Game text is the exception: extract it first with Mtool, Translator++, or similar, then hand it to AiNiee.
+
+### Does AiNiee have a Chinese interface and docs?
+
+Yes — the interface is in Chinese and the repo ships a Chinese Wiki covering API setup (including DeepSeek) and the MCP features.
+
+## Related reading
+
+- [What Is SiliconFlow? AI Infrastructure Explained](/en/article/siliconflow-intro/)
+- [Shawn AI: Free LLM API Relay, 7000 Credits](/en/article/shawn-ai-free-api/)
+- [Agent Skills vs MCP: What's the Difference?](/en/article/agent-skills-vs-mcp/)

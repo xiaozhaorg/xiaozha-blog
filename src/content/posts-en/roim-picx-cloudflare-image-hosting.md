@@ -13,6 +13,16 @@ coverAlt: "Cloudflare self-hosted image gallery interface with image list, album
 zhSlug: "roim-picx-cloudflare-image-hosting"
 ---
 
+> **Bottom line**: roim-picx builds a free image host on Cloudflare Workers + R2 + D1 — 10 GB storage, batch uploads, albums and stats, with data in your own account. **Who it's for**: bloggers and note-takers who want off public image hosts and already have a Cloudflare account.
+
+| Item | Details |
+|---|---|
+| Platform | Cloudflare Pages + Workers + R2 + D1 |
+| Price | Free within Cloudflare quotas (R2 needs a card on file) |
+| License | Apache-2.0 |
+| Deployment | Fork the repo, deploy via Cloudflare Pages |
+
+
 Upload an image to a public host, and one day the host dies and every post shows a broken image.
 Use object storage directly, and egress fees pile up as your images grow.
 You want a free, stable image host you control — with batch upload and management?
@@ -35,6 +45,10 @@ Free tier (from the README, checked 2026-12-20):
 - 🆓 **Zero-cost deployment**, no server to buy
 
 ⚠️ The live preview is a demo with daily limits and periodic data purges — **don't use it for production**.
+
+![roim-picx upload screen with drag-and-drop and expiry settings](/images/roim-picx-cloudflare-image-hosting-shot1.webp)
+
+*The roim-picx upload screen (source: official roimdev/roim-picx repository)*
 
 ## What it can do
 
@@ -141,3 +155,9 @@ Plain R2 is storage with no management UI, albums, stats, or login. roim-picx ad
 ---
 
 Want a free image host you control? Build roim-picx on Cloudflare — 10GB storage, no egress fees. Found it useful? Tell me your image-hosting setup in the comments.
+
+## Related reading
+
+- [Cloudflare R2: 10GB Free Object Storage vs S3](/en/article/cloudflare-r2-storage/)
+- [Free Image Compressor on Cloudflare Pages](/en/article/cloudflare-image-compressor/)
+- [Syncthing: Sync Folders Without a Cloud Drive](/en/article/syncthing-file-sync/)

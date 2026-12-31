@@ -15,9 +15,22 @@ coverAlt: "绿色电路板上密布的芯片与数据线特写"
 enSlug: "immich-photo-backup"
 ---
 
+> **一句话结论**：Immich 是目前最成熟的自托管相册，AI 人脸识别、智能搜索、手机自动备份都接近 Google Photos，数据全在自己硬盘上。**适合谁**：想摆脱 iCloud/Google Photos 月费、有一台能跑 Docker 的机器的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 服务端 Docker；客户端 iOS / Android / Web |
+| 价格 | 免费开源（自备存储与机器） |
+| 开源协议 | AGPL-3.0 |
+| 部署方式 | Docker Compose，默认端口 2283 |
+
 手机相册大概是普通人最值钱的数字资产，也是被云服务绑得最死的一个。Google Photos 取消了免费无限存储，iCloud 每月收钱，还存在被扫一眼的隐私顾虑。
 
 **Immich** 是目前最成熟的自托管相册方案：AI 人脸识别、按时间/地点/人物搜索、地图视图、手机自动备份，体验已经非常接近 Google Photos，而数据全在你自己硬盘上。
+
+!Immich 网页端与手机端界面，含相册、地图和备份页
+
+*Immich 网页与手机端界面一览（图源：Immich 官方仓库）*
 
 ## Immich 能干什么？
 
@@ -292,3 +305,25 @@ Apple 芯片自动走 Core ML，不用额外配置，装完就比 CPU 快不少�
 Immich 是目前自托管相册的最优解，没有之一。部署本身半小时的事，真正花时间的是首次全库扫描和从 Google Photos 导出迁移——后者取决于你有多少照片。
 
 装好之后记得做两件事：**关掉公开注册**、**配上备份**。前者防陌生人，后者防硬盘坏。相册这东西，丢一次就够后悔一辈子。
+
+## 常见问题
+
+### Immich 免费吗？
+
+软件免费开源（AGPL-3.0），成本是自己机器和硬盘。照片量大时存储才是主要开销，异地备份可用 R2 的 10GB 免费额度起步。
+
+### Immich 怎么安装？
+
+Docker Compose 部署：准备 `.env` 和 `docker-compose.yml`，`docker compose up -d` 后访问 2283 端口注册管理员账号。内存建议 4GB 以上，AI 识别有 GPU 快很多。
+
+### Immich 能替代 Google Photos 吗？
+
+体验已经很接近：人脸识别、自然语言搜图、地图视图、手机自动备份都有。用 Google Takeout 导出再导入即可迁移，注意保留 .json 伴随文件以恢复时间和地点。
+
+官网：[immich.app](https://immich.app/)　仓库：[github.com/immich-app/immich](https://github.com/immich-app/immich)
+
+## 相关推荐
+
+- [Jellyfin 影音库指南：Plex 免费平替](/article/jellyfin-media-server/)
+- [Docker Compose 入门教程：5分钟容器编排](/article/docker-compose-tutorial/)
+- [Cloudflare R2 对象存储：10GB 免费替 S3](/article/cloudflare-r2-storage/)

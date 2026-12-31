@@ -16,6 +16,15 @@ coverAlt: "Snow Shot 截图与标注工具界面示意图"
 enSlug: "snow-shot-screenshot-tool"
 ---
 
+> **一句话结论**：Snow Shot 把截图、本地 OCR 取字、贴图置顶、录屏塞进一个免费开源软件，识别不出本机，不开在线功能就不联网。**适合谁**：经常从聊天记录和文档里抠字、对照参考图写东西，又不想把截图交给在线识别的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS 15+（Mini 版仅 Windows 与 Apple Silicon Mac） |
+| 价格 | 免费开源，无会员版 |
+| 开源协议 | GPL-3.0-or-later |
+| 部署方式 | WinGet / Scoop / Homebrew 一行安装，或 Releases 下载安装包 |
+
 截图本身不麻烦，麻烦的是截完之后。
 
 从聊天记录里截一段报价，想把字抠出来。对着一份文档敲代码，想把参考图钉在旁边。操作错了，想录一遍发给同事。以前这三件事得开三个软件，其中最别扭的是取字——图里带客户名字、带后台数据，交给在线识别心里没底。
@@ -42,6 +51,10 @@ Scoop 走 `scoop bucket add extras` 再 `scoop install extras/snowshot`。Mac �
 
 装完第一件事不是截，是进「全局快捷键」给截图绑个键。之后就是按键 ↓ 框选 ↓ 取字或钉住。
 
+!Snow Shot 全局快捷键设置界面：截图、固定到屏幕、文本识别分别绑键
+
+*Snow Shot 的全局快捷键设置（图源：官网 snowshot.top）*
+
 ## 完整版和 Mini 别下错
 
 官方发两个包，差别不只是体积。
@@ -66,6 +79,10 @@ macOS 要 15 及以上，老系统装不了。在线翻译走的是哔哩哔哩�
 
 免费开源，GPL-3.0-or-later，官网和 Releases 直接下，没有会员版。
 
+### 完整版和 Mini 版怎么选？
+
+拿不准就下完整版：自带 OCR 资源、功能齐全。Mini 砍了二维码、表格、翻译等功能，OCR 模型要自己下，只适合明确只要截图和贴图、且在 Windows 或 Apple Silicon Mac 上的人。
+
 ## 入口
 
 - 官网：https://snowshot.top
@@ -74,3 +91,9 @@ macOS 要 15 及以上，老系统装不了。在线翻译走的是哔哩哔哩�
 - 下载：https://github.com/mg-chao/snow-shot/releases
 - 版本差异：https://github.com/mg-chao/snow-shot/blob/main/docs/snow-shot-releases.md
 - 问题反馈：https://github.com/mg-chao/snow-shot/issues
+
+## 相关推荐
+
+- [22个免费软件平替付费工具合集](/article/free-software-collection/)
+- [IT-Tools 开源工具箱：86 个小工具一次装齐](/article/it-tools-dev-toolbox/)
+- LocalSend：手机电脑互传文件，点一下就到

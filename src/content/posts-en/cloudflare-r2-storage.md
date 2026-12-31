@@ -10,6 +10,15 @@ coverAlt: "Blue storage array lights in a cloud server room"
 zhSlug: "cloudflare-r2-storage"
 ---
 
+> **Bottom line**: Cloudflare R2 gives 10 GB of permanent free storage with zero egress fees and an S3-compatible API, making it a drop-in AWS S3 replacement. **Who it's for**: indie developers storing site images or backups who fear runaway bandwidth bills.
+
+| Item | Details |
+|---|---|
+| Platform | Cloudflare object storage, S3-compatible API |
+| Price | 10 GB free, then $0.015/GB/month, egress $0 |
+| License | Commercial cloud service (clients like rclone are open source) |
+| Deployment | Create a bucket + API token in the dashboard; access via rclone/AWS CLI |
+
 If you have ever shipped an application that stores user uploads, you already know the surprise bill story: storage is cheap, but **egress traffic is what hurts**. A viral image, a popular video, a sudden spike in downloads — and your AWS bill jumps from $5 to $500 overnight.
 
 **Cloudflare R2** is the storage service that flips that model on its head. It is S3-compatible, fast, and — most importantly — charges **zero egress fees**. On top of that, the free tier gives you **10 GB of storage and 10 million Class B operations per month**, which is enough to host a small static site, a photo gallery, or backup files for a side project.
@@ -127,7 +136,7 @@ You can read the `<account_id>` from the endpoint Cloudflare gives you. Every bu
 
 ## How Do You Use rclone?
 
-[`rclone`](https://rclone.org) is the Swiss Army knife of cloud storage. It speaks R2 (and S3, GCS, Azure, Backblaze, etc.) and lets you sync, copy, mount, and encrypt files between any two backends.
+`rclone` is the Swiss Army knife of cloud storage. It speaks R2 (and S3, GCS, Azure, Backblaze, etc.) and lets you sync, copy, mount, and encrypt files between any two backends.
 
 ### Install rclone
 
@@ -478,3 +487,27 @@ Cloudflare R2 is the most cost-effective object storage on the market for any ap
 The free tier alone is enough to host a portfolio site, a personal photo gallery, or backups for a side project. Sign up, create a bucket, and try it — the whole setup takes under five minutes.
 
 If you found this R2 tutorial useful, you might also enjoy our guides on [Cloudflare Tunnel for exposing local services](/en/article/cloudflare-tunnel-tutorial/)) and [Docker Compose for multi-container apps](/en/article/docker-compose-tutorial/)). Happy storing! 🚀
+
+## FAQ
+
+### Is R2 really free? Do I need a card?
+
+The first 10 GB of storage is free and egress is always $0; you only pay (and need a card) beyond the free tier, which most personal use never reaches.
+
+### How hard is migrating from S3?
+
+Easy. R2 speaks the S3 API, so app code only changes endpoint and keys; move existing data with rclone or Cloudflare's migration tool, resumably.
+
+### Can files be served publicly?
+
+Yes — attach a custom domain to the bucket for public, CDN-backed access; keep private files behind presigned, expiring URLs.
+
+## Resources
+
+- Cloudflare R2 docs: https://developers.cloudflare.com/r2/
+
+## Related
+
+- [Cloudflare Data Layer: D1, KV and Queues](/en/article/cloudflare-data-layer/)
+- [roim-picx: Free Image Hosting on Cloudflare](/en/article/roim-picx-cloudflare-image-hosting/)
+- [Cloudflare Tunnel: Expose Your NAS, No Public IP](/en/article/cloudflare-tunnel/)

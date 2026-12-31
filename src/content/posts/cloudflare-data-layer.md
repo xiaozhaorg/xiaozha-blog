@@ -14,6 +14,15 @@ ogImage: "/images/cloudflare-data-layer-real.webp"
 coverAlt: "数据中心服务器机架中密集的线缆与闪烁的指示灯"
 ---
 
+> **一句话结论**：Cloudflare 数据层三件套分工明确——要 SQL 用 D1，要极速读配置用 KV，要排队干活用 Queues，都有免费额度。**适合谁**：用 Workers 写应用、纠结数据往哪存的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Cloudflare Workers 绑定调用（D1 / KV / Queues） |
+| 价格 | 三者都有免费额度，个人项目基本用不完，超出按官方定价 |
+| 开源协议 | Cloudflare 托管服务，非开源 |
+| 部署方式 | Wrangler 创建资源并在 wrangler.toml 里绑定 |
+
 用 Cloudflare Workers 写应用，数据往哪存？关系型数据、键值缓存、消息队列，三类需求三种方案，选错了后期全是坑。
 
 这篇讲清 D1、KV、Queues 各自适合什么、怎么配、怎么在 Worker 里调用，看完就知道该用哪个。
@@ -165,3 +174,25 @@ export default {
 ## 小结
 
 D1 / KV / Queues 补齐了 Worker 应用的"存"能力：关系型、键值、队列各管一摊，全部免费额度起步、无服务器、全球边缘。配上已有的 Workers + R2 + [Tunnel](/article/cloudflare-tunnel/) 教程，一套全栈应用可以在 Cloudflare 上零成本跑起来。
+
+## 常见问题
+
+### D1、KV、Queues 免费吗？
+
+三者都有慷慨的免费额度（D1 存储与读写、KV 操作次数、Queues 消息条数），个人项目基本用不完；超出后按官方定价计费，具体数字以 Cloudflare 定价页为准。
+
+### 怎么选：D1 还是 KV？
+
+要结构化数据和 SQL 查询用 D1（强一致）；配置、缓存、会话这类读多写少用 KV（最终一致、边缘读取快）。耗时任务别塞进请求链路，丢给 Queues 异步处理。
+
+### 怎么在 Worker 里接入？
+
+Wrangler 创建资源后在 `wrangler.toml` 里声明绑定，代码里通过 `env.DB`、`env.BLOG_KV`、`env.MY_QUEUE` 直接调用，D1 用 `prepare().bind().all()` 三段式防注入。
+
+## 相关推荐
+
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)
+- [Cloudflare R2 对象存储：10GB 免费替 S3](/article/cloudflare-r2-storage/)
+- [Cloudflare Tunnel：NAS 内网穿透到公网](/article/cloudflare-tunnel/)
+
+**官方文档**：[Cloudflare D1 入门](https://developers.cloudflare.com/d1/get-started/)

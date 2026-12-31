@@ -13,6 +13,15 @@ coverAlt: "Close-up of an Ubuntu terminal screen showing a green command prompt 
 zhSlug: "gemini-cli-tutorial"
 ---
 
+> **One-line verdict**: Gemini CLI is the most generous free terminal AI coding agent: sign in with a personal Google account for 1,000 requests a day, a 1M-token context, and open source. **Who it's for**: developers who want a zero-cost terminal agent for small edits, lookups, and reading unfamiliar codebases.
+
+| Item | Details |
+|---|---|
+| Platform | Terminal CLI (requires Node.js 20+) |
+| Price | Free 1,000 requests/day with a personal Google account; API key has its own free tier |
+| License | Apache 2.0 (see the official repository) |
+| Deployment | Run via npx, install globally with npm, or Homebrew |
+
 The terminal AI coding space got crowded in 2026, with Claude Code, Codex CLI, and Gemini CLI as the main three. The first two have an entry fee — Claude Code needs a paid Claude subscription, Codex needs a ChatGPT account or API access.
 
 Gemini CLI is the exception: **sign in with a personal Google account and you get 1,000 free requests per day, a 1M-token context window, and it is open source.**
@@ -90,6 +99,11 @@ echo 'export GEMINI_API_KEY="your-key"' >> ~/.bashrc
 ## What Are the Three Core Interactions?
 
 Inside `gemini`, the interaction model resembles Claude Code, with a few of its own conventions:
+
+
+![Gemini CLI terminal interface with chat, file writing, and input box](/images/gemini-cli-tutorial-shot1.webp)
+
+*The Gemini CLI terminal interface (source: official repository google-gemini/gemini-cli)*
 
 **`@` references a file** — feeds it into context without copy-paste:
 
@@ -214,6 +228,25 @@ Gemini CLI is the most generous free option in 2026's terminal AI coding field: 
 
 Install it and start with a zero-risk task like "summarize this project's structure."
 
----
 
-**Related reading**: for the other terminal agent, see [Claude Code walkthrough](/en/article/claude-code-tutorial/). For the full landscape, read [2026 free AI coding tools compared](/en/article/free-ai-coding-tools-2026/) and [ChatGPT vs Claude vs Gemini](/en/article/chatgpt-vs-claude-vs-gemini/). To extend agent capabilities, see [MCP ecosystem and practice](/en/article/mcp-ecosystem/).
+## FAQ
+
+### Is Gemini CLI really free?
+
+A personal Google account gets 1,000 requests per day at 60 per minute, no card required. An agent task often burns a dozen requests, so it suits interactive development rather than unattended batch jobs.
+
+### How do I install Gemini CLI?
+
+Install Node.js 20+ first, then try npx @google/gemini-cli, install globally with npm install -g @google/gemini-cli, or use Homebrew on macOS/Linux. First launch walks you through theme selection and Google sign-in.
+
+### Can Gemini CLI replace Claude Code?
+
+Not fully. Gemini CLI is great value for small edits, lookups, and reading large repos, with built-in Google Search; Claude Code is steadier for cross-file refactors and rigorous reasoning. Installing both and splitting the work is the practical setup.
+
+Official repository: [github.com/google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
+
+## Related reading
+
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)
+- [2026 Free AI Coding Assistants Compared](/en/article/free-ai-coding-tools-2026/)
+- [MCP Ecosystem 2026: Plugins for AI Coding Tools](/en/article/mcp-ecosystem/)

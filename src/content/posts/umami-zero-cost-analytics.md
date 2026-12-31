@@ -14,6 +14,15 @@ coverAlt: "网站访问统计面板示意图，展示访客数、来源与页面
 enSlug: "umami-zero-cost-analytics"
 ---
 
+> **一句话结论**：Umami 是开源、无 Cookie 的网站统计，Docker 自建数据全自主，或 Vercel + Neon 免费额度零成本跑，够看访客、来源和热门页面。**适合谁**：个人博客和小站站长，不想挂 GA、不想弹 Cookie 横幅的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Web（自建服务器或 Vercel/Cloudflare 部署） |
+| 价格 | 软件免费；自建 0 元或免费额度内 0 元 |
+| 开源协议 | MIT |
+| 部署方式 | Docker Compose，或 Fork 后部署到 Vercel + Neon |
+
 网站做起来了，想知道每天到底有没有人看、访客从哪来、点了哪些页面。
 
 挂 Google Analytics 吧，代码一大坨，还满屏 Cookie 弹窗，隐私合规要操心；用国内的统计吧，数据存在别人服务器上，广告味越来越重。
@@ -39,6 +48,10 @@ Umami 是一个开源的 Web 与产品统计平台，主打**隐私优先**—�
 它的定位很清楚：**够用的统计，不给用户添堵**。不像 GA 那样把产品分析、广告归因、受众画像全塞给你，你要的是"有多少人看、从哪来"，它就直接给这些。
 
 仓库数据（核对 2026-12-20）：`umami-software/umami`，**40,907★** / 8,887 fork / MIT 许可 / TypeScript / 最近提交 2026-12-19，项目活跃。
+
+!Umami 统计面板：访客、浏览量、跳出率与来源分布
+
+*Umami 网站统计面板（图源：Umami 官方文档）*
 
 ## 两条路：自建 vs 白嫖
 
@@ -155,3 +168,9 @@ Neon 免费层额度（核对 2026-12-20）：
 想自己掌握网站访问数据、又不想每月花钱，Umami 是当下最省心的选择：Docker 自建数据完全自主，Vercel + Neon 白嫖零成本起步。开始用它之前，记得免费政策会变，把上面几个官方入口收藏好，隔段时间回去确认一次。
 
 有更好的零成本统计组合，欢迎留言告诉我。
+
+## 相关推荐
+
+- [Uptime Kuma：免费自建网站监控](/article/uptime-kuma-monitor/)
+- [Beszel 服务器监控：一个面板看全部](/article/beszel-lightweight-server-monitoring/)
+- [Vercel 与 Cloudflare Pages 对比](/article/vercel-vs-cloudflare/)

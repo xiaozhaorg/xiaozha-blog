@@ -10,6 +10,15 @@ coverAlt: "Data center server rack with blinking network LEDs"
 zhSlug: "cloudflare-tunnel"
 ---
 
+> **Bottom line**: Cloudflare Tunnel dials out from your home network, so your NAS or Raspberry Pi is reachable from anywhere with no public IP and no port forwarding. **Who it's for**: anyone wanting remote access to a home NAS or Home Assistant.
+
+| Item | Details |
+|---|---|
+| Platform | Windows / macOS / Linux (cloudflared client) |
+| Price | Free (bring a domain hosted on Cloudflare) |
+| License | cloudflared is Apache-2.0 |
+| Deployment | Install cloudflared, log in, create a tunnel, write config.yml |
+
 You want to reach your home NAS, Raspberry Pi, or Home Assistant from outside. Then you find out your ISP didn't give you a public IP. Dead end.
 
 Port forwarding is the usual answer — but opening a hole in your router makes you uneasy.
@@ -128,3 +137,24 @@ Caveats:
 
 - cloudflared downloads: https://github.com/cloudflare/cloudflared/releases
 - Cloudflare Tunnel docs: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
+
+## FAQ
+
+### Does it really work without a public IP?
+
+Yes. cloudflared dials out to Cloudflare's edge and builds an encrypted tunnel; public traffic flows back through it, so your router opens no inbound ports.
+
+### Is it free? What do I need?
+
+It's free. You need a domain hosted on Cloudflare and an always-on device at home; HTTPS is provided automatically.
+
+### How is it different from Tailscale?
+
+Tunnel publishes a service on a public hostname anyone can reach (add Access for auth); Tailscale is a private mesh only your devices join. Share publicly with Tunnel, keep it private with Tailscale.
+
+
+## Related
+
+- [Cloudflare Tunnel Tutorial: Free Tunneling Guide](/en/article/cloudflare-tunnel-tutorial/)
+- [Tailscale vs Cloudflare Tunnel: Which to Choose](/en/article/tailscale-vs-cloudflare-tunnel/)
+- [Cloudflare Tunnel Slow? Find the Bottleneck](/en/article/cloudflare-tunnel-slow/)

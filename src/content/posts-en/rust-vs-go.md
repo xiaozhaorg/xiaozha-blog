@@ -10,6 +10,16 @@ coverAlt: "Rows of neatly arranged server racks in a data center computer room"
 zhSlug: "rust-vs-go"
 ---
 
+> **Bottom line**: Pick Go for development speed and team throughput; pick Rust for maximum performance and memory safety if you can pay the learning curve. Many teams use both. **Who it's for**: backend developers choosing a language for a new project, or weighing a move from Go to Rust.
+
+| Item | Details |
+|---|---|
+| Compared on | Language features / performance / concurrency / productivity / use cases |
+| Go fits | Cloud-native, microservices, DevOps tools, fast delivery |
+| Rust fits | Systems programming, edge computing, high-performance middleware |
+| Licenses | Go: BSD-3-Clause; Rust: MIT / Apache-2.0 |
+
+
 Starting a new project — Go or Rust?
 
 Go is simple, quick to learn, strong on concurrency, and nearly the default for cloud-native work. Rust offers memory safety and top-tier performance, but the learning curve is steep. Both camps can list plenty of reasons, so how do you actually decide?
@@ -106,3 +116,25 @@ There's no best language — only the best fit for the job.
 If you value development speed and team throughput, Go is the better choice. If you need extreme performance and memory safety and are willing to invest in the learning curve, Rust pays off in the long run.
 
 For full-stack developers, the recommendation is to learn both: use Go to stand up services quickly, and reach for Rust for performance-critical modules.
+
+Official sites: [go.dev](https://go.dev) · [rust-lang.org](https://www.rust-lang.org)
+
+## FAQ
+
+### Which is faster, Rust or Go?
+
+Rust has the higher ceiling and no GC pauses, but in real workloads the bottleneck is usually the database or network, where the gap can vanish. Check Benchmarks Game data instead of memorizing multipliers.
+
+### Should a beginner learn Rust or Go first?
+
+Go first. The syntax is small and you can ship a service within a week; Rust's ownership and borrow checker are a steeper climb, worth it when performance demands it.
+
+### Go or Rust for backend microservices?
+
+Default to Go — its concurrency model, standard library and compile speed target exactly that. If one component becomes a hotspot, write that module in Rust; FFI on both sides is mature.
+
+## Related reading
+
+- [Zed Editor Review: How Fast Is It Really?](/en/article/zed-vs-vscode/)
+- [20 Must-Have VS Code Extensions for 2026](/en/article/vscode-extensions-2026/)
+- [Docker Compose Tutorial: Container Orchestration in 5 Min](/en/article/docker-compose-tutorial/)

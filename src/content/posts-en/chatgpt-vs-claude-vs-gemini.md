@@ -10,6 +10,15 @@ coverAlt: "A close-up of a glowing AI chip on a circuit board, symbolizing the c
 zhSlug: "chatgpt-vs-claude-vs-gemini"
 ---
 
+> **Bottom line**: there is no single best model, only the best fit — Claude for coding and writing, ChatGPT for all-round ability and ecosystem, Gemini for value and video understanding. **Who it's for**: developers and creators deciding which subscription to pay for, or which second model to pair with their main one.
+
+| Item | Details |
+|---|---|
+| Compared | ChatGPT (GPT family) / Claude / Gemini flagships |
+| Dimensions | Coding, reasoning, writing, multimodal, API pricing |
+| Pricing | Subscriptions and API rates change often; check each official pricing page |
+| Access from China | All three are restricted on direct connections; consider relays, local models, or domestic alternatives |
+
 All three flagships claim to be the best, and none of them is cheap. Whether the subscription is worth it depends on what you mainly use it for.
 
 Worried about picking the wrong one for coding? Want an all-rounder without wasting money? This guide skips the benchmark numbers and looks at the trade-offs across five dimensions: coding, reasoning, writing, multimodal, and price. Model versions and pricing change constantly — the official links at the end let you verify before you pay.
@@ -112,22 +121,36 @@ A good approach is to choose your primary AI based on your main use case, and su
 
 For developers, the Claude + GPT-5.6 combination covers nearly all needs.
 
-[Previous: Claude Sonnet 4 Full Analysis — Coding Ability at the Top, Claude Code Explained](/article/claude-sonnet-4/)
-[Next: Logging into BT Panel Returns 404](/article/bt-panel-404/)
+[Previous: Claude Sonnet 4 Full Analysis — Coding Ability at the Top, Claude Code Explained](/en/article/claude-sonnet-4/)
+[Next: Logging into BT Panel Returns 404](/en/article/bt-panel-404/)
 
 - **Author:** [Xiaozha Blog](/about)
-- **Link:** [https://xiaozha.org/article/chatgpt-vs-claude-vs-gemini](https://xiaozha.org/article/chatgpt-vs-claude-vs-gemini)
+- **Link:** https://xiaozha.org/article/chatgpt-vs-claude-vs-gemini
 - **License:** This article is licensed under CC BY-NC-SA 4.0. Please credit the original source when reposting.
 
 **Resources**
 - ChatGPT: https://chatgpt.com/ ｜ Pricing: https://openai.com/api/pricing/
 - Claude: https://claude.ai/ ｜ Pricing: https://www.anthropic.com/pricing
 - Gemini: https://gemini.google.com/ ｜ Pricing: https://ai.google.dev/gemini-api/docs/pricing
-- Local deployment (free, data stays on your machine): [Ollama guide](/article/ollama-local-llm/)
+- Local deployment (free, data stays on your machine): [Ollama guide](/en/article/ollama-local-llm/)
+
+## FAQ
+
+### For coding, should I pick ChatGPT, Claude, or Gemini?
+
+Claude for cross-file refactoring and architecture understanding, GPT for everyday coding tasks and tooling ecosystem, Gemini for reading very long codebases. Running your own real code through all three beats any ranking table.
+
+### Which one is cheapest or best value?
+
+Gemini pricing is usually the most aggressive, so everyday chat and simple tasks tend to cost less there. Rates change quarterly — check the official pricing pages linked above, and count input and output tokens separately.
+
+### What if I can't access them from China?
+
+All three are restricted on direct connections. Options: an API relay (watch stability and privacy), local open models via Ollama, or domestic alternatives such as DeepSeek, Kimi, and Qwen.
 
 ## Related Articles
 
-- [Claude Code: the AI coding agent in your terminal](/article/claude-code-tutorial/)
-- [NextChat: deploy your own AI assistant in one click](/article/nextchat-deploy-guide/)
-- [VS Code + OpenAI Codex: deep integration](/article/vscode-codex-integration/)
-- [Trae IDE: is ByteDance's AI-native editor worth it?](/article/trae-ide-review/)
+- [Claude Code: the AI coding agent in your terminal](/en/article/claude-code-tutorial/)
+- [NextChat: deploy your own AI assistant in one click](/en/article/nextchat-deploy-guide/)
+- [VS Code + OpenAI Codex: deep integration](/en/article/vscode-codex-integration/)
+- [Trae IDE: is ByteDance's AI-native editor worth it?](/en/article/trae-ide-review/)

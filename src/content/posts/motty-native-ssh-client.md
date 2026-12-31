@@ -16,6 +16,15 @@ coverAlt: "Motty 原生 SSH 客户端界面示意图"
 enSlug: "motty-native-ssh-client"
 ---
 
+> **一句话结论**：Motty 是原生 SSH 客户端，把终端、SFTP、端口转发和 VNC/RDP 收进一个窗口，文件栏还会跟着终端目录走。**适合谁**：手里一堆服务器、厌倦了终端和传文件工具来回切窗口的运维和开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS / Linux，另有 Docker 浏览器版 |
+| 价格 | 免费开源 |
+| 开源协议 | Apache-2.0 |
+| 部署方式 | Releases 安装包，或 brew / Scoop 安装 |
+
 你有没有过这种时候。服务器上改个 nginx 配置，终端开一个窗口。改完要把本地文件传上去，再开 WinSCP 或 FileZilla，重新输一遍地址、账号、密码。传完想看一眼后台监控，又开浏览器登面板。
 
 三个窗口并排摆着，光标在哪都得找半天。
@@ -23,6 +32,10 @@ enSlug: "motty-native-ssh-client"
 更憋屈的是有些客户端明明只是开个终端，任务管理器里却挂着一串进程，内存蹭蹭涨，风扇呼呼转。就为了敲几行命令，值得吗。
 
 Motty 干的就是把这摊事收进一个窗口。官方网站在 [motty.page](https://motty.page)，代码在 [GitHub](https://github.com/t8y2/motty)，Go 写的，基于 Viva 框架，没有 webview。到 2026-12-24 查的时候，仓库 5,406 个星、506 个 fork、693 个未关闭的 Issue，最新发布是 v0.5.3（前一天发的），Apache-2.0 许可。
+
+!Motty 主界面：左侧 SFTP 文件栏、中间终端、右侧 AI 助手
+
+*Motty 主界面，文件栏、终端和 AI 助手同窗（图源：官方仓库）*
 
 ## 最舒坦的是文件栏会自己跟着终端走
 
@@ -35,6 +48,10 @@ Motty 的文件面板能跟着 Bash 和 Zsh 的当前目录自动走。你在终
 碰上 root 才知道的坑，比如要改 `/etc` 下不属于自己账号的配置，文件栏标题旁边有个 sudo 开关，点开输一次密码，当前文件栏和传输就走特权 SFTP 了。默认关着，密码只留在本次连接里，不保存，终端本身也不会被提权。挑服务器的时候得注意，Windows 服务器和只支持 SCP 的服务器用不了这个。
 
 内置的编辑器能开 1 MiB 以下的 UTF-8 文件，带行号、语法着色、查找替换、正则，保存前后还会各算一次远端文件哈希。改个几十行的配置文件完全够用，不用为此专门拉个 VS Code。
+
+![Motty 的 SFTP 文件面板](/images/motty-native-ssh-client-shot2.webp)
+
+*Motty 的文件面板（图源：官方仓库）*
 
 ## 老客户不用重新填一遍主机
 
@@ -71,3 +88,24 @@ Windows 安装包要 Windows 8 以上，本地终端要 Windows 10 1809 以上�
 真要图省事，我建议先拿一台不重要的测试机试两天，顺手了再把主机导进去。
 
 项目在 [github.com/t8y2/motty](https://github.com/t8y2/motty)，文档在 [motty.page](https://motty.page/zh/docs)，安装包去 [Releases](https://github.com/t8y2/motty/releases) 拿。上面这些数字核对于 2026-12-24。
+
+## 常见问题
+
+### Motty 怎么安装？
+
+GitHub Releases 按平台给包：Windows 安装程序/便携 zip、macOS dmg/zip、Linux deb/rpm/tar.gz/AppImage；macOS 也可 `brew install --cask motty`，Windows 可用 Scoop。
+
+### Motty 免费吗？
+
+免费，Apache-2.0 开源。项目还年轻（v0.5.3，未关闭 Issue 不少），建议先拿测试机试两天再迁主机。
+
+### 能导入 Xshell、PuTTY 的主机配置吗？
+
+能，支持 OpenSSH config、PuTTY、Xshell、MobaXterm 等十几种来源。注意 SecureCRT、FinalShell 导入时只带连接信息，密码要自己补。
+
+## 相关推荐
+
+- [RustDesk 免费远程桌面：可自建服务器](/article/rustdesk-self-hosted-remote-desktop/)
+- [Cloudflare Tunnel vs Tailscale](/article/tailscale-vs-cloudflare-tunnel/)
+- [Ubuntu Server 初始化：新服务器必做 10 件事](/article/ubuntu-server-setup/)
+

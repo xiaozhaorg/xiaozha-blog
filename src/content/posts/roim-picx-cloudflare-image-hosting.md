@@ -13,6 +13,16 @@ coverAlt: "Cloudflare 自建图床界面示意图，展示图片列表、相册�
 enSlug: "roim-picx-cloudflare-image-hosting"
 ---
 
+> **一句话结论**：roim-picx 用 Cloudflare 的 Worker + R2 + D1 搭免费图床，10GB 存储、批量上传、相册和统计都有，数据在自己账号里。**适合谁**：写博客做笔记、想摆脱公共图床裂图风险，又有 Cloudflare 账号的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Cloudflare Pages + Worker + R2 + D1 |
+| 价格 | 免费额度内零成本（R2 需绑卡） |
+| 开源协议 | Apache-2.0 |
+| 部署方式 | Fork 仓库，Pages 连仓库部署 |
+
+
 写文章配个图，传到公共图床，哪天图床挂了文章里全变成裂图。
 用对象存储吧，流量费又是一笔，图片一多心疼。
 想要个免费、稳定、数据在自己手里的图床，还得能批量传、能管理？
@@ -35,6 +45,10 @@ enSlug: "roim-picx-cloudflare-image-hosting"
 - 🆓 **零成本部署**，不用买服务器
 
 ⚠️ 在线预览站只是演示，每天有限额、数据定期清理，**别拿它当生产环境**。
+
+![roim-picx 上传界面：拖拽批量上传与过期设置](/images/roim-picx-cloudflare-image-hosting-shot1.webp)
+
+*roim-picx 上传界面（图源：官方仓库 roimdev/roim-picx）*
 
 ## 能干什么
 
@@ -141,3 +155,9 @@ README 没写 PicGo 集成，它主打网页端批量上传。需要客户端上
 ---
 
 图床想免费又想自己掌控？用 roim-picx 在 Cloudflare 上搭一个，10GB 存储、流量不花钱。觉得有用点个赞，评论区说说你的图床方案。
+
+## 相关推荐
+
+- [Cloudflare R2 对象存储：10GB 免费替 S3](/article/cloudflare-r2-storage/)
+- [在线图片压缩工具：Cloudflare Pages 部署](/article/cloudflare-image-compressor/)
+- [Syncthing 文件同步：不用网盘自动对齐](/article/syncthing-file-sync/)

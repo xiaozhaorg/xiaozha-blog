@@ -13,6 +13,15 @@ coverAlt: "Self-hosted Markdown notebook interface with backlinks, preview and m
 zhSlug: "inkstone-markdown-notebook"
 ---
 
+> **Bottom line**: Inkstone runs a self-hosted Markdown notebook on Cloudflare Workers — backlinks, full-text search and multi-device sync included, no server to maintain, and notes stay plain Markdown. **Who it's for**: Anyone who wants Obsidian-style links plus write-anywhere sync without paying for a server.
+
+| Item | Details |
+|---|---|
+| Platform | Web / PWA (desktop and mobile layouts) |
+| Price | Zero within Cloudflare's free tier (R2 mode needs a card) |
+| License | LGPL-3.0 |
+| Deployment | Fork the repo and deploy via Cloudflare, or wrangler CLI |
+
 Notes on a third-party service, and one day it shuts down and you can't get your data back.
 Self-host a note app, but that means a server,备案, maintenance — so you never start.
 You want Obsidian-style local Markdown plus writing from your phone and computer, for free?
@@ -147,3 +156,9 @@ Yes. There are desktop and mobile layouts, it installs as a PWA, works offline, 
 ---
 
 Want self-hosted notes without a server? Put Inkstone on Cloudflare — backlinks, search, and multi-device sync included. Found it useful? Tell me what you use to take notes in the comments.
+
+## Related
+
+- [Memos: A Self-Hosted Timeline for Quick Notes](/en/article/memos-self-hosted-notes/)
+- [Karakeep Self-Hosted Bookmarks With AI Tagging](/en/article/karakeep-bookmarks/)
+- [FreshRSS: Self-Host Your RSS Reader](/en/article/freshrss-self-hosted-reader/)

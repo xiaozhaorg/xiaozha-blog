@@ -10,6 +10,15 @@ coverAlt: "A laptop with data charts on a desk in a work setting"
 zhSlug: "siliconflow-intro"
 ---
 
+> **Bottom line**: SiliconFlow turns large models into utility-style infrastructure — 20 million free tokens on signup, small models under 9B free forever, and an OpenAI-compatible API, so DeepSeek, Qwen and GLM are one base_url away. **Who it's for**: individual developers and small teams who want large models without owning a GPU.
+
+| Item | Details |
+|---|---|
+| Platform | Cloud API (SiliconCloud console), no server to run |
+| Price | Pay per use; 20M free tokens for new users, sub-9B models free forever |
+| License | Commercial cloud service, not open source (some engines/libraries are open, see site) |
+| Setup | Sign up → create an API key → call the OpenAI-format endpoint |
+
 Pick any model you like — DeepSeek, Qwen, GLM, each stronger than the last. But actually using one brings three practical questions: where does the compute come from, how do you deploy it, and how do you keep costs down?
 
 Building your own cluster is heavy; calling an API can get expensive. That's the problem SiliconFlow solves: turning large-model capability into infrastructure you use as easily as water or electricity.
@@ -165,11 +174,31 @@ Official website: [Register now](https://cloud.siliconflow.cn/i/QoiMnsJV)
 
 SiliconCloud console: [Register now](https://cloud.siliconflow.cn/i/QoiMnsJV)
 
-Developer documentation: [https://docs.siliconflow.cn](https://docs.siliconflow.cn)
+Developer documentation: https://docs.siliconflow.cn
 
 ---
 
 ## Resources
 
 - [SiliconCloud official website](https://cloud.siliconflow.cn/i/QoiMnsJV)
-- [https://docs.siliconflow.cn](https://docs.siliconflow.cn)
+- https://docs.siliconflow.cn
+
+## FAQ
+
+### Is SiliconFlow free?
+
+There's a free tier: 20 million tokens on signup, and models under 9B are free forever. Larger models are pay-per-use; check the live model page for current prices.
+
+### How do I plug it into an existing project?
+
+The API is OpenAI-compatible, so existing code usually only needs a new `base_url` (`https://api.siliconflow.cn/v1`) and API key — no rewrite of your calling logic.
+
+### SiliconFlow or running Ollama locally?
+
+Pick SiliconFlow for convenience, model variety, and no GPU. Pick Ollama when data must stay fully local and offline. Mixing both works too: cloud for everyday calls, local for sensitive data.
+
+## Related
+
+- [Ollama Guide: Run Local LLMs in 5 Minutes](/en/article/ollama-local-llm/)
+- [Shawn AI: Free LLM API Relay, 7000 Credits](/en/article/shawn-ai-free-api/)
+- [2026 Free AI Coding Assistants Compared](/en/article/free-ai-coding-tools-2026/)

@@ -13,11 +13,24 @@ coverAlt: "蓝色科技感的 AI 神经网络概念图，象征 TraeWork 云端 
 enSlug: "traework-intro"
 ---
 
+> **一句话结论**：TraeWork 是字节 TRAE 生态的云端 AI 办公平台，文档、表格、PPT 等任务丢到云端并行跑，不占本地算力，按积分计费。**适合谁**：常做文档表格 PPT 的办公族、电脑配置一般又要跑重任务、多任务并行的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 网页版 + 桌面/移动端（多端同步） |
+| 价格 | 积分制，新用户/签到送积分，价目以官网为准 |
+| 开源协议 | 商业产品，非开源 |
+| 部署方式 | 打开网页版登录即用，或装桌面客户端 |
+
 整理文档、处理表格、做个 PPT，想交给 AI 干，又怕它占着你本地电脑跑半天？
 
 字节 TRAE 生态里的 **TraeWork** 换个思路：你把任务丢给它，它在云端跑完——本地只留一个客户端，任务后台并行，不占你的算力。
 
 这篇只解决一个问题：**它是什么，你该不该用。**
+
+![TraeWork 主界面：任务输入框与应用开发等入口](/images/traework-intro-shot1.webp)
+
+*TraeWork 主界面的任务输入框（图源：TRAE 官方文档）*
 
 ## 一、TraeWork 和 TraeCode 有什么区别？
 
@@ -91,3 +104,20 @@ TraeWork 的定位很清晰：**把 AI 从"你问一句答一句"变成"你说�
 - [TraeWork 官网](https://www.trae.cn/)
 - [TraeWork 网页版](https://work.trae.cn/)
 - [TRAE 官方文档](https://docs.trae.cn/)
+
+## 常见问题
+
+### TraeWork 免费吗？
+积分制计费：新用户注册、每日签到和官方活动都送积分，够先试水；具体积分数量和会员价目以官网公告为准。
+
+### TraeWork 怎么用？需要安装吗？
+网页版打开登录就能发任务，本地只留一个客户端；也有桌面和移动端，多端同步，手机发任务、电脑看结果。
+
+### TraeWork 和 TraeCode 有什么区别？
+TraeCode 是写代码的 AI IDE；TraeWork 是办公平台，处理文档、表格、PPT 和数据，任务在云端并行跑。只想聊天问答用普通对话 AI 更直接。
+
+## 相关推荐
+
+- [Trae IDE 体验：字节 AI 编辑器值得用吗](/article/trae-ide-review/)
+- [腾讯 Marvis 体验：6 个 AI Agent 帮你干活](/article/tencent-marvis/)
+- [Agent Skills 教程：让 AI 按规矩办事](/article/agent-skills/)

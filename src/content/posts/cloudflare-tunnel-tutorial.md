@@ -14,6 +14,15 @@ coverAlt: "数据中心服务器机架上闪烁的网络指示灯"
 enSlug: "cloudflare-tunnel-tutorial"
 ---
 
+> **一句话结论**：Cloudflare Tunnel 免费内网穿透，从一行命令的临时演示到命名隧道长期挂多个服务，一次配好。**适合谁**：想把本地 AI 服务、NAS 或开发环境安全暴露到公网的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS / Linux（cloudflared 客户端） |
+| 价格 | 免费（临时隧道免域名，长期用需自备域名） |
+| 开源协议 | cloudflared 为 Apache-2.0 |
+| 部署方式 | 安装 cloudflared，Quick Tunnel 或命名隧道 + config.yml |
+
 本地跑了个大模型、NextChat，手机在外面想用一下，怎么办？
 
 买公网 IP 吧，运营商不一定给；用 frp、ngrok 吧，要么付费要么自己维护一台服务器。
@@ -234,3 +243,28 @@ Cloudflare Tunnel 是目前最适合个人开发者的内网穿透方案：免�
 无论是暴露本地 AI 服务、远程访问 NAS、还是给客户演示本地项目，它都能轻松胜任。
 
 配合本博客之前介绍的 Cloudflare Workers 建站、Cloudflare 域名邮箱，你已经可以用 Cloudflare 全家桶搭建一套完整的个人云基础设施了。
+
+## 常见问题
+
+### Cloudflare Tunnel 免费吗？
+
+免费。临时演示用 Quick Tunnel 一行命令就有 trycloudflare.com 地址；长期使用绑自己的域名，HTTPS 自动签发。
+
+### 和 frp、ngrok 比哪个好？
+
+Tunnel 不用公网 IP、不用自备服务器、自带 HTTPS 和 WAF；frp 要自己维护服务器，ngrok 免费版有域名和流量限制。个人长期用优先 Tunnel。
+
+### 暴露到公网安全吗？
+
+真实 IP 不暴露，流量经 Cloudflare 防护；再开启 Cloudflare Access 身份验证和速率限制，只有授权用户能访问。
+
+## 资源汇总
+
+- Cloudflare Tunnel 官方文档：https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
+- cloudflared 下载：https://github.com/cloudflare/cloudflared/releases
+
+## 相关推荐
+
+- [Cloudflare Tunnel：NAS 内网穿透到公网](/article/cloudflare-tunnel/)
+- [Cloudflare Tunnel vs Tailscale](/article/tailscale-vs-cloudflare-tunnel/)
+- [Cloudflare 优选 IP：国内加速配置指南](/article/cloudflare-ip-optimization/)

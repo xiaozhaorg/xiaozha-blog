@@ -15,6 +15,16 @@ coverAlt: "MacBook 旁摆放着耳机与音乐播放器界面"
 enSlug: "raycast-productivity"
 ---
 
+> **一句话结论**：Raycast 把 Mac 的 Spotlight 升级成可编程的操作中枢，启动、剪贴板、窗口、脚本、AI 全收进一个快捷键，免费版就够用。**适合谁**：每天在 Mac 上高频操作、愿意花一周养成新快捷键习惯的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | macOS |
+| 价格 | 免费版够用，Pro 为付费订阅（见官网） |
+| 开源协议 | 闭源商业软件，扩展生态开放 |
+| 部署方式 | 官网下载安装，改快捷键替代 Spotlight |
+
+
 Mac 自带的 Spotlight 能搜文件、算数学、开应用，但也就到此为止了。**Raycast** 把它变成了一个可编程的效率平台：启动器 + 工具集 + 脚本运行器，而且免费版就足够强。
 
 这篇讲安装配置、必备扩展和自定义脚本。
@@ -236,3 +246,23 @@ Raycast 的核心价值不是"搜得快"，而是**把零散的操作收进一�
 迁移成本很低——装完改个快捷键，用一周就回不去了。Mac 用户如果只装一个效率工具，就是它。
 
 Windows 用户别羡慕，PowerToys + PowerToys Run 能凑出七八成效果，配置见《Windows 包管理器 winget 完全指南》里 PowerToys 那段。
+
+## 常见问题
+
+### Raycast 免费吗？
+
+核心功能免费：启动器、剪贴板历史、窗口管理、扩展和脚本都能用。Pro 是付费订阅，主要多 AI 额度和团队协作，个人使用先免费版就够。
+
+### Raycast 有 Windows 版吗？
+
+没有，Raycast 是 macOS 专属。Windows 上可以用 PowerToys + PowerToys Run 凑出七八成效果，本文末尾也提到了。
+
+### Raycast 和 Alfred 哪个好？
+
+Alfred 老牌稳定、付费解锁工作流；Raycast 免费版功能更全、扩展生态更新快，还能跑自定义脚本。新装机优先试 Raycast，用不惯再换。
+
+## 相关推荐
+
+- [winget 完全指南：一条命令装软件](/article/winget-windows-tools/)
+- [Zed 编辑器体验：Rust 写的到底多快](/article/zed-vs-vscode/)
+- [2026 VS Code 必备插件：20 个效率神器](/article/vscode-extensions-2026/)

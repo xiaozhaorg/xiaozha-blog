@@ -10,11 +10,24 @@ coverAlt: "A blue tech-styled AI neural network concept image symbolizing TraeWo
 zhSlug: "traework-intro"
 ---
 
+> **Bottom line**: TraeWork is ByteDance TRAE's cloud AI work platform — documents, spreadsheets and decks run in the cloud in parallel without using your machine, billed in credits. **Who it's for**: office workers drowning in docs/sheets/slides, modest hardware, parallel tasks.
+
+| Item | Details |
+|---|---|
+| Platform | Web + desktop/mobile, synced across devices |
+| Price | Credit-based; signup/check-in credits, pricing per official site |
+| License | Commercial product, not open source |
+| Setup | Open the web version and sign in, or install the desktop app |
+
 Want to hand documents, spreadsheets, or a PPT to AI — but not have it chew up your own machine for half an hour?
 
 ByteDance's TRAE ecosystem has **TraeWork**, the office-focused counterpart to the TraeCode IDE. You hand off a task and it runs in the cloud — your local machine is just a client, tasks run in parallel in the background, no local compute needed.
 
 This guide answers one question: **what is it, and should you use it?**
+
+![TraeWork home screen with the task prompt box](/images/traework-intro-shot1.webp)
+
+*TraeWork task prompt box on the home screen (source: official TRAE docs)*
 
 ## 1. TraeWork vs. TraeCode
 
@@ -88,3 +101,20 @@ Signup bonuses and credit rules change — check the official site for the lates
 - [TraeWork official site](https://www.trae.cn/)
 - [TraeWork web version](https://work.trae.cn/)
 - [TRAE documentation](https://docs.trae.cn/)
+
+## FAQ
+
+### Is TraeWork free?
+It's credit-based: signup, daily check-ins and official events grant credits, enough to try it out. Exact amounts and membership pricing are on the official site.
+
+### How do I use TraeWork? Do I need to install anything?
+The web version works after sign-in, with just a thin client locally; desktop and mobile apps sync too — send tasks from your phone, review results on your PC.
+
+### TraeWork vs TraeCode?
+TraeCode is the AI IDE for coding; TraeWork is the office platform for documents, spreadsheets, decks and data, running tasks in the cloud in parallel. For plain Q&A chat, a chatbot is more direct.
+
+## Related
+
+- [Trae IDE Review](/en/article/trae-ide-review/)
+- [Tencent Marvis: Six AI Agents](/en/article/tencent-marvis/)
+- [Agent Skills: Make AI Follow Your Rules](/en/article/agent-skills/)

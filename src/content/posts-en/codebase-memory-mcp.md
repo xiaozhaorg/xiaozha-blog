@@ -10,6 +10,15 @@ coverAlt: "MacBook screen showing a programming editor with code"
 zhSlug: "codebase-memory-mcp"
 ---
 
+> **Bottom line**: codebase-memory-mcp indexes your codebase into a local knowledge graph and serves it to AI assistants over MCP, so you stop pasting context by hand. **Who it is for**: developers using AI assistants on large projects who care about code privacy.
+
+| Item | Details |
+|---|---|
+| Platform | Windows / macOS / Linux |
+| Price | Free and open source |
+| License | MIT |
+| Deployment | Install locally, connect an MCP-capable AI assistant |
+
 If you've ever written code with an AI coding assistant, you've probably hit the same frustration: it doesn't understand your project's overall architecture. The code it produces is inconsistent in style, it calls functions that don't exist, and sometimes it reinvents the wheel entirely.
 
 You end up pasting context over and over — telling it which framework the project uses, what utility functions already exist, where a particular module lives...
@@ -60,6 +69,10 @@ AI assistants that currently support MCP include:
 - Various AI coding tools built on the MCP protocol
 
 ---
+
+![CBM Lens architecture view: folders and symbols as selectable blocks, arrows showing indexed relationships](/images/codebase-memory-mcp-shot1.webp)
+
+*CBM Lens architecture view (source: official repository)*
 
 ## What Are the Core Features?
 
@@ -121,6 +134,10 @@ Using Claude Desktop as an example, here are the configuration steps:
 ### Common Commands
 
 ---
+
+![CBM Lens Explore view: source reader beside file impact and direct dependencies](/images/codebase-memory-mcp-shot2.webp)
+
+*CBM Lens Explore view (source: official repository)*
 
 ## How Is It in Real Use?
 
@@ -235,6 +252,26 @@ If you use AI coding assistants regularly but always feel like the AI "doesn't r
 - [Anthropic Claude](https://www.anthropic.com/claude)
 
 ---
+
+## FAQ
+
+### How do I install codebase-memory-mcp?
+
+Via a package manager, from source, or as a binary from GitHub Releases. Then add one mcpServers entry in your MCP client (e.g. Claude Desktop) and restart it.
+
+### Is it free? Does my code get uploaded?
+
+It is free and open source, and indexing and queries run entirely locally — code never leaves your machine.
+
+### How is it different from plain text search?
+
+It understands functions, classes, and call relationships, so you can ask "who calls this function?" instead of matching keywords.
+
+## Related
+
+- [Agent Skills vs MCP: What's the Difference?](/en/article/agent-skills-vs-mcp/)
+- [MCP Ecosystem 2026: Plugins for AI Coding Tools](/en/article/mcp-ecosystem/)
+- [Codex CLI Guide: Install, Sign In, Run (2026)](/en/article/codex-cli-getting-started/)
 
 ## Resources
 

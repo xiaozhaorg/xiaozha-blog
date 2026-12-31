@@ -10,6 +10,15 @@ coverAlt: "Blue storage array lights in a cloud server room"
 zhSlug: "cloudflare-cloud-mail"
 ---
 
+> **Bottom line**: Cloud Mail is an open-source domain email system on Cloudflare Workers — one domain gives you unlimited addresses, send/receive, and Telegram push, with no server to buy. **Who it's for**: individuals and small projects that want a professional `@yourdomain` mailbox.
+
+| Item | Details |
+|---|---|
+| Platform | Cloudflare Workers + D1/KV/R2, webmail in the browser |
+| Pricing | Free within Cloudflare's free tier; enough for personal use |
+| License | MIT |
+| Deployment | Fork the official repo and deploy to Workers, or try the hosted demo |
+
 Want a professional `@yourdomain.com` email — but put off by buying a server and configuring a mail stack? Costly, and a pain to get right.
 
 Here's a completely free, server-free option: **Cloud Mail**. Built on Cloudflare, it supports multiple domains, unlimited addresses, and can push new mail straight to Telegram. Can it actually work, how do you sign up, and can you bind your own domain? All in one place.
@@ -56,6 +65,10 @@ Open the Cloud Mail registration page and choose the domain suffix you like.
 ### Step 3: Complete Registration
 
 Click the "Register" button and wait for the system to create your mailbox.
+
+![Cloud Mail webmail inbox interface](/images/cloudflare-cloud-mail-shot1.webp)
+
+*The Cloud Mail inbox: switch between mailboxes on the left, message list on the right (source: project showcase in the official maillab/cloud-mail repo)*
 
 ## Once You're In, How Do You Use It?
 
@@ -113,5 +126,27 @@ If you're looking for a lightweight email option, give Cloud Mail a try!
 **Disclaimer:** This article is compiled from public tutorials. Free services may change at any time, so please refer to the latest official information.
 
 - **Author:** [Xiaozha Blog](/about)
-- **Link:** [https://xiaozha.org/article/cloudflare-cloud-mail](https://xiaozha.org/article/cloudflare-cloud-mail)
+- **Link:** https://xiaozha.org/article/cloudflare-cloud-mail
 - **License:** This article is licensed under CC BY-NC-SA 4.0. Please attribute the source when sharing.
+
+## FAQ
+
+### Is Cloud Mail free? Do I need a server?
+
+Free, and no server — it runs on Cloudflare Workers with data in D1/KV and attachments in R2, all within the free tier. Free services can have usage limits, so export backups of important mail regularly.
+
+### How do I use my own domain?
+
+Host the domain on Cloudflare first, then follow the official docs to set up Email Routing/MX, SPF, and DKIM records and add the custom domain in Cloud Mail. To just try it, register with one of the demo suffixes.
+
+### Versus self-hosting or paid email?
+
+Cloud Mail is the cheapest, simplest, zero-maintenance option for individuals and small projects; teams that need deliverability guarantees should still prefer paid email or a properly maintained server.
+
+## Related Articles
+
+- [Build a Custom Email System on Your Domain: Complete Guide](/en/article/domain-email-system/)
+- [Self-Host Temporary Email on Cloudflare Free](/en/article/cloudflare-temp-email/)
+- [Free Domains in 2026: A Guide for Developers](/en/article/free-domain-2026/)
+
+**Official repo**: [maillab/cloud-mail](https://github.com/maillab/cloud-mail) | [Deployment docs](https://docs.skymail.ink)

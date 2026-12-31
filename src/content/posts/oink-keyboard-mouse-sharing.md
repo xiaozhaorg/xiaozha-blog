@@ -16,6 +16,15 @@ coverAlt: "Oink 多设备键鼠共享工具示意图"
 enSlug: "oink-keyboard-mouse-sharing"
 ---
 
+> **一句话结论**：Oink 是免费开源的软件 KVM，一套键鼠就能控制多台 Mac 和 Windows，还带剪贴板同步、文件拖拽和音频共用，不用指定主控端。**适合谁**：桌上摆着两台以上电脑、想把它们当一台用，又不想买硬件 KVM 的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | macOS 14.2+（Apple 芯片 / Intel 未经测试）、Windows 10 1809+ / Windows 11（x64） |
+| 价格 | 免费，个人和商业使用均可 |
+| 开源协议 | GPL-3.0-only 加附加条款 |
+| 部署方式 | 从 GitHub Releases 下载安装包，局域网自动发现设备，无需手动填 IP |
+
 桌上摆两台电脑是常事，一台 Mac 干活，一台 Windows 跑游戏或者特定软件。麻烦从切换开始：鼠标推到屏幕边缘卡住，得伸手去摸另一套键鼠；复制好的东西贴不过去，靠微信文件传输助手倒一趟；想让两边声音都进同一副耳机，还得再接根线。
 
 买过硬件 KVM 的人知道那东西不便宜，而且剪贴板、拖拽它管不了。Synergy 那一类老软件能解决一部分，但配置起来要指定主控端，Mac 和 Windows 之间还常有兼容毛病。
@@ -66,3 +75,23 @@ Oink 全称 "Oink Is Not only a KVM"，在多台 Windows 和 Mac 之间建一张
 - 问题反馈：[GitHub Issues](https://github.com/oinkvm/oink/issues)
 
 数据核对于 2026-12-22，来自官方 README 与 GitHub 仓库。
+
+## 常见问题
+
+### Oink 免费吗？能商用吗？
+
+免费，GPL-3.0-only 加附加条款开源，个人和商业使用都不用买授权。只有分发或修改版时才有开源、保留署名等义务，自己用不分发没有这些要求。
+
+### Oink 怎么安装？有什么系统要求？
+
+从 GitHub Releases 下载安装包即可。Mac 要 macOS 14.2 及以上（Intel 版官方标注未经测试），Windows 要 x64 的 Windows 10 1809 及以上或 Windows 11；Windows 10 LTSC 还得先装 WebView2 Runtime。安装包没签名，SmartScreen 弹警告时按官方说法点「更多信息 → 仍要运行」。
+
+### Oink 有中文吗？和 Synergy、Deskflow 有什么区别？
+
+仓库提供中文说明（README.zh-CN.md），软件界面语言以官方版本为准。区别在于 Oink 是对等设计、不用指定主控端，且自研协议不兼容 Synergy/Deskflow，老配置搬不过来；但剪贴板同步、跨机拖拽和音频共用是它比老牌软件多出来的部分。
+
+## 相关推荐
+
+- LocalSend：手机电脑互传文件，点一下就到
+- [Syncthing 文件同步：不用网盘自动对齐](/article/syncthing-file-sync/)
+- [RustDesk 免费远程桌面：可自建服务器](/article/rustdesk-self-hosted-remote-desktop/)

@@ -13,6 +13,15 @@ coverAlt: "Self-hosted push notification service illustration with server alerts
 zhSlug: "gotify-self-hosted-push"
 ---
 
+> **In one line**: Gotify is a self-hosted push service — deploy it with Docker and one curl from any script sends server alerts to your phone, with no third party in between. **Who it's for**: anyone running servers or a NAS who wants scripts and monitors to speak up, without WeChat or DingTalk bots.
+
+| Item | Details |
+|---|---|
+| Platform | Server on Linux/Windows/ARM and more; Android + Web clients |
+| Price | Free and open source |
+| License | MIT |
+| Deployment | Docker or official binaries, port 80 by default |
+
 Server crashed at 3 a.m. and you found out over breakfast?
 A script failed, the error is sitting in a log nobody reads?
 You tried a push bot, but it's a pile of configuration, group keys, and yet another account?
@@ -48,6 +57,10 @@ The official README keeps the feature list short, but every item is practical:
 - ✅ **Multiple clients**: Android app + CLI + web
 
 If you run a NAS, a few scripts, or a couple of servers, it solves one thing: letting your programs tell you when something happens.
+
+![Gotify web UI: alert messages grouped by application](/images/gotify-self-hosted-push-shot1.webp)
+
+*The Gotify web UI, messages grouped by application (source: official gotify/server repository)*
 
 ## Step 1: Install the server
 
@@ -165,3 +178,9 @@ There's currently only an official Android app (Google Play / F-Droid) and a web
 ---
 
 Want your servers, scripts, and cron jobs to tell you when something happens? Run your own Gotify push service and send an alert with a single curl. Found it useful? Tell me what you'd monitor first in the comments.
+
+## Related reading
+
+- [Bark: Self-Hosted Push Alerts for iPhone](/en/article/bark-ios-self-hosted-push/)
+- [Uptime Kuma: Free Self-Hosted Monitoring](/en/article/uptime-kuma-monitor/)
+- [n8n Self-Hosted Automation: Open-Source Zapier](/en/article/n8n-workflow-automation/)

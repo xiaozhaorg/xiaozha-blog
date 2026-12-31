@@ -14,6 +14,16 @@ coverAlt: "SearXNG fanning a query out to multiple search engines and merging re
 zhSlug: "searxng-private-search"
 ---
 
+> **Bottom line**: SearXNG is a self-hosted metasearch engine — it aggregates results from many sources with no account profiling, so the search box stays yours. **Who it's for**: anyone with a small server or NAS who doesn't want their searches turned into an ad profile.
+
+| Item | Details |
+|---|---|
+| Platform | Linux server / NAS, via Docker |
+| Price | Free and open source |
+| License | AGPL-3.0 |
+| Deployment | Official Compose template, port 8080 by default |
+
+
 Search for "camping tent" once, and tent ads follow you for days. Search engines remember more than your queries — your account, device, location and click habits slowly assemble into a profile. Switching to a "privacy" search engine mostly means handing the records to a different company.
 
 SearXNG takes the more thorough route: run the search box yourself. It is a free, open-source metasearch engine. It does not crawl the web or build its own index; instead it sends your query to multiple search services and databases at once, then merges and deduplicates what comes back onto one page. The project's own summary is blunt: users are neither tracked nor profiled.
@@ -68,3 +78,23 @@ On the other hand, if you want zero-maintenance search with the best possible re
 - Website: [searxng.org](https://searxng.org)
 - Repository: [github.com/searxng/searxng](https://github.com/searxng/searxng) (AGPL-3.0)
 - Docs: [docs.searxng.org](https://docs.searxng.org) (installation, configuration, limiter)
+
+## FAQ
+
+### Is SearXNG free?
+
+Yes, free and open source (AGPL-3.0); the only cost is the small server running it. The official Compose template brings it up in one command.
+
+### How do I install SearXNG?
+
+Use the official Compose template in the main repo's `container/` directory — not the retired searxng-docker repo from old tutorials — then tune engines in `core-config/settings.yml`.
+
+### Does SearXNG support Chinese search?
+
+Yes. Default language and enabled engines are yours to configure, including Chinese search engines as upstreams; result quality depends on those upstreams.
+
+## Related reading
+
+- [FreshRSS: Self-Host Your RSS Reader](/en/article/freshrss-self-hosted-reader/)
+- [Karakeep Self-Hosted Bookmarks With AI Tagging](/en/article/karakeep-bookmarks/)
+- [Memos: A Self-Hosted Timeline for Quick Notes](/en/article/memos-self-hosted-notes/)

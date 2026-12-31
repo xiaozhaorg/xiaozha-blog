@@ -10,6 +10,15 @@ coverAlt: "Abstract AI concept art in blue-purple gradient lighting"
 zhSlug: "monkeycode-intro"
 ---
 
+> **Bottom line**: MonkeyCode is Chaitin's open-source enterprise AI development platform, moving the whole requirements-to-review chain into a browser-based cloud environment, with private deployment available. **Who it's for**: teams that need collaboration and code review, companies that need in-network deployment for data privacy, and solo developers who want to skip environment setup.
+
+| Item | Details |
+|---|---|
+| Platform | Browser / mobile (cloud environment) |
+| Price | Online version currently has a free tier (launch-stage policy, see official site) |
+| License | AGPL-3.0 |
+| Deployment | Register and use online, or self-host per the repo docs |
+
 Want to validate an idea, but the local environment gets in the way first — Node versions, dependency conflicts, port collisions? The setup eats your momentum before you write a line.
 
 **MonkeyCode** moves the environment to the cloud: open a browser and you have a ready-configured dev environment. Compiling, testing, and previewing all run on a server; nothing needs installing locally.
@@ -82,3 +91,24 @@ Do you value a smooth local IDE or cloud-based collaboration more? Tell me in th
 - [MonkeyCode website (online)](https://monkeycode-ai.com/)
 - [GitHub repository](https://github.com/chaitin/MonkeyCode)
 - [Documentation](https://monkeycode.docs.baizhi.cloud/)
+
+## FAQ
+
+### How do I get started with MonkeyCode?
+
+Two paths: register on the official site and create your first task, or self-host per the GitHub docs (console minimum 2C/4G/40G, dev host 8C/16G/100G recommended). Individuals and small teams should start online.
+
+### Is MonkeyCode free?
+
+The core code is open source under AGPL-3.0. The cloud version currently has a free tier, but that is a launch-stage policy with no permanent-free promise — check the official site.
+
+### How is MonkeyCode different from Cursor?
+
+Different categories: Cursor is a personal local IDE, MonkeyCode is a team-level cloud task platform with review workflows, private deployment, and built-in Chinese models. They complement each other.
+
+## Related
+
+- [Cursor Review: Can It Replace VS Code?](/en/article/cursor-vs-vscode/)
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)
+- [Codex CLI Guide: Install, Sign In, Run (2026)](/en/article/codex-cli-getting-started/)
+

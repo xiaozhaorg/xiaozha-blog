@@ -13,6 +13,15 @@ coverAlt: "Cloudflare self-hosted chat interface with group chat, DMs and Telegr
 zhSlug: "edgechat-cloudflare-chat"
 ---
 
+> **Bottom line**: EdgeChat is an open-source team chat system running entirely on Cloudflare — group chat, DMs, Telegram bridge, encrypted storage, no always-on server to maintain. **Who it's for**: small circles and teams who want their own chat space and already have a Cloudflare account.
+
+| Item | Details |
+|---|---|
+| Platforms | Web / PWA / Android client |
+| Price | Free and open source; near-zero cost within Cloudflare's free tier |
+| License | GPL-3.0 |
+| Deploy | Fork the repo and auto-deploy via GitHub Actions to your Cloudflare account |
+
 Your team wants its own chat space — WeChat is cluttered, Telegram is fine but you want an independent web entry.
 Self-host a chat app? The thought of maintaining a server, database, and WebSocket setup is exhausting.
 You also want encrypted storage, a bridge to your existing Telegram group, and support on phone and desktop?
@@ -52,6 +61,10 @@ The README is thorough:
 
 Stack: Vue 3 + Cloudflare Workers + Hono + Durable Objects + D1 + KV + R2.
 
+![EdgeChat group chat UI with conversation list, messages and a voice note](/images/edgechat-cloudflare-chat-shot1.webp)
+
+*EdgeChat main chat interface (source: official repo aozorae/Edgechat)*
+
 ## The encryption, stated plainly
 
 The docs are honest, so here's the honest version:
@@ -88,6 +101,10 @@ npm run dev:demo
 The demo is a front-end simulation with no real backend — refresh or click "reset demo data" to restore its state.
 
 **Manual / Docker**: see the official [DOCKER.md](https://github.com/aozorae/Edgechat/blob/master/DOCKER.md) and deployment docs.
+
+![EdgeChat admin dashboard](/images/edgechat-cloudflare-chat-shot2.webp)
+
+*EdgeChat admin dashboard (source: official repo aozorae/Edgechat)*
 
 ## A few things to watch
 
@@ -128,3 +145,9 @@ Want chat on your blog? Use XinBlog's built-in. Want a standalone, full-featured
 ---
 
 Want a private chat room for your circle? Put EdgeChat on Cloudflare — no server ops, encrypted storage. Found it useful? Tell me your chat setup in the comments.
+
+## Related
+
+- [XinBlog: Full-Featured Blog on Cloudflare Free](/en/article/xinblog/)
+- [Build a Free Blog on Cloudflare Workers](/en/article/cloudflare-workers-blog/)
+- [22 Self-Hosted Open Source Apps Worth Running](/en/article/self-host-apps/)

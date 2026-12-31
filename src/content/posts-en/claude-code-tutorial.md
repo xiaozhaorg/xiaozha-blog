@@ -10,6 +10,15 @@ coverAlt: "Close-up of a developer's hands typing code on a laptop keyboard"
 zhSlug: "claude-code-tutorial"
 ---
 
+> **Bottom line**: Claude Code is a terminal-native AI coding agent that reads code, edits files, and runs tests on its own; from China it works without a VPN by connecting domestic model APIs via CC Switch or similar setups. **Who it's for**: developers comfortable on the command line who do cross-file refactors or inherit unfamiliar projects.
+
+| Item | Details |
+|---|---|
+| Platform | Terminal CLI on Windows / macOS / Linux (Node.js 18+) |
+| Pricing | Official Pro subscription from $20/month; domestic model APIs are pay-as-you-go |
+| License | Proprietary (official Anthropic product) |
+| Setup | Global npm install (mirror registry in China); switch models with CC Switch or env vars |
+
 Heard Claude Code is great at coding, went to try it — and hit a wall at step one: overseas account, paid subscription, plus a VPN. Want an AI coding tool in mainland China, why does it have to be this hard?
 
 This guide is written for developers in mainland China. Beyond the usual install and usage walkthrough, it focuses on running Claude Code with CC Switch, Alibaba Cloud Bailian, and QuickRouter — no VPN, no overseas account needed.
@@ -153,6 +162,10 @@ Recommended template:
 > 💡 CLAUDE.md is the file beginners overlook the most.
 > Write it on day one and you'll save yourself endless trouble later — the AI will automatically follow your rules, no need to remind it every time.
 
+![Claude Code auditing test coverage in the terminal](/images/claude-code-tutorial-shot1.webp)
+
+*Claude Code in the terminal: describe the goal and it breaks down tasks, reads files, and runs commands itself (source: demo in the official anthropics/claude-code repo)*
+
 ## 6. What Can It Do? Five Real Scenarios
 
 ### Scenario 1: Quickly Understanding a New Project
@@ -258,3 +271,25 @@ The CC Switch project referenced in this article:
 https://github.com/farion1231/cc-switch — completely open source and free; give the author a Star to support this domestic open-source project.
 
 Next up, I'll write *Cline in Practice: The Open-Source Free Version of Claude Code* — focusing on local deployment and data-stays-onshore solutions. Stay tuned.
+
+## FAQ
+
+### Is Claude Code free? Can I use it in China?
+
+The official Pro subscription starts at $20/month, but the tool can also connect to domestic model APIs such as DeepSeek and Qwen on a pay-as-you-go basis — no VPN or overseas account needed. CC Switch is the easiest way to switch providers visually.
+
+### How do I install it?
+
+Install Node.js 18+ first, then run `npm install -g @anthropic-ai/claude-code --registry=https://registry.npmmirror.com` using the China mirror; `claude --version` printing a version means you're set. On Windows, install Git for Windows too.
+
+### Claude Code vs Cursor vs Cline — which one?
+
+Claude Code for maximum efficiency in the terminal, Cursor if you prefer a GUI, and open-source Cline if budget or on-prem data matters most. Cline itself is free; you only pay for model API usage.
+
+## Related Articles
+
+- [Cline: Free Open-Source AI Coding Agent](/en/article/cline-tutorial/)
+- [Codex CLI Guide: Install, Sign In, Run (2026)](/en/article/codex-cli-getting-started/)
+- [Cursor Review: Can It Replace VS Code?](/en/article/cursor-vs-vscode/)
+
+**Official repo**: [anthropics/claude-code](https://github.com/anthropics/claude-code)

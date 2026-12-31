@@ -14,6 +14,15 @@ coverAlt: "表单测试数据自动生成界面"
 enSlug: "cloudflare-address-generator"
 ---
 
+> **一句话结论**：用纯前端 JavaScript 写一个在线地址生成器，部署到 Cloudflare Pages，零成本批量生成姓名、电话、邮箱、地址等测试数据。**适合谁**：经常测表单、填测试库、做 Demo 的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 浏览器纯前端（HTML/CSS/JavaScript） |
+| 价格 | 免费，Cloudflare Pages 免费额度内零成本 |
+| 开源协议 | 自建项目，协议自定 |
+| 部署方式 | 代码推 GitHub，Pages 连接仓库自动部署，可绑自定义域名 |
+
 做网站开发、测试表单的时候，经常需要填一堆测试数据：姓名、电话、邮箱、地址、邮编……一个一个手动编，不仅麻烦，还容易填错。
 
 今天用 Cloudflare Pages 搭一个在线地址生成器，一键生成批量测试数据，开发效率直接翻倍。
@@ -142,3 +151,25 @@ function generateBatch(count) {
 在线地址生成器是一个实用的小工具，开发测试阶段能省不少时间。用 Cloudflare Pages 部署，零成本、免维护。
 
 工具虽小，解决的是真实痛点。做好 SEO 优化后，能持续带来搜索流量。
+
+## 常见问题
+
+### 部署到 Cloudflare Pages 免费吗？
+
+免费。静态站走 Pages 免费额度，零成本、免维护；绑定自定义域名也不额外收费，按提示配 DNS 即可。
+
+### 生成的数据是真实的吗？会不会侵权？
+
+是随机组合的虚拟数据，不涉及真实用户信息，专门用来测表单校验、填测试库和做演示。注意基础数据要够丰富、格式要符合真实规则（手机号位数、邮编等）。
+
+### 能批量导出吗？
+
+可以。一次生成多条，再导出 CSV 或 JSON；进阶还可以加 SQL INSERT 格式、自定义字段勾选和多语言数据。
+
+## 相关推荐
+
+- [在线计算器工具站：Cloudflare Pages 部署](/article/cloudflare-pages-calculator-tool/)
+- [个人导航站搭建：Pages + WebStack 免费](/article/cloudflare-navigation-site/)
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)
+
+**官方文档**：[Cloudflare Pages 文档](https://developers.cloudflare.com/pages/)

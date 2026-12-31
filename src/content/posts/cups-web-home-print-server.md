@@ -16,6 +16,15 @@ coverAlt: "cups-web 网页打印服务界面示意图"
 enSlug: "cups-web-home-print-server"
 ---
 
+> **一句话结论**：cups-web 把插在 NAS 上的 USB 打印机变成局域网网页打印服务，浏览器上传预览、手机 AirPrint 直接打。**适合谁**：家里有常开 NAS 或小主机、不想为打一页纸去开台式机的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Linux 主机 / NAS（Docker） |
+| 价格 | 免费开源 |
+| 开源协议 | MIT |
+| 部署方式 | Docker Compose，网页 1180 端口、CUPS 管理 631 端口 |
+
 打印机插在书房那台台式机上，你在客厅拿着平板想打一张单子。
 
 只好起身去开机，等它慢悠悠进系统，把文件用微信传过去，再回到电脑前点打印。打完还得记得把文件删了。就为一页纸，折腾五分钟。
@@ -31,6 +40,10 @@ enSlug: "cups-web-home-print-server"
 调好的打印设置能存成预置，下次选一下就行。打印记录里还留着原文件，没出纸或者打歪了直接点重打，不用重新找文件。照片队列支持定时打印，最多 100 张 JPG、PNG 或 GIF，按每天每周每月循环出，给家里小朋友洗照片挺顺手。一体机的话还能在网页里扫多页 PDF，平板逐页确认，送稿器按装纸量填页数就能合成一份文件。
 
 网页打的是「我主动传文件」这条路。手机上的照片、备忘录里的内容想直接送打印机，走的是另一条。cups-web 默认 Compose 里带了 Avahi，局域网里能广播 AirPrint，iPhone 和 iPad 在分享菜单里直接选打印机就行，不用装任何 App。飞牛 fnOS 的用户更省事，项目文档里给了 FPK 安装包，图形界面点几下就起来了。
+
+!cups-web 打印页：左侧选打印机与打印参数，右侧 PDF 预览
+
+*打印设置与 PDF 预览（图源：官方仓库）*
 
 ## 装的时候只需要记住两件事
 
@@ -49,3 +62,23 @@ USB 认不到，先确认 `/dev/bus/usb` 和 `/run/udev` 挂进去了。AirPrint
 文档转换报缺字，是服务器或浏览器少了对应字体，管理页里装一下字体或确认替换后再核对版式。还有个容易忽略的差别，Web Lite 版把转换放在浏览器里做，服务端只收成品 PDF，定时任务和服务端转换都没有，想要这些得用完整版。
 
 项目在 [github.com/hanxi/cups-web](https://github.com/hanxi/cups-web)，部署与迁移看 [quick-start.md](https://github.com/hanxi/cups-web/blob/master/docs/quick-start.md)，排错看 [faq.md](https://github.com/hanxi/cups-web/blob/master/docs/faq.md)，安装包去 [Releases](https://github.com/hanxi/cups-web/releases/latest) 拿。上面这些数字核对于 2026-12-24。
+
+## 常见问题
+
+### cups-web 怎么安装？
+
+下载正式版 docker-compose.yml，.env 里改掉 CUPSPASSWORD，docker compose up -d。先在 631 端口添加并共享打印机，再用 1180 端口网页打印。
+
+### 免费吗？手机能直接打吗？
+
+免费开源。默认带 Avahi 广播 AirPrint，iPhone/iPad 在分享菜单里选打印机即可，不用装 App。
+
+### 网页里看不到打印机怎么办？
+
+多半是没去 631 的 CUPS 管理页把队列加好并共享。两套账号别搞混：631 是 print，1180 首次 admin/admin。
+
+## 相关推荐
+
+- [自托管开源应用 22 个：告别订阅拿回数据](/article/self-host-apps/)
+- [OpenList 网盘聚合：45 种存储一页管](/article/openlist-multi-drive-hub/)
+- [Tailscale 连上却进不了局域网？这样解决](/article/tailscale-connected-cant-reach-lan/)

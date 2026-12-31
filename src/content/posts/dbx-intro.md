@@ -13,6 +13,15 @@ coverAlt: "绿色电路板上密布的芯片与数据线特写"
 enSlug: "dbx-intro"
 ---
 
+> **一句话结论**：DBX 是不到 20MB 的开源数据库客户端，支持 40+ 数据库，是 Navicat 的免费平替、比 DBeaver 轻得多。**适合谁**：要连多种数据库、又不想为授权和内存买单的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS / Linux |
+| 价格 | 免费开源 |
+| 开源协议 | Apache-2.0 |
+| 部署方式 | 官网下载安装包，配置可 WebDAV 同步 |
+
 Navicat 授权贵得下不去手，DBeaver 装完又笨又占内存？想要一款免费开源、轻巧、还能连各种数据库的客户端？
 
 **DBX** 就是干这个的——Rust + Tauri 2 写的跨平台数据库客户端，安装包不到 20MB，MySQL、PostgreSQL、SQLite、Redis 等 40+ 数据库都支持，还完全开源免费。
@@ -30,6 +39,10 @@ Navicat 授权贵得下不去手，DBeaver 装完又笨又占内存？想要一�
 - **代码片段**：内置常用 SQL 代码片段，提高开发效率
 - 更多功能持续更新中...
 
+!DBX 主窗口：连接列表、SQL 编辑与数据表格
+
+*DBX 主窗口（图源：官网 dbxio.com）*
+
 ## 怎么安装？
 
 访问官网：[dbxio.com/cn](https://dbxio.com/cn)，根据自己的操作系统选择对应的安装包下载安装即可。
@@ -41,6 +54,26 @@ Navicat 授权贵得下不去手，DBeaver 装完又笨又占内存？想要一�
 👉 **DBX 开源地址：** [github.com/t8y2/dbx](https://github.com/t8y2/dbx)
 
 ---
+
+## 常见问题
+
+### DBX 怎么安装？
+
+去官网 dbxio.com/cn 按系统下安装包即可，不到 20MB，装完就能连库。
+
+### 免费吗？支持哪些数据库？
+
+完全开源免费，MySQL、PostgreSQL、SQLite、Redis 等 40+ 数据库都支持。
+
+### 能替代 Navicat 和 DBeaver 吗？
+
+日常连接、查询、AI 辅助都够用且轻量；极重度的企业级功能先拿自己的库试一遍再决定。
+
+## 相关推荐
+
+- [IT-Tools 开源工具箱：86 个小工具一次装齐](/article/it-tools-dev-toolbox/)
+- [22个免费软件平替付费工具合集](/article/free-software-collection/)
+- [Docker Compose 入门教程：5分钟容器编排](/article/docker-compose-tutorial/)
 
 ## 资源汇总
 

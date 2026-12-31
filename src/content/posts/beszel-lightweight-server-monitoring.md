@@ -45,13 +45,13 @@ services:
 
 起来后打开面板创建第一个账号（这一步要趁没人知道地址时赶紧做），然后在面板里「添加系统」，它会直接生成好 Agent 的 compose 配置，连公钥和令牌都填好了，复制到目标机器上跑起来就行。Agent 有两种连接方式：主动连回 Hub 的 WebSocket（被监控的机器不用开任何入站端口，适合家里的机器），或者 Hub 通过 SSH 方式连 Agent 的 45876 端口。
 
-![Beszel 面板总览：多台服务器的 CPU、内存、磁盘和网络占用一屏看完](/images/beszel-lightweight-server-monitoring-shot1.webp)
+!Beszel 面板总览：多台服务器的 CPU、内存、磁盘和网络占用一屏看完
 
 *Beszel 的 All Systems 总览面板（图源：官方网站 beszel.dev）*
 
 能看到的东西比想象中全：CPU、内存、磁盘用量和 IO、网络吞吐、负载、温度、电池，甚至硬盘的 S.M.A.R.T. 健康状态；挂上 Docker socket（只读）后，每个容器的 CPU、内存、网络历史曲线也都有——「到底是哪个容器把内存吃光的」这种问题一眼就能定位。告警可以按 CPU、内存、磁盘、带宽、温度等指标设阈值，通知走常见的推送服务。多用户、OAuth 登录、自动备份到本地或 S3 兼容存储也都内置了。
 
-![Beszel 单机详情页：CPU、内存、磁盘、网络与容器历史曲线](/images/beszel-lightweight-server-monitoring-shot2.webp)
+!Beszel 单机详情页：CPU、内存、磁盘、网络与容器历史曲线
 
 *单台机器的详情页，指标和容器曲线齐全（图源：官方网站 beszel.dev）*
 

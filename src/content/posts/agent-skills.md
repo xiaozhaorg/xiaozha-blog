@@ -13,6 +13,15 @@ coverAlt: "一个 SKILL.md 文件夹展开为元数据、指令与脚本三层�
 enSlug: "agent-skills"
 ---
 
+> **一句话结论**：Agent Skill 就是一个文件夹加一份 SKILL.md，把重复流程写成给 AI 的岗位手册，按触发、指令、资源三层按需加载，不撑爆上下文。**适合谁**：同一件事要让 AI 做第五遍、每次都得从头讲规矩的人。
+
+| 项目 | 内容 |
+|---|---|
+| 形式 | 文件夹 + `SKILL.md`，可选 `scripts/`、`references/`、`assets/` |
+| 价格 | 免费，开放规范 |
+| 适用 | 支持 Agent Skills 的 AI 客户端（见官网列表） |
+| 校验方式 | 官方参考工具 `skills-ref validate ./my-skill` |
+
 同一件事你做第五遍的时候，心里大概会冒出一句：怎么又是它。固定格式的周报、某类 API 的调试流程、某种文档一遍遍要调的排版——每次都得从头跟 AI 讲一遍规矩，讲完它还不一定照做。
 
 这时候有个省事的办法：把它写成一个 Skill（技能）。
@@ -117,3 +126,23 @@ Skill 不是"给 AI 一段更长的提示词"，而是把一套能复用的流�
 - [Agent Skills 官网与支持客户端](https://agentskills.io/)
 - [anthropics/skills 官方仓库](https://github.com/anthropics/skills)
 - [Anthropic 工程博客：Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
+
+## 常见问题
+
+### Agent Skills 和 MCP 有什么区别？
+
+Skill 打包的是流程、规则、模板这类程序性知识，教 AI 怎么把活串起来；MCP 提供的是外部工具和实时数据。官方定位是 Skills 补充 MCP，不是替代，两者配合用。
+
+### 写一个 Skill 要装什么、收费吗？
+
+不用装任何东西、也不收费：建一个文件夹，写一份带 YAML frontmatter 的 `SKILL.md` 就行。写完可用官方 `skills-ref validate` 校验格式，再放进支持 Agent Skills 的客户端。
+
+### Skill 能用中文写吗？
+
+能。`description` 里把用户真会说的词放进去——包括中文说法——AI 靠它判断要不要触发；正文用中文写步骤也没问题。注意别堆太多关键词，容易误触发。
+
+## 相关推荐
+
+- [Agent Skills 和 MCP 有什么区别？](/article/agent-skills-vs-mcp/)
+- [Skill 教程：从零做你的第一个 Skill](/article/build-your-own-skill/)
+- [MCP 生态盘点 2026：AI 编程工具外挂全解析](/article/mcp-ecosystem/)

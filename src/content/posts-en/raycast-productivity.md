@@ -10,6 +10,15 @@ coverAlt: "Headphones and a music player interface sitting beside a MacBook"
 zhSlug: "raycast-productivity"
 ---
 
+> **Bottom line**: Raycast turns Spotlight into a programmable command center — launcher, clipboard, window management, scripts and AI behind one hotkey, and the free tier is enough. **Who it's for**: Mac users who live on the keyboard and will spend a week building the new habit.
+
+| Item | Details |
+|---|---|
+| Platform | macOS |
+| Price | Free tier suffices; Pro is a paid subscription (see website) |
+| License | Closed-source commercial app, open extension ecosystem |
+| Deployment | Download from the official site, remap the hotkey |
+
 
 Raycast is a productivity powerhouse on the Mac — a launcher, a toolbox, and a scripting platform all rolled into one.
 
@@ -68,5 +77,25 @@ For example, querying the weather:
   Custom command aliases
 
 - **Author:** [Xiaozha Blog](/about)
-- **Link:** [https://xiaozha.org/article/raycast-productivity](https://xiaozha.org/article/raycast-productivity)
+- **Link:** https://xiaozha.org/article/raycast-productivity
 - **License:** This article is licensed under CC BY-NC-SA 4.0. Please attribute the source when sharing.
+
+## FAQ
+
+### Is Raycast free?
+
+The core is free: launcher, clipboard history, window management, extensions and scripts. Pro is a paid subscription mainly for AI quota and team features — start free.
+
+### Is there a Windows version?
+
+No, Raycast is macOS-only. On Windows, PowerToys + PowerToys Run gets you most of the way there.
+
+### Raycast or Alfred?
+
+Alfred is the veteran, with workflows behind a paid license. Raycast's free tier does more, its extension store moves faster, and it runs custom scripts. Try Raycast first on a new Mac.
+
+## Related reading
+
+- [winget Guide: Install Windows Apps by Command](/en/article/winget-windows-tools/)
+- [Zed Editor Review: How Fast Is It Really?](/en/article/zed-vs-vscode/)
+- [20 Must-Have VS Code Extensions for 2026](/en/article/vscode-extensions-2026/)

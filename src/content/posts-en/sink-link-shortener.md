@@ -13,6 +13,15 @@ coverAlt: "Cloudflare link shortener interface with link list and click analytic
 zhSlug: "sink-link-shortener"
 ---
 
+> **Bottom line**: Sink is an open-source link shortener that runs entirely on Cloudflare's free tier, with click analytics, custom slugs, passwords and QR codes — no server to maintain. **Who it's for**: individuals and small teams who don't want their link data on a third-party service, or a server just for short links.
+
+| Item | Details |
+|---|---|
+| Platform | Cloudflare Workers (Pages deployment deprecated) |
+| Price | Free and open source; effectively zero cost within Cloudflare's free tier |
+| License | AGPL-3.0 |
+| Setup | Fork the repo → import into Cloudflare → configure D1 and env vars → deploy |
+
 Share a link and the URL is a screenful of gibberish.
 Use someone else's shortener, and your traffic goes through a third party — one day they shut down and every link 404s.
 You want to host your own, but don't want a server just for that.
@@ -46,6 +55,10 @@ From the official README:
 - 🌍 **Multi-language**: full i18n for the dashboard and redirect pages
 
 There's also a **built-in MCP endpoint** at `POST /api/mcp` so AI clients can manage links and read analytics.
+
+![Sink dashboard analytics: visit trends and visitor locations](/images/sink-link-shortener-shot1.webp)
+
+*Sink's analytics dashboard (source: official repo miantiao-me/Sink docs screenshot)*
 
 ## How to deploy
 
@@ -123,3 +136,9 @@ Sink itself is the Cloudflare edition. For local/self-hosted server use, there's
 ---
 
 Tired of depending on third-party shorteners? Self-host Sink on Cloudflare — free, with click analytics. Found it useful? Tell me your short-link setup in the comments.
+
+## Related
+
+- [Free Navigation Site with Pages and WebStack](/en/article/cloudflare-navigation-site/)
+- [Cloudflare Tunnel: Expose Your NAS, No Public IP](/en/article/cloudflare-tunnel/)
+- [22 Free Apps That Replace Paid Tools](/en/article/free-software-collection/)

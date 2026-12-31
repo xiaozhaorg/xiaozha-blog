@@ -15,6 +15,15 @@ coverAlt: "全球网络节点与数据安全加速示意图"
 enSlug: "aliyun-esa-free-cdn"
 ---
 
+> **一句话结论**：阿里云 ESA 免费版（Entrance）长期免费、不限流量、无需邀请码，CDN、WAF、DDoS 防护和边缘函数打包，但加速区域不含中国大陆且无 SLA。**适合谁**：访客主要在海外的个人站、海外博客和非核心业务。
+
+| 项目 | 内容 |
+|---|---|
+| 价格 | Entrance 版长期免费、不限流量、无 SLA |
+| 加速区域 | 全球（不含中国大陆） |
+| 包含功能 | CDN / WAF / DDoS 防护 / 边缘函数（每天 10 万次）/ 免费证书 |
+| 开通方式 | 控制台添加站点选 Entrance 套餐，无需邀请码 |
+
 Cloudflare 免费，但国内访问慢半拍；腾讯云 EdgeOne 国内快，可免费流量只有 10GB。
 
 如果你要的是**海外访问加速、又不想被流量计费绑住**，还有个选择值得看——阿里云 ESA 免费版。
@@ -125,6 +134,13 @@ ESA 免费版和 EdgeOne 免费版不是替代关系，是管不同方向的—�
 
 ### 和 EdgeOne 免费版选哪个？
 访客在海外选 ESA，访客在国内选 EdgeOne。两者覆盖方向不同，可同时用。
+
+
+## 相关推荐
+
+- [EdgeOne 免费 CDN：Cloudflare 平替](/article/tencent-edgeone/)
+- [Cloudflare Tunnel：NAS 内网穿透到公网](/article/cloudflare-tunnel/)
+- [阿里云 99 元服务器值得买吗？账算清](/article/aliyun-ecs-promotion/)
 
 ---
 

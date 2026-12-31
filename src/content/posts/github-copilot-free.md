@@ -14,6 +14,15 @@ coverAlt: "程序员在双显示器上编写代码的俯拍工作台"
 enSlug: "github-copilot-free"
 ---
 
+> **一句话结论**：Copilot 免费版有每月补全和对话次数上限，轻度使用基本撞不到墙，先用一个月再决定要不要付费。**适合谁**：主要用 VS Code 和 GitHub、想零成本体验 AI 编程的个人开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | VS Code 等主流编辑器 + GitHub |
+| 价格 | 免费版有每月次数上限；付费版见官网 |
+| 开源协议 | 商业服务，非开源 |
+| 部署方式 | GitHub 账号开通后在编辑器里登录启用 |
+
 Copilot 每月要订阅，个人开发者用着心疼？
 
 GitHub 出了免费版。免费版能用多少、够不够写代码、和付费版差在哪？
@@ -84,3 +93,23 @@ GitHub Copilot 免费版是优秀的入门选择，零成本就能体验 AI 编�
 - Copilot 免费版/定价：https://github.com/features/copilot/plans
 - Codeium：https://codeium.com/
 - Cursor：https://www.cursor.com/
+
+## 常见问题
+
+### Copilot 免费版够用吗？
+
+轻度使用者基本撞不到每月上限；全栈或高频使用的专业开发者可能月中用完。先用免费版跑满一个月，看自己会不会撞墙再决定。
+
+### Copilot 免费版怎么开通？
+
+用 GitHub 账号在官方定价页开通免费版，再到 VS Code 等编辑器里安装 Copilot 扩展并登录即可，具体额度以官网为准。
+
+### Copilot 和 Cursor、Codeium 怎么选？
+
+主要用 VS Code 和 GitHub，Copilot 整合最顺；想要更强的自然语言改代码能力看 Cursor；预算有限可以试 Codeium。各家价格常变，对比时去官网看实时数字。
+
+## 相关推荐
+
+- [2026 免费 AI 编程助手横评：谁更强](/article/free-ai-coding-tools-2026/)
+- [Gemini CLI 实战：免费终端 AI 编程工具](/article/gemini-cli-tutorial/)
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)

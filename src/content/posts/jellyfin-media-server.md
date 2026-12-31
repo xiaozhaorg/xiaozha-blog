@@ -15,6 +15,15 @@ coverAlt: "客厅电视屏幕上播放电影的温馨场景"
 enSlug: "jellyfin-media-server"
 ---
 
+> **一句话结论**：Jellyfin 是完全免费开源的媒体服务器，没有账号、没有功能墙，硬件转码和全平台客户端都免费，是 Plex/Emby 最靠谱的平替。**适合谁**：想搭自己影音库、不想被 Plex Pass 卡住的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 服务端 Docker；客户端 Web / iOS / Android / Android TV / 桌面 |
+| 价格 | 完全免费，无付费墙 |
+| 开源协议 | GPL-2.0 |
+| 部署方式 | Docker Compose，默认端口 8096 |
+
 受够了 Plex 的功能墙、Emby 的付费解锁？想搭个自己的影音库，又怕转码配置太复杂？
 
 这篇讲清 Jellyfin 怎么用 Docker 搭起来、元数据怎么刮削、硬件转码怎么配，一次搞定全家观影。
@@ -22,6 +31,10 @@ enSlug: "jellyfin-media-server"
 Jellyfin 是完全免费开源的媒体服务器，是 Plex 和 Emby 的最佳替代品。没有账号要求、没有功能墙、没有广告，转码和多平台客户端全都有。
 
 这篇从部署讲到硬件转码调优——那是 Jellyfin 体验的分水岭。
+
+!Jellyfin 首页，电影、音乐、剧集媒体库与继续观看
+
+*Jellyfin 首页与媒体库（图源：Jellyfin 官网）*
 
 ## 为什么选 Jellyfin，不用 Plex？
 
@@ -320,3 +333,25 @@ Jellyfin 的核心价值：**免费获得 Plex 八成体验**。硬件转码这�
 部署本身半小时，真正花时间的是整理媒体文件命名——这部分没有捷径，但一次做好以后永久受益。
 
 配好之后，把《Cloudflare Tunnel 免费内网穿透》也看了，你的影音库就能在任何地方看了。存储不够的话，大盘子可以接《Cloudflare R2 对象存储》做冷备份。
+
+## 常见问题
+
+### Jellyfin 免费吗？
+
+完全免费开源（GPL-2.0），硬件转码、多平台客户端都不收费，也不需要注册账号。这正是它和 Plex、Emby 最大的区别。
+
+### Jellyfin 怎么安装？
+
+Docker Compose 一条命令起服务，访问 8096 端口走初始配置向导：建管理员、加媒体库、选中文元数据。电影文件名带年份、剧集用 S01E01 命名，刮削成功率最高。
+
+### Jellyfin 支持中文吗？
+
+支持。初始向导里元数据语言选 Chinese、地区选 China，刮削器会优先找中文标题和简介，界面也有中文。
+
+官网：[jellyfin.org](https://jellyfin.org/)　仓库：[github.com/jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
+
+## 相关推荐
+
+- [Immich 自建相册：Google Photos 免费平替](/article/immich-photo-backup/)
+- [Cloudflare Tunnel：NAS 内网穿透到公网](/article/cloudflare-tunnel/)
+- [Docker Compose 入门教程：5分钟容器编排](/article/docker-compose-tutorial/)

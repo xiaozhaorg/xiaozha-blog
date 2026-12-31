@@ -10,6 +10,15 @@ coverAlt: "Blue storage array lights in cloud server room"
 zhSlug: "cloudflare-workers-blog"
 ---
 
+> **Bottom line**: Workers + KV can run a blog with dynamic logic for free, but a plain Markdown blog is easier on Cloudflare Pages. **Who it is for**: anyone who wants a free site and wants to understand how Workers actually run.
+
+| Item | Details |
+|---|---|
+| Platform | Cloudflare Workers + KV (edge runtime) |
+| Price | Free within limits (100k requests/day) |
+| License | Commercial service; free-tier terms on the official site |
+| Deployment | Wrangler CLI, custom domain supported |
+
 A traditional blog setup reads like a shopping list: buy a VPS (a few hundred to a few thousand dollars a year), install a web server, configure PHP or Node, patch security updates forever, and pray you never get hacked. **Cloudflare Workers** removes every single one of those steps.
 
 Workers is Cloudflare's serverless execution environment. Your code runs on Cloudflare's edge network — more than 300 cities worldwide — inside a tiny, fast JavaScript runtime. For a personal blog, it is a genuinely **zero-cost** hosting solution: free tier, global CDN acceleration, automatic HTTPS, and no server to maintain.
@@ -408,3 +417,28 @@ In this tutorial you learned how to:
 10. **Decide between Workers and Pages** — and pick Pages for most real blogs.
 
 The fastest way to test your understanding is to deploy this exact project and push one article into KV. Then, if you want a more polished blog, explore our guides on [Cloudflare Tunnel for exposing local services](/en/article/cloudflare-tunnel-tutorial/)), [Cloudflare R2 object storage](/en/article/cloudflare-r2-storage/)), and [Docker Compose for self-hosted apps](/en/article/docker-compose-tutorial/)). Happy publishing! 🚀
+
+## FAQ
+
+### Is a Cloudflare Workers blog really free?
+
+The free tier gives 100k requests/day, 100k KV reads and 1,000 KV writes. A personal blog rarely hits that, and a domain is optional thanks to the workers.dev subdomain.
+
+### Workers or Pages for a blog?
+
+Pages for a static Markdown blog — push to Git and it deploys. Workers + KV only earns its keep when you need runtime logic like online editing, comments, or permissions.
+
+### What free-tier limit bites first?
+
+The 10ms CPU time per request. Text handling is fine; image resizing or heavy JSON parsing is not. Also keep KV writes out of the per-request path.
+
+## Related
+
+- [Cloudflare Data Layer: D1, KV and Queues](/en/article/cloudflare-data-layer/)
+- [Vercel vs Cloudflare Pages in 2026](/en/article/vercel-vs-cloudflare/)
+- [Cloudflare R2: 10GB Free Object Storage vs S3](/en/article/cloudflare-r2-storage/)
+
+## Resources
+
+- [Cloudflare Workers docs](https://developers.cloudflare.com/workers/)
+- [Cloudflare Pages docs](https://developers.cloudflare.com/pages/)

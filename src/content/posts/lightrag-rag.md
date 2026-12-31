@@ -13,6 +13,15 @@ coverAlt: "知识图谱节点与向量检索双层结构示意图"
 enSlug: "lightrag-rag"
 ---
 
+> **一句话结论**：LightRAG 在向量检索外再建知识图谱，专治跨文档关联问题；但默认存储只适合测试、默认监听不开认证，上生产要认真配。**适合谁**：知识库问题需要「连点成线」、愿意运维一个服务的团队。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Python 3.11+ 服务，自带 WebUI 与 REST API |
+| 价格 | 免费开源；成本在抽取/查询调用的大模型额度 |
+| 开源协议 | MIT |
+| 部署方式 | uv 安装 lightrag-hku[api]，或 Docker Compose |
+
 你有没有干过这种事：把一堆财报、报道丢给 AI，问它"这几家公司到底是什么关系"。纯向量搜索能给你一堆提到这些公司名字的段落，但它不知道谁和谁有关、这层关系怎么一步步影响到结论。你翻半天，手里还是一堆散着的片段。
 
 [LightRAG](https://github.com/HKUDS/LightRAG) 是港大团队做的开源工具，专门治这个：在向量检索之外再建一张知识图谱，问题来了两头都查。
@@ -20,6 +29,10 @@ enSlug: "lightrag-rag"
 打个比方。传统 RAG 像按关键词翻书找段落——你想找哪段，它给你翻到哪段；LightRAG 除此之外还顺手画了张人物关系图，谁认识谁、谁影响了谁都标在线上。问"这两个人什么关系"，光翻书是翻不出来的，得看图。
 
 说白了，它把"这一段讲了什么"和"这几段之间是什么关系"一起存了下来。
+
+!LightRAG WebUI 知识图谱视图，节点关系与详情面板
+
+*LightRAG WebUI 的知识图谱视图（图源：官方仓库）*
 
 ## 先装上跑起来
 
@@ -102,6 +115,20 @@ LightRAG 解决的就是一件事：把散在文档里的实体连成图，回�
 
 好用，但得当个需要认真运维的服务来看：默认存储只适合测试、默认监听会烧钱、抽取模型要选非思考的、Embedding 要提前定死。这四件事提前放进预案里，它就稳了。
 
+## 常见问题
+
+### LightRAG 免费吗？
+
+软件免费开源（MIT），但每个文本块都要调大模型抽实体关系，模型额度才是真成本。抽取环节务必用快而便宜的非思考模型，别用默认推理模型硬跑。
+
+### LightRAG 怎么安装？
+
+包名是 `lightrag-hku`（不是 lightrag-core），要求 Python 3.11+。`uv tool install "lightrag-hku[api]"` 后配好 .env，跑 `lightrag-server`，打开 9621 端口的 WebUI 即可。
+
+### LightRAG 支持中文吗？
+
+支持。把 .env 里的 `SUMMARY_LANGUAGE=Chinese` 设好，图谱里的实体关系就是中文的，不用去改提示词。
+
 ---
 
 **参考**
@@ -109,4 +136,10 @@ LightRAG 解决的就是一件事：把散在文档里的实体连成图，回�
 - [LightRAG 官方仓库与 README](https://github.com/HKUDS/LightRAG)
 - [论文 arXiv:2410.05779](https://arxiv.org/abs/2410.05779)
 - [官方文档：从默认配置到生产](https://github.com/HKUDS/LightRAG/blob/main/docs/ExploreLightRAG.md)
-- [稀土掘金：LightRAG 的机制、成本与边界](https://juejin.cn/post/7670757585832591400)
+- 稀土掘金：LightRAG 的机制、成本与边界
+
+## 相关推荐
+
+- [Paperless-ngx 文档归档：扫进来就能搜](/article/paperless-ngx-documents/)
+- [Agent Skills 和 MCP 有什么区别？](/article/agent-skills-vs-mcp/)
+- [Ollama 本地部署大模型教程：5 分钟跑起来](/article/ollama-local-llm/)

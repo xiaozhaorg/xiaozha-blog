@@ -26,7 +26,7 @@ Video editors cost thousands a year. PDF editors bill monthly. Your unzip tool s
 
 Most of that cost — and the privacy hit — can be removed with free software. A lot of it is open source, so your data never has to leave your machine.
 
-This guide sorts 22 vetted free apps into six real-world tasks: what each replaces, where to get it, and why it's worth the switch. All are desktop tools you install and run yourself. For server-side self-hosting, see the companion guide: [20 Essential Self-Hosted Open-Source Apps](/article/self-host-apps/).
+This guide sorts 22 vetted free apps into six real-world tasks: what each replaces, where to get it, and why it's worth the switch. All are desktop tools you install and run yourself. For server-side self-hosting, see the companion guide: [20 Essential Self-Hosted Open-Source Apps](/en/article/self-host-apps/).
 
 ## 1. The Big Ones That Replace Paid Suites
 
@@ -117,7 +117,7 @@ Start with the apps that eat the most budget. These aren't crippled free tiers �
 
 - ✅ A local password manager: everything lives in one encrypted file you keep yourself, never in the cloud
 - ✅ Mainstream managers are subscription-based, tens to hundreds a year; this is the buy-once approach — you never pay
-- ✅ Unlike self-hosted Vaultwarden, you don't run a server — one file goes with you (for self-hosting, see [Vaultwarden: Self-Hosted Password Manager](/article/bitwarden-self-host/))
+- ✅ Unlike self-hosted Vaultwarden, you don't run a server — one file goes with you (for self-hosting, see [Vaultwarden: Self-Hosted Password Manager](/en/article/bitwarden-self-host/))
 - ✅ Website: https://keepassxc.org
 
 ## 4. Keep Your Materials Under Control
@@ -158,7 +158,7 @@ Start with the apps that eat the most budget. These aren't crippled free tiers �
 
 - ✅ Run large models locally with one command — download, run, switch, all from the terminal
 - ✅ Works offline and conversations never leave your machine; it's the easiest starting point for local models
-- ✅ Website: https://ollama.com ／ Our guide: [Run Local LLMs with Ollama](/article/ollama-local-llm/)
+- ✅ Website: https://ollama.com ／ Our guide: [Run Local LLMs with Ollama](/en/article/ollama-local-llm/)
 
 ### Open WebUI
 
@@ -203,7 +203,7 @@ Quite a few of these are actually the benchmark in their category. What you save
 In short, this list is desktop software you install and run on your own computer. The self-hosting guide covers services that run on a server, reachable from every device but maintained by you. Pick based on what you actually need.
 
 - ✅ This list is desktop software you install on your own computer — install and go, no server setup
-- ✅ [20 Essential Self-Hosted Open-Source Apps](/article/self-host-apps/) covers services that run on a server, reachable from every device, but you maintain them
+- ✅ [20 Essential Self-Hosted Open-Source Apps](/en/article/self-host-apps/) covers services that run on a server, reachable from every device, but you maintain them
 - ✅ Want to drop paid tools with zero setup? Start here. Want control of your whole household's data? Read the self-hosting guide
 
 ## Resource Roundup

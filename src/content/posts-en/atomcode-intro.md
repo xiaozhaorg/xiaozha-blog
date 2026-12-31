@@ -10,6 +10,15 @@ coverAlt: "Color-highlighted program source code in a dark-themed code editor"
 zhSlug: "atomcode-intro"
 ---
 
+> **Bottom line**: AtomCode is an open-source terminal AI coding agent written in Rust. It connects to any OpenAI-compatible LLM and reads, edits, runs and verifies code in one loop. **Who it's for**: Developers who live in the terminal and want multiple models or a local model.
+
+| Item | Details |
+|---|---|
+| Platforms | macOS / Linux / Windows / HarmonyOS PC, plus VS Code and JetBrains plugins |
+| Price | Free and open source; bring your own LLM API key |
+| License | MIT |
+| Install | One-line install script, or the IDE extension |
+
 ## What Problem Does It Solve?
 
 Most AI coding tools are IDE plugins or web apps — very few run natively in the terminal.
@@ -168,5 +177,25 @@ If you live in the terminal, or want an open-source AI coding tool you can contr
 
 **Resources**
 - AtomCode website: https://atomcode.atomgit.com/
-- GitHub repo: https://github.com/atomcode-ai/atomcode
+- GitHub repo: https://github.com/atomgit-atomcode/atomcode
 - Install script: https://atomcode.atomgit.com/install.sh
+
+## FAQ
+
+### Is AtomCode free?
+
+The tool itself is free and open source (MIT) with no subscription. It still needs an LLM, so model calls are billed by whichever provider you configure — or run a local Ollama model and pay nothing for API usage.
+
+### How do I install AtomCode?
+
+On macOS/Linux run `curl -fsSL https://atomcode.atomgit.com/install.sh | bash`; on Windows use the PowerShell script. Then run `atomcode` in your project folder and the first-run wizard walks you through language, provider and API key.
+
+### How is AtomCode different from Claude Code?
+
+Same category: terminal AI coding agents. AtomCode favors small steps with self-verification, each step undoable and easy to interrupt; Claude Code favors running the task through in fewer, faster steps. Pick control or speed.
+
+## Related
+
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)
+- [Codex CLI Guide: Install, Sign In, Run (2026)](/en/article/codex-cli-getting-started/)
+- [2026 Free AI Coding Assistants Compared](/en/article/free-ai-coding-tools-2026/)

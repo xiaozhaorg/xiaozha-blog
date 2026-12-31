@@ -13,6 +13,15 @@ coverAlt: "终端里一条条命令驱动浏览器，页面元素带 @e1 编号�
 enSlug: "agent-browser"
 ---
 
+> **一句话结论**：agent-browser 把网页压成一张带编号的「现在能点什么」清单，AI 照编号点击，不用读整页源码也不用写脆弱的 CSS 定位。**适合谁**：让 AI Agent 操作网页、又不想为每个网站写死脚本的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | macOS / Linux / Windows（npm 安装），编号功能只支持 Chrome 系 |
+| 价格 | 免费开源 |
+| 开源协议 | Apache-2.0 |
+| 部署方式 | `npm install -g agent-browser` 后运行 `agent-browser install` 下载专用 Chrome |
+
 你有没有让 AI 帮你在网上办过事——查一个要点三层才能看到的订单状态，或者在一堆弹窗和"同意 Cookie"横幅里找出那个真正的按钮？
 
 大多数时候它卡在第一步：它认识文字，但"看"不懂网页。你让它点"提交"，它压根不知道那个按钮藏在哪。
@@ -128,3 +137,23 @@ Use `agent-browser` for browser automation. Before the first use, run
 - [agent-browser 官方仓库](https://github.com/vercel-labs/agent-browser)
 - [官方文档](https://agent-browser.dev)
 - [官方更新记录](https://github.com/vercel-labs/agent-browser/blob/main/CHANGELOG.md)
+
+## 常见问题
+
+### agent-browser 怎么安装？
+
+两行命令：`npm install -g agent-browser`，再运行 `agent-browser install` 下载专用 Chrome（只需第一次）。macOS 也能用 Homebrew，Linux 加 `--with-deps` 补系统依赖；只想试试可以用 `npx agent-browser open example.com`，什么都不用装。
+
+### agent-browser 免费吗？
+
+免费开源，Apache-2.0 协议，由 Vercel Labs 维护。真正花钱的是你调用的 AI 模型本身，工具不收费。
+
+### agent-browser 和 Playwright 有什么区别，该用哪个？
+
+流程固定、要跑成千上万遍的爬取和回归测试用 Playwright；需要 AI 自己判断下一步点哪的任务用 agent-browser，它是给 Agent 的操作界面，不是写死脚本的替代品。
+
+## 相关推荐
+
+- [Agent Skills 和 MCP 有什么区别？](/article/agent-skills-vs-mcp/)
+- [codebase-memory-mcp：AI 记住整个代码库](/article/codebase-memory-mcp/)
+- [Codex CLI 教程：安装登录跑通（2026）](/article/codex-cli-getting-started/)

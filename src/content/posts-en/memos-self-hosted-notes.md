@@ -14,6 +14,15 @@ coverAlt: "Memos arranging short notes along a personal timeline"
 zhSlug: "memos-self-hosted-notes"
 ---
 
+> **Bottom line**: Memos is open-source, self-hosted fragment notes: open it, write, and everything lands on a timeline tied together by tags, with per-note privacy. **Who it's for**: anyone whose ideas die in chat threads and who does not want to hand their scribbles to a cloud notes service.
+
+| Item | Details |
+|---|---|
+| Platform | Web (self-hosted service, browser access) |
+| Price | Free and open source, no subscription tiers |
+| License | MIT |
+| Deployment | One Docker command, port 5230, all data in one folder |
+
 You have done this: an idea pops into your head, so you fire it into a chat window or a "send to self" thread. Two weeks later you scroll and scroll and cannot find it. Writing a proper note for a single sentence, meanwhile, feels absurd — a title, a folder, a template, all for twelve words.
 
 Fragments do not need a more powerful notes app. They need a place you can open, write in, and never organize. That is exactly what Memos is: an open-source, self-hosted note-taking app that gathers your everyday thoughts into a personal timeline.
@@ -30,6 +39,10 @@ Memos is deliberately lightweight:
 There is also an official web clipper for Chrome and Firefox that saves pages, selections and images into your memos as Markdown with a link to the source. An API and MCP server let your own scripts and AI tools write into the timeline too — handy for having an automation log its results where you will actually see them.
 
 Compare it with [Inkstone](/en/article/inkstone-markdown-notebook), which I wrote about earlier: Inkstone is a structured Markdown notebook with backlinks, built for knowledge that has taken shape. Memos handles the step before that — catching a thought while it is still a fragment. The two complement each other; let fragments pile up in Memos, then promote the keepers into your real notes.
+
+![Memos timeline with calendar, tags, and memos by day](/images/memos-self-hosted-notes-shot1.webp)
+
+*The Memos timeline (source: official repository)*
 
 ## Installing: one Docker command, one folder to back up
 
@@ -64,3 +77,24 @@ If your notes are mostly long documents and structured systems, or you want zero
 ## Get it
 
 - Repository: [github.com/usememos/memos](https://github.com/usememos/memos) (MIT licensed; the Docker quick start is right in the README)
+
+## FAQ
+
+### How do I install Memos?
+
+With Docker it is one `docker run` command; open port 5230 and create the first account. Backing up means copying the one mounted folder.
+
+### Is Memos free?
+
+Yes — MIT licensed with no subscription tiers. Your only cost is the NAS or small server it runs on.
+
+### Can Memos replace Notion or Obsidian?
+
+No, and that is not its job. It has no folder hierarchy or link graph; it catches ideas the moment they appear. Structured knowledge still belongs in a full notes tool — the two pair well.
+
+## Related
+
+- [Inkstone: Self-Hosted Markdown Notes on Cloudflare](/en/article/inkstone-markdown-notebook/)
+- [Karakeep Self-Hosted Bookmarks With AI Tagging](/en/article/karakeep-bookmarks/)
+- [FreshRSS: Self-Host Your RSS Reader](/en/article/freshrss-self-hosted-reader/)
+

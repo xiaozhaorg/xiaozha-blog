@@ -10,6 +10,15 @@ coverAlt: "Green circuit board with chips and data lines close-up"
 zhSlug: "immich-photo-backup"
 ---
 
+> **Bottom line**: Immich is the most mature self-hosted photo library — AI face recognition, smart search and automatic phone backup close to Google Photos, with data on your own disks. **Who it's for**: Anyone tired of iCloud/Google Photos fees who has a machine that can run Docker.
+
+| Item | Details |
+|---|---|
+| Platform | Docker server; iOS / Android / Web clients |
+| Price | Free and open source (you provide storage and hardware) |
+| License | AGPL-3.0 |
+| Deployment | Docker Compose, default port 2283 |
+
 If you have ever opened Google Photos and realized the company knows every face in your life, every place you have ever been, and every picture you have ever taken, you have probably asked the obvious question: **"Can I run my own Google Photos?"**
 
 The answer is **Immich** — an open-source, self-hosted photo and video backup solution that comes shockingly close to the Google Photos experience. It has AI face recognition, automatic object tagging, a world map view, shared albums, and polished iOS / Android apps with auto-upload. The big difference is that your photos live on your own server, behind your own firewall, under your own control.
@@ -31,6 +40,10 @@ The motivation for self-hosting photos is simple:
 - **No lock-in.** Files live on your filesystem in their original filenames. Stop using Immich tomorrow? `rsync` your library out and you're done.
 
 ---
+
+![Immich web and mobile UI with albums, map and backup screens](/images/immich-photo-backup-shot1.webp)
+
+*Immich web and mobile interfaces (source: Immich official repo)*
 
 ## What Can Immich Do?
 
@@ -274,7 +287,7 @@ If you already have years of photos in Google Photos, migrating them is a two-st
 
 ### Step 1: Export via Google Takeout
 
-1. Go to [https://takeout.google.com](https://takeout.google.com).
+1. Go to https://takeout.google.com.
 2. Deselect everything, then select **Google Photos**.
 3. Choose export format — keep .jpg / .heic / .mp4 originals.
 4. Set delivery method: **Send download link via email** or **Add to Drive**.
@@ -450,3 +463,25 @@ Immich is the closest open-source analog to Google Photos, with the privacy and 
 9. **Compare Immich to alternatives** — Google Photos, Nextcloud Photos, PhotoPrism.
 
 The next step is to do the migration with your own library — there's nothing quite like the moment your last 10 years of photos load in your own timeline, on your own server, fully searchable, with zero data leaving your home. If you found this guide useful, you might also enjoy our tutorials on [Ubuntu Server initial setup](/en/article/ubuntu-server-setup/)) and [Cloudflare R2 object storage](/en/article/cloudflare-r2-storage/)). Happy photographing! 📸
+
+## FAQ
+
+### Is Immich free?
+
+The software is free and open source (AGPL-3.0); your costs are the machine and disks. For large libraries storage dominates, and off-site backup can start with R2's 10 GB free tier.
+
+### How do I install Immich?
+
+Deploy with Docker Compose: prepare `.env` and `docker-compose.yml`, run `docker compose up -d`, then open port 2283 and register the admin account. 4 GB+ RAM recommended; a GPU speeds up AI recognition a lot.
+
+### Can Immich replace Google Photos?
+
+The experience is close: face recognition, natural-language search, map view and automatic phone backup are all there. Export with Google Takeout and import — keep the .json sidecar files to preserve dates and locations.
+
+Official site: [immich.app](https://immich.app/) · Repo: [github.com/immich-app/immich](https://github.com/immich-app/immich)
+
+## Related
+
+- [Jellyfin Media Server: Free Plex Alternative](/en/article/jellyfin-media-server/)
+- [Docker Compose Tutorial: Container Orchestration in 5 Min](/en/article/docker-compose-tutorial/)
+- [Cloudflare R2: 10GB Free Object Storage vs S3](/en/article/cloudflare-r2-storage/)

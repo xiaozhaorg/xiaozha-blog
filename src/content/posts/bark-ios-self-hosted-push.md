@@ -59,7 +59,7 @@ https://api.day.app/你的key/测试内容
 
 中间那串 `你的key` 就是设备 key，相当于这台手机的推送地址。先复制存好。
 
-![Bark App 首页显示的测试 URL，中间是设备 key](/images/bark-ios-self-hosted-push-shot1.webp)
+!Bark App 首页显示的测试 URL，中间是设备 key
 
 *图源：官方仓库 Finb/Bark*
 

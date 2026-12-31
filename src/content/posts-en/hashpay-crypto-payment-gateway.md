@@ -13,6 +13,15 @@ coverAlt: "Crypto payment gateway interface with multi-chain payments and paymen
 zhSlug: "hashpay-crypto-payment-gateway"
 ---
 
+> **In one line**: HashPay is an open-source crypto payment gateway on Cloudflare Workers — multi-chain, exchange and Telegram payments included, no server to buy. **Who it's for**: store and digital-goods operators who want their own USDT payment channel under their control.
+
+| Item | Details |
+|---|---|
+| Platform | Cloudflare Workers + D1 + Queues |
+| Price | Free and open source; zero cost within Cloudflare free quotas |
+| License | Apache-2.0 |
+| Deployment | One-click deploy from the README; set bot token and app secret |
+
 Adding USDT payments to your own site—how hard is it really?
 
 Sign up with a payment provider, submit documents, wait for approval. Or go the on-chain route and figure out transfers, confirmations, and callback verification for every chain. By the time you're done, you're worn down by servers and config long before any money arrives.
@@ -133,3 +142,9 @@ Yes. HashPay is designed for Cloudflare Workers; the README includes a one-click
 ### How do I confirm a payment went through?
 
 Trust the merchant callback, and verify the signature, timestamp, amount, and duplicate notifications. A browser redirect is not proof of payment. Official encrypted callbacks and retry logic are provided.
+
+## Related reading
+
+- [CFFK: Auto-Delivery Store on Cloudflare](/en/article/cffk-storefront-cloudflare/)
+- [Build a Free Blog on Cloudflare Workers](/en/article/cloudflare-workers-blog/)
+- [XinBlog: Full-Featured Blog on Cloudflare Free](/en/article/xinblog/)

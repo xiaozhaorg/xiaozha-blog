@@ -10,6 +10,15 @@ coverAlt: "Before and after image compression comparison"
 zhSlug: "cloudflare-image-compressor"
 ---
 
+> **Bottom line**: A pure front-end image compressor hosted on Cloudflare Pages — images are processed locally in the browser and never uploaded, at zero server cost. **Who it's for**: anyone building a small tool site or a self-hosted compression page for their blog.
+
+| Item | Details |
+|---|---|
+| Platform | Browser (pure front-end) + Cloudflare Pages hosting |
+| Price | Free (within the Pages free tier) |
+| License | Core library browser-image-compression is MIT |
+| Deployment | Connect GitHub to Pages, or direct-upload the static files |
+
 Large images slow down websites. Compressing them often means losing quality. That's the pain point this tool solves.
 
 Today we're building an online image compressor on Cloudflare Pages — pure frontend processing, images never leave your device, zero cost.
@@ -130,3 +139,28 @@ Build good UX and traffic first, then add ads.
 ## Summary
 
 Cloudflare Pages image compression tool — zero cost, privacy-safe, easy to deploy. Focus on one tool and make it excellent, then expand.
+
+## FAQ
+
+### Are compressed images uploaded to a server?
+
+No. Compression runs entirely in the browser with JavaScript, so images never leave your device — safer than online compression sites for private photos.
+
+### Is it really free? Do I need a server?
+
+Yes, it's free. The static page runs within the Cloudflare Pages free tier with no server; bind your own domain only if you want a nicer URL.
+
+### Which formats are supported? Can it convert to WebP?
+
+JPG, PNG, WebP and other common formats, with conversion to WebP from any of them — typically 25-35% smaller than JPG at near-lossless quality.
+
+## Resources
+
+- Cloudflare Pages docs: https://developers.cloudflare.com/pages/
+- Compression library: https://github.com/Donaldcwl/browser-image-compression
+
+## Related
+
+- [roim-picx: Free Image Hosting on Cloudflare](/en/article/roim-picx-cloudflare-image-hosting/)
+- [IT-Tools: 86 Open-Source Dev Tools in One Box](/en/article/it-tools-dev-toolbox/)
+- [Build a Free Blog on Cloudflare Workers](/en/article/cloudflare-workers-blog/)

@@ -16,6 +16,15 @@ coverAlt: "发光的 AI 芯片与电路板特写，象征大模型算力"
 enSlug: "ollama-local-llm"
 ---
 
+> **一句话结论**：Ollama 是本地大模型运行时，一条命令就能在自己机器上跑 Qwen、Llama、DeepSeek 等开源模型，还自带 REST API 和 OpenAI 兼容接口。**适合谁**：想让数据不出本机、免 API 费用跑本地 AI 的开发者和个人用户。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | macOS / Windows / Linux |
+| 价格 | 免费开源，本地运行无 API 费用 |
+| 开源协议 | MIT |
+| 部署方式 | 官网安装包、Homebrew 或一行脚本安装，默认监听 11434 端口 |
+
 把大模型跑在自己机器上，以前是件麻烦事：装 CUDA、配环境、转格式、调量化。**Ollama** 把这件事压缩成一条命令。
 
 这篇覆盖安装、跑通第一个模型、模型管理、API 调用、配 Web UI，以及按自己硬件选型的建议。
@@ -312,3 +321,26 @@ Ollama 的核心价值是**把本地大模型的门槛降到一条命令**。五
 真正花时间的是后面：按硬件选对模型、用 Modelfile 调教系统提示词、接 Web UI。这些做完，你就有了一个完全免费、数据不出本机、不被限额的 AI 助手。
 
 如果想让本地模型有 ChatGPT 那样的完整体验，接着看《NextChat 部署指南》；想接进编程工作流，看《Cline 实战》里本地模型那部分。
+
+官网：https://ollama.com
+
+## 常见问题
+
+### Ollama 怎么安装？
+
+macOS 从官网下载 .app 或用 `brew install ollama`，Windows 从官网下载安装包，Linux 一条安装脚本即可（命令见上文）。装完 `ollama run qwen3:8b` 就能拉模型开始对话。
+
+### Ollama 免费吗？
+
+免费开源（MIT 协议），本地运行不收 API 费用，模型下载后断网也能用。真正的成本是硬件：7B–8B 模型建议 8GB 内存/显存起步，32B 需要 24GB 左右。
+
+### Ollama 支持中文吗？选哪个模型？
+
+支持，中文优先选 qwen3，代码优先 deepseek-coder-v2，显存很小可以用 phi4。具体标签和参数看 ollama.com/library 的模型页。
+
+## 相关推荐
+
+- [Gemma 4 本地部署指南：消费级显卡能跑](/article/gemma-4-local-deploy/)
+- [NextChat 部署：Vercel 一键自建 AI 助手](/article/nextchat-deploy-guide/)
+- [Cline 教程：开源免费的 AI 编程代理](/article/cline-tutorial/)
+仓库：https://github.com/ollama/ollama

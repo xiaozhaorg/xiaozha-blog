@@ -14,6 +14,15 @@ coverAlt: "Memos 把碎片想法按时间线排列示意图"
 enSlug: "memos-self-hosted-notes"
 ---
 
+> **一句话结论**：Memos 是开源自托管的碎片笔记，打开就能写、按时间线排列、标签串联，逐条可设私密或公开。**适合谁**：想法总记在聊天软件里回头翻不到、又不想把碎碎念交给云笔记的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Web（自托管服务，浏览器访问） |
+| 价格 | 免费开源，无订阅档位 |
+| 开源协议 | MIT |
+| 部署方式 | 一行 Docker，默认 5230 端口，数据在一个文件夹 |
+
 你肯定干过这事：脑子里冒出个想法，顺手发进微信文件传输助手，或者塞进某个聊天窗口。过两周想找，翻聊天记录翻到眼花；真要认真建个笔记文档吧，一句话的事，又觉得不值得起标题、选文件夹、套模板。
 
 碎片想法需要的不是更强大的笔记软件，而是一个打开就能写、写完不用整理的地方。Memos 就是干这个的：开源自托管的笔记应用，把日常想法收进一条属于你自己的时间线。
@@ -30,6 +39,10 @@ Memos 的用法故意做得很「轻」：
 它还有个官方网页剪藏插件（Chrome 和 Firefox），看到好文章、选中一段话、存一张图，都能以 Markdown 形式连同出处链接一起存进 Memos。API 和 MCP 服务端则方便你把脚本或 AI 工具接进来自动记东西——比如让某个自动化流程把运行结果写进时间线。
 
 和站里写过的 [Inkstone](/article/inkstone-markdown-notebook) 对比一下就清楚了：Inkstone 是有双链、成体系的 Markdown 笔记库，适合沉淀成知识；Memos 管的是更前面那一步——想法刚冒头、还没成型的时候，先有个地方接住它。两个并不冲突，碎片在 Memos 里攒够了，再整理进正式笔记也不迟。
+
+!Memos 时间线界面：日历、标签和按天排列的 memo
+
+*Memos 的时间线界面（图源：官方仓库）*
 
 ## 安装：一行 Docker，备份一个文件夹
 
@@ -64,3 +77,24 @@ docker run -d \
 ## 想要的话
 
 - 仓库：[github.com/usememos/memos](https://github.com/usememos/memos)（MIT 开源，Docker 快速开始就在 README 里）
+
+## 常见问题
+
+### Memos 怎么安装？
+
+有 Docker 就行，一行 `docker run` 起服务，打开 5230 端口创建第一个账号。备份就是备份挂载的那一个文件夹。
+
+### Memos 免费吗？
+
+免费，MIT 开源，没有订阅档位。成本只有你跑它的那台 NAS 或小服务器。
+
+### Memos 能替代 Notion 或 Obsidian 吗？
+
+不能，也不是一个定位。它没有文件夹层级和双链图谱，管的是想法刚冒头那一步；成体系的知识管理还是交给正式笔记工具，两者可以配合。
+
+## 相关推荐
+
+- [Inkstone 自托管笔记：不用服务器](/article/inkstone-markdown-notebook/)
+- [Karakeep 自托管书签：AI 自动打标签](/article/karakeep-bookmarks/)
+- [FreshRSS 自托管阅读器：订阅自己管](/article/freshrss-self-hosted-reader/)
+

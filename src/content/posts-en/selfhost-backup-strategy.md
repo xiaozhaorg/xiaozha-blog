@@ -10,6 +10,16 @@ coverAlt: "Hard drive platter and actuator arm, precision mechanics in low light
 zhSlug: "selfhost-backup-strategy"
 ---
 
+> **Bottom line**: Self-hosted backup means the 3-2-1 rule plus Restic's encrypted incremental backups, automated on a schedule and verified with restore drills. **Who it's for**: anyone whose photos, passwords and media live on their own server without a real off-site backup yet.
+
+| Item | Details |
+|---|---|
+| Core tool | Restic (encrypted, incremental, deduplicated) |
+| Price | Restic is free and open source; off-site repo can use R2 free tier |
+| License | BSD-2-Clause |
+| Deployment | Single binary, automated with cron |
+
+
 You spent two weeks setting up Immich, Jellyfin, and Vaultwarden — photos, movies, passwords, all of it. Then one morning the drive dies.
 
 The self-hosting community has a saying: **RAID without a backup is not a backup.** More extreme version: a backup you have never restored is not a backup.
@@ -287,3 +297,25 @@ Self-hosted backups do not need a complex design. They need to **actually run**.
 Do these five and your self-hosted data is genuinely safe. Everything else — encryption extras, multiple backends, Kopia — is garnish.
 
 Our [20 essential self-hosted apps](#) post told you what to install. This one tells you how to keep it. Do both and self-hosting is complete.
+
+Website: [restic.net](https://restic.net) · Repository: [github.com/restic/restic](https://github.com/restic/restic)
+
+## FAQ
+
+### Is Restic free?
+
+Yes, free and open source (BSD-2-Clause), shipped as a single binary. Putting the off-site repository on Cloudflare R2 can fit in the free tier for personal data.
+
+### How often should backups run?
+
+This guide runs cron nightly: dump databases first, then Restic backup, then retention of 7 daily, 4 weekly and 6 monthly snapshots. Automation matters more than the exact schedule.
+
+### Restic or Kopia?
+
+Both do encrypted incremental backups. Restic is more mature with broader backend support, which is why this guide uses it; Kopia adds a GUI and finer policies. Either works — restore drills are what separate real backups from hope.
+
+## Related reading
+
+- [22 Self-Hosted Open Source Apps Worth Running](/en/article/self-host-apps/)
+- [Uptime Kuma: Free Self-Hosted Monitoring](/en/article/uptime-kuma-monitor/)
+- [Docker Compose Tutorial: Container Orchestration in 5 Min](/en/article/docker-compose-tutorial/)

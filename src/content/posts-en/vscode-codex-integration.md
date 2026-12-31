@@ -10,6 +10,15 @@ coverAlt: "Close-up of a glowing AI chip and circuit board, symbolizing the comp
 zhSlug: "vscode-codex-integration"
 ---
 
+> **Bottom line**: Install OpenAI's official Codex extension in VS Code and the AI reads your whole project, edits across files, and shows every change as a diff for your approval. **Who it's for**: VS Code users who want agent-style multi-file edits without switching editors.
+
+| Item | Details |
+|---|---|
+| Platform | VS Code (also desktop app and CLI) |
+| Price | Uses your ChatGPT subscription quota, or pay per API usage |
+| License | Official OpenAI extension; see the official site |
+| Deployment | Search Codex in the Extensions marketplace, verify the publisher is OpenAI, install |
+
 Copilot only completes a single line — change something spanning several files and you still open and paste each one yourself?
 
 Want to say one sentence in VS Code and have the AI read the whole project and edit multiple files on its own?
@@ -60,6 +69,10 @@ Codex supports two OpenAI sign-in methods. Which one you pick depends on how you
 ⚠️ The credentials aren't interchangeable: an API Key, a third-party compatible API, and ChatGPT sign-in are different things. Using a third-party model provider needs its own Provider and Base URL setup — don't paste your Key into project source.
 
 **Sign-in stuck?** Run `Developer: Reload Window` from the command palette. If browser auth succeeded but the editor still shows signed out, sign out and back in once, and check for blocked pop-ups.
+
+![Codex showing a multi-file diff for review in the IDE](/images/vscode-codex-integration-shot1.webp)
+
+*Codex presents changes as diffs for review (source: OpenAI official docs)*
 
 ## 4. Run Your First Task
 
@@ -116,3 +129,23 @@ What tasks are you running through Codex? Share in the comments.
 - [Official Codex docs](https://developers.openai.com/codex)
 - [VS Code website](https://code.visualstudio.com/)
 - [OpenAI API Keys](https://platform.openai.com/api-keys)
+
+## FAQ
+
+### How do I install Codex in VS Code?
+
+Search `Codex` in the Extensions marketplace and check the publisher is OpenAI before installing — avoid lookalike third-party extensions. Prefer the terminal? `npm install -g @openai/codex` installs the CLI, which shares sign-in state with the extension.
+
+### Is Codex free?
+
+There's no standalone free tier: sign in with a ChatGPT Plus/Pro (or higher) subscription to use its Codex quota, or use an API key and pay per usage. The two credential types aren't interchangeable.
+
+### How does it compare to Copilot and Cursor?
+
+Copilot focuses on inline completion; Codex is an agent that reads the whole repo and runs multi-step tasks with reviewable diffs. Cursor is capable too but means switching editors — if you're already on VS Code, the Codex extension is the lowest-friction option.
+
+## Related reading
+
+- [Codex CLI Guide: Install, Sign In, Run (2026)](/en/article/codex-cli-getting-started/)
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)
+- [Cursor Review: Can It Replace VS Code?](/en/article/cursor-vs-vscode/)

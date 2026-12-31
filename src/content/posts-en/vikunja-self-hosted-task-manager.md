@@ -14,9 +14,22 @@ coverAlt: "Vikunja showing the same tasks in list, Kanban, Gantt, and table view
 zhSlug: "vikunja-self-hosted-task-manager"
 ---
 
+> **Bottom line**: Vikunja is open-source, self-hosted task management — list, board, Gantt, and table views over the same tasks, a free Todoist/Trello alternative with data on your own server. **Who it's for**: individuals and small teams with a small server who don't want to pay rent on a to-do list.
+
+| Item | Details |
+|---|---|
+| Platform | Web; tasks sync via CalDAV to calendar/to-do clients |
+| Price | Self-hosting free, unlimited users; official hosted Personal €4/month |
+| License | AGPLv3 |
+| Deployment | Single Docker container, SQLite by default, port 3456 |
+
 To-do apps are prime subscription bait: the free tier caps your projects, reminders cost extra, board view costs extra — and once your whole work and life are inside, renewing becomes a fixed yearly expense. Not to mention your entire plan — what you're doing, where it's stuck, when it's due — sitting on someone else's server.
 
 Vikunja is an open-source (AGPLv3), self-hosted to-do and project manager with a blunt tagline: "the task manager you actually own." It aims to replace both Todoist's lists and Trello's boards, the self-hosted edition has no user limit, and the project states plainly that self-hosting stays free.
+
+![Vikunja task overview](/images/vikunja-self-hosted-task-manager-shot1.webp)
+
+*Vikunja task overview (source: official site vikunja.io)*
 
 ## What's good about it
 
@@ -55,3 +68,23 @@ In short: if you already have a small server and don't want to pay rent on your 
 
 Website: https://vikunja.io
 Repository: https://github.com/go-vikunja/vikunja
+
+## FAQ
+
+### Is Vikunja free?
+
+Self-hosting is completely free — the project says it will stay free with no user limits. If you'd rather not run a server, the official hosted Personal plan is €4/month.
+
+### How do I install Vikunja?
+
+One Docker container with SQLite by default, on port 3456. Set `VIKUNJA_SERVICE_PUBLICURL` to the address you actually open, give the mounted folders to UID 1000, and put HTTPS in front for real use.
+
+### Can I migrate from Todoist or Trello?
+
+Yes — there are official importers for Todoist, Trello, and Microsoft To-Do. Day to day, CalDAV syncs tasks into your existing calendar client, so no dedicated app is required.
+
+## Related reading
+
+- [Memos: A Self-Hosted Timeline for Quick Notes](/en/article/memos-self-hosted-notes/)
+- [Karakeep Self-Hosted Bookmarks With AI Tagging](/en/article/karakeep-bookmarks/)
+- [Actual Budget: Keep Your Budget on Your Devices](/en/article/actual-budget-local-first/)

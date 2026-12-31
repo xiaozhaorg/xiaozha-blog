@@ -15,6 +15,15 @@ coverAlt: "Global network nodes and secure data acceleration illustration"
 zhSlug: "aliyun-esa-free-cdn"
 ---
 
+> **Bottom line**: Alibaba Cloud ESA's free Entrance tier is permanently free with unlimited traffic and no invitation code, bundling CDN, WAF, DDoS protection, and edge functions — but it excludes mainland China and carries no SLA. **Who it's for**: personal sites and blogs whose visitors are mostly overseas, and non-core workloads.
+
+| Item | Details |
+|---|---|
+| Price | Entrance tier: permanently free, unlimited traffic, no SLA |
+| Coverage | Global, excluding mainland China |
+| Included | CDN / WAF / DDoS protection / edge functions (100k requests/day) / free certificates |
+| Activation | Add your site in the console and pick Entrance; no invitation code |
+
 Cloudflare is free, but slow for visitors in mainland China. Tencent EdgeOne is fast domestically, but its free tier caps at 10GB of traffic.
 
 If what you need is **overseas acceleration without a traffic meter hanging over you**, there's another option worth a look — the Alibaba Cloud ESA free tier.
@@ -125,6 +134,13 @@ The international Entrance edition is officially "Unlimited free traffic." The d
 
 ### ESA or EdgeOne free tier?
 ESA for overseas visitors, EdgeOne for domestic visitors. They cover different directions, and you can use both.
+
+
+## Related reading
+
+- [Tencent EdgeOne: Free CDN, Cloudflare Alternative](/en/article/tencent-edgeone/)
+- [Cloudflare Tunnel: Expose Your NAS, No Public IP](/en/article/cloudflare-tunnel/)
+- [Aliyun ¥99/Year Server: Is It Worth It?](/en/article/aliyun-ecs-promotion/)
 
 ---
 

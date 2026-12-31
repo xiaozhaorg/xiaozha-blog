@@ -14,6 +14,15 @@ coverAlt: "办公桌上笔记本电脑与数据图表的工作场景"
 enSlug: "siliconflow-intro"
 ---
 
+> **一句话结论**：硅基流动 SiliconFlow 是把大模型做成水电一样的基础设施，注册送 2000 万 Token、9B 以下小模型永久免费，API 兼容 OpenAI 格式，换个 base_url 就能调 DeepSeek、Qwen、GLM。**适合谁**：没有 GPU 又想低成本用大模型做开发、实验和内容生成的个人开发者与小团队。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 云端 API（SiliconCloud 控制台），无需自建服务器 |
+| 价格 | 按量付费；新用户送 2000 万 Token，9B 以下小模型永久免费 |
+| 开源协议 | 商业云服务，非开源（部分引擎/加速库开源，见官网） |
+| 部署方式 | 注册账号 → 创建 API Key → OpenAI 格式接口直接调用 |
+
 模型随便挑，DeepSeek、Qwen、GLM 一个比一个强。但真要用起来，三个现实问题就来了：算力从哪来？部署怎么搞？成本怎么控？
 
 自己搭集群太重，调 API 又怕贵——这就是硅基流动（SiliconFlow）要解决的问题：把大模型能力做成随手能用的基础设施，像用水用电一样。
@@ -191,3 +200,23 @@ print(response.choices[0].message.content)
 - [SiliconCloud 官网](https://cloud.siliconflow.cn/i/QoiMnsJV)
 - [cloud.siliconflow.cn](https://cloud.siliconflow.cn)
 - [docs.siliconflow.cn](https://docs.siliconflow.cn)
+
+## 常见问题
+
+### 硅基流动免费吗？
+
+有免费层：新用户注册送 2000 万 Token，9B 以下的小模型永久免费。更大的模型按量付费，价格以官网模型页实时标价为准。
+
+### 怎么接入现有项目？
+
+它的 API 兼容 OpenAI 格式，现有代码基本只改 `base_url`（`https://api.siliconflow.cn/v1`）和 API Key 就能迁移，不用重写调用逻辑。
+
+### 和自己用 Ollama 本地部署比，选哪个？
+
+想省心、模型选择多、没有显卡，选硅基流动；数据必须完全留在本地、不依赖网络，选 Ollama。两者也可以混用：日常调云端，敏感数据走本地。
+
+## 相关推荐
+
+- [Ollama 本地部署大模型教程：5 分钟跑起来](/article/ollama-local-llm/)
+- [肖恩AI 免费 API 中转：注册送 7000 额度](/article/shawn-ai-free-api/)
+- [2026 免费 AI 编程助手横评：谁更强](/article/free-ai-coding-tools-2026/)

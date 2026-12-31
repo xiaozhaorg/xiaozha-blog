@@ -14,6 +14,15 @@ coverAlt: "数据中心服务器机架上闪烁的网络指示灯"
 enSlug: "cloudflare-tunnel"
 ---
 
+> **一句话结论**：Cloudflare Tunnel 让内网设备主动向外建隧道，没公网 IP、不用端口映射就能把 NAS 和树莓派暴露到公网。**适合谁**：想在外访问家里 NAS、Home Assistant 的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS / Linux（cloudflared 客户端） |
+| 价格 | 免费（需自备托管在 Cloudflare 的域名） |
+| 开源协议 | cloudflared 为 Apache-2.0 |
+| 部署方式 | 安装 cloudflared，登录后建隧道并写 config.yml |
+
 家里的 NAS、树莓派、Home Assistant 想在外面访问，一看运营商没给公网 IP，卡住了。
 
 想折腾端口映射吧，又怕把路由器端口暴露出去被人扫。
@@ -132,3 +141,24 @@ cloudflared service install
 
 - cloudflared 下载：https://github.com/cloudflare/cloudflared/releases
 - Cloudflare Tunnel 官方文档：https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
+
+## 常见问题
+
+### 没有公网 IP 真的能用吗？
+
+能。cloudflared 主动向 Cloudflare 边缘节点建立加密隧道，公网流量顺隧道进来，路由器不用开任何入站端口。
+
+### 免费吗？需要准备什么？
+
+免费，需要一个托管在 Cloudflare 的域名和一台常开的内网设备；HTTPS 由 Cloudflare 自动提供。
+
+### 和 Tailscale 有什么区别？
+
+Tunnel 把服务公开到公网域名，任何人拿到地址就能访问（可再加 Access 验证）；Tailscale 是私有组网，只有自己设备能进。公开分享选 Tunnel，自己用选 Tailscale。
+
+
+## 相关推荐
+
+- [Cloudflare Tunnel 教程：免费内网穿透实战](/article/cloudflare-tunnel-tutorial/)
+- [Cloudflare Tunnel vs Tailscale](/article/tailscale-vs-cloudflare-tunnel/)
+- [Cloudflare Tunnel 慢怎么办？定位瓶颈](/article/cloudflare-tunnel-slow/)

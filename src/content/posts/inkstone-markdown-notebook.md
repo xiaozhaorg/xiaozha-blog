@@ -13,6 +13,15 @@ coverAlt: "自托管 Markdown 笔记应用界面示意图，展示双链、预�
 enSlug: "inkstone-markdown-notebook"
 ---
 
+> **一句话结论**：Inkstone 把自托管 Markdown 笔记跑在 Cloudflare Workers 上，双链、全文搜索、多端同步都有，不用养服务器，笔记本体永远是纯 Markdown。**适合谁**：想要 Obsidian 式双链又想手机电脑随时写、还不想花钱养服务器的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Web / PWA（桌面与移动布局） |
+| 价格 | Cloudflare 免费额度内零成本（R2 模式需绑卡） |
+| 开源协议 | LGPL-3.0 |
+| 部署方式 | Fork 仓库连 Cloudflare 一键部署，或命令行 wrangler |
+
 笔记放第三方，怕哪天服务关了数据拿不回来。
 自己搭个笔记服务，又得养台服务器、备案、维护，想想就算了。
 想要 Obsidian 那种双链和本地 Markdown，又想手机电脑上随时能写、还不花钱？
@@ -147,3 +156,9 @@ Obsidian 本地体验更成熟、插件生态更大；Inkstone 胜在自托管 +
 ---
 
 笔记想自建又不想养服务器？用 Inkstone 把 Markdown 笔记塞进 Cloudflare，双链、搜索、多端同步全都有。觉得有用点个赞，评论区说说你现在用什么记笔记。
+
+## 相关推荐
+
+- [Memos 自托管笔记：碎碎念的时间线](/article/memos-self-hosted-notes/)
+- [Karakeep 自托管书签：AI 自动打标签](/article/karakeep-bookmarks/)
+- [FreshRSS 自托管阅读器：订阅自己管](/article/freshrss-self-hosted-reader/)

@@ -13,6 +13,15 @@ coverAlt: "Ubuntu 终端屏幕特写，黑色背景上显示绿色命令行提�
 enSlug: "gemini-cli-tutorial"
 ---
 
+> **一句话结论**：Gemini CLI 是对免费用户最友好的终端 AI 编程工具：个人 Google 账号登录每天 1000 次请求、100 万 token 上下文、还开源。**适合谁**：想零成本用终端 agent 做日常小改、查资料、读陌生代码库的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 终端命令行（需 Node.js 20+） |
+| 价格 | 个人 Google 账号登录免费 1000 次/天；API Key 另有免费层 |
+| 开源协议 | Apache 2.0（见官方仓库） |
+| 部署方式 | npx 直接跑、npm 全局安装或 Homebrew |
+
 终端 AI 编程工具 2026 年卷得厉害，Claude Code、Codex CLI、Gemini CLI 三足鼎立。前两个都有入门门槛——Claude Code 要付费 Claude 订阅，Codex 要 ChatGPT 账号或 API。
 
 Gemini CLI 是例外：**用个人 Google 账号登录，每天 1000 次请求免费，100 万 token 上下文，还开源。**
@@ -91,6 +100,11 @@ echo 'export GEMINI_API_KEY="你的key"' >> ~/.bashrc
 ## 核心用法是哪三个交互？
 
 进了 `gemini` 之后，交互逻辑和 Claude Code 很像，但有几个自己的语法：
+
+
+!Gemini CLI 终端界面：对话、写文件和输入框
+
+*Gemini CLI 的终端界面（图源：官方仓库 google-gemini/gemini-cli）*
 
 **`@` 引用文件**——把文件内容喂进上下文，不用复制粘贴：
 
@@ -215,6 +229,25 @@ Gemini CLI 是 2026 年终端 AI 编程里对免费用户最友好的一个：Go
 
 装一个试试，从"总结这个项目结构"这种零风险任务开始。
 
----
 
-**相关阅读**：终端 agent 的另一个选择见 [Claude Code 实战教程](/article/claude-code-tutorial/)；AI 编程工具全貌对比看 [2026 免费 AI 编程工具横评](/article/free-ai-coding-tools-2026/) 和 [ChatGPT vs Claude vs Gemini](/article/chatgpt-vs-claude-vs-gemini/)；想给 agent 扩展能力看 [MCP 生态与实战](/article/mcp-ecosystem/)。
+## 常见问题
+
+### Gemini CLI 真的免费吗？
+
+个人 Google 账号登录每天 1000 次请求、每分钟 60 次，无需绑卡。agent 干一个任务常要烧十几次请求，所以适合交互式开发，不适合无人值守的批量任务。
+
+### Gemini CLI 怎么安装？
+
+先装 Node.js 20+，然后 npx @google/gemini-cli 直接试，或 npm install -g @google/gemini-cli 全局安装，macOS/Linux 也能用 Homebrew。首次启动选主题并完成 Google 授权即可。
+
+### Gemini CLI 能替代 Claude Code 吗？
+
+不完全。日常小改、查资料、读大仓库用 Gemini CLI 很划算，还有内置 Google Search；跨文件大重构和严谨推理，Claude Code 一次成功率更高。两个都装、分工使用是更实际的用法。
+
+官网/仓库：[github.com/google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
+
+## 相关推荐
+
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)
+- [2026 免费 AI 编程助手横评：谁更强](/article/free-ai-coding-tools-2026/)
+- [MCP 生态盘点 2026：AI 编程工具外挂全解析](/article/mcp-ecosystem/)

@@ -14,6 +14,15 @@ coverAlt: "邮箱设置界面展示自定义域名邮箱"
 enSlug: "domain-email-system"
 ---
 
+> **一句话结论**：有域名就能免费搭 `hello@你的域名` 邮箱，新手用 Cloudflare Email Routing 转发最简单，要完整收发选 OquMail。**适合谁**：个人站长、自由职业者和小团队，想要专业形象又不想养邮件服务器的人。
+
+| 项目 | 内容 |
+|---|---|
+| 前提 | 一个自己的域名（Cloudflare 方案需域名托管在 Cloudflare） |
+| 价格 | 免费（两套方案均有免费档，以官网为准） |
+| 开源协议 | 非开源服务，条款见官网 |
+| 部署方式 | 改 DNS 记录即可，无需服务器 |
+
 用 Gmail 跟客户谈合作，总感觉少了点专业劲？想用 `hello@你的域名.com` 这种邮箱，又怕要买服务器、配邮件服务？
 
 其实手里有域名就够了。这篇讲清两种搭域名邮箱的方案——Cloudflare Email Routing 和 OquMail，怎么选、怎么配、别名怎么管、垃圾邮件怎么防，一次说透。
@@ -124,3 +133,25 @@ enSlug: "domain-email-system"
 用域名搭建邮箱系统，成本低、效果好。Cloudflare Email Routing 是最简单的方案，几分钟就能搞定。
 
 有了专属域名邮箱，个人品牌更专业，沟通也更方便。
+
+## 常见问题
+
+### 域名邮箱真的免费吗？
+
+Cloudflare Email Routing 和 OquMail 都有免费档，个人使用基本够。成本主要在域名本身的年费。免费额度与功能限制会变，以两家官网当前说明为准。
+
+### Cloudflare Email Routing 能发邮件吗？
+
+它本身只做收件转发：别人发到 `hello@你的域名`，转发进你的 Gmail。发件要在 Gmail 里设置「以别名身份发送」，验证后就能用域名邮箱地址发信。想要原生完整收发，选 OquMail 这类方案。
+
+### 没有域名能搭吗？
+
+不能，域名邮箱的前提就是你拥有域名并能改 DNS 记录。还没域名的先注册一个，免费域名和低价域名的渠道可以看站内相关推荐里的合集。
+
+## 相关推荐
+
+- [Cloud Mail 免费域名邮箱：无需服务器](/article/cloudflare-cloud-mail/)
+- [自建临时邮箱：Cloudflare 免费部署教程](/article/cloudflare-temp-email/)
+- [2026年免费域名资源合集｜个人开发者建站必备](/article/free-domain-2026/)
+
+**官网/文档**：[Cloudflare Email Routing 官方文档](https://developers.cloudflare.com/email-routing/) · [OquMail 官网](https://oqumail.com/)

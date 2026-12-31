@@ -10,6 +10,15 @@ coverAlt: "Headphones and music visualization on a dark background"
 zhSlug: "mineradio-tutorial"
 ---
 
+> **Bottom line**: Mineradio is a free, open-source music player that signs in to NetEase and QQ Music to sync your playlists, with 3D stereo lyrics and dynamic visuals. **Who it's for**: anyone who cares how their player looks, has playlists split across NetEase and QQ Music, and likes 3D visualization.
+
+| Item | Details |
+|---|---|
+| Platform | Windows / macOS (Electron) |
+| Price | Free, open source, no ads |
+| License | GPL-3.0 |
+| Deployment | Installer from GitHub Releases; a no-login local build also exists |
+
 Want to listen to both NetEase Cloud and QQ Music playlists without jumping between apps? Tired of ugly players plastered with ads, and the good-looking ones charging money?
 
 **Mineradio** solves all of that: a free, open-source music player with nearly 9K GitHub stars. Log in with NetEase or QQ Music, sync your playlists directly, and enjoy 3D stereo lyrics with dynamic visuals — far better looking than a normal player.
@@ -111,3 +120,10 @@ If you want a good-looking, free player that supports the mainstream platforms, 
 
 - Official build: https://github.com/XxHuberrr/Mineradio
 - Local build: https://github.com/oirge/Mineradio
+
+## Related
+
+- [22 Free Apps That Replace Paid Tools](/en/article/free-software-collection/)
+- [Jellyfin Media Server: Free Plex Alternative](/en/article/jellyfin-media-server/)
+- [Aerial: A Clean Apple TV-Style TV Launcher](/en/article/aerial-tv-clean-launcher/)
+

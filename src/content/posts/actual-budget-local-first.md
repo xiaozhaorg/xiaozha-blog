@@ -14,9 +14,22 @@ coverAlt: "Actual Budget 把每月收入分进各个预算信封、数据留在�
 enSlug: "actual-budget-local-first"
 ---
 
+> **一句话结论**：Actual Budget 是免费开源的信封预算法记账工具，预算数据存在自己设备上、离线可用，不用注册账号也不用付订阅。**适合谁**：想认真做预算、又不想把工资流水交给云端的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS / Linux 桌面版，手机用 Web App |
+| 价格 | 免费开源（可选 PikaPods 托管，小额月费） |
+| 开源协议 | MIT |
+| 部署方式 | 桌面版装上即用；多设备同步自搭 Docker 服务器 |
+
 记账这件事有个别扭的地方：你想搞清楚钱花哪了，第一步却要把全部流水交给一家公司的云端，还得每月付订阅费，停付了连自己的历史记录都看不全。财务数据大概是最不该随便托管的东西之一。
 
 Actual Budget 是个免费开源的记账工具，走的是完全相反的路线：没有账号要注册，没有订阅要付，预算数据存在你自己的设备上，离线也能用。官网说它现在有超过 14 万人在用，每个月发一个新版本，社区维护得挺勤。
+
+![Actual Budget 预算主界面](/images/actual-budget-local-first-shot1.webp)
+
+*Actual Budget 的预算主界面：按月把钱分进各个分类信封（图源：官方网站 actualbudget.org）*
 
 ## 它和普通记账 App 的区别：信封预算法
 
@@ -56,3 +69,23 @@ docker run --pull=always --restart=unless-stopped -d \
 
 官网：https://actualbudget.org
 仓库：https://github.com/actualbudget/actual
+
+## 常见问题
+
+### Actual Budget 免费吗？是 YNAB 的平替吗？
+
+免费开源，没有订阅。用的正是 YNAB 同款信封预算法，还内置从 YNAB 迁移的导入工具，老用户可以把预算搬过来，不用从零开始。
+
+### Actual Budget 怎么安装？
+
+只在一台电脑上用，下载 Windows/macOS/Linux 桌面版装上即可。想手机记账、多设备同步，就用官方 Docker 镜像搭一台同步服务器（默认 5006 端口），手机把网页添加到主屏幕当 Web App 用；不想碰命令行的可以用官方推荐的 PikaPods 托管。
+
+### 数据存在哪，离线能用吗？
+
+预算数据存在你自己的设备上，离线可用；自搭同步服务器还能开端到端加密，连服务器都读不了内容。代价是备份得自己管，加密密码忘了谁都救不回来。
+
+## 相关推荐
+
+- [Wallos 订阅管理：自动续费到期提醒](/article/wallos-subscription-tracker/)
+- [自托管开源应用 22 个：告别订阅拿回数据](/article/self-host-apps/)
+- [Paperless-ngx 文档归档：扫进来就能搜](/article/paperless-ngx-documents/)

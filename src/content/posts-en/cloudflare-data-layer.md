@@ -10,6 +10,15 @@ ogImage: "/images/cloudflare-data-layer-en-real.webp"
 coverAlt: "Data center server racks with dense cabling and blinking lights"
 ---
 
+> **Bottom line**: Cloudflare's data layer splits cleanly — D1 when you need SQL, KV for fast config reads, Queues for background jobs — all with free tiers. **Who it's for**: developers building on Workers and deciding where their data should live.
+
+| Item | Details |
+|---|---|
+| Platform | Bound to Cloudflare Workers (D1 / KV / Queues) |
+| Pricing | Generous free tiers on all three; usage-based beyond that |
+| License | Cloudflare managed services, not open source |
+| Setup | Create resources with Wrangler and bind them in wrangler.toml |
+
 Completing the Cloudflare series: I previously wrote about [building a free blog on Workers](/en/article/cloudflare-workers-blog/)) and [R2 object storage](/en/article/cloudflare-r2-storage/)). This post covers the data layer — D1, KV, and Queues, the three fundamentals for storing data in Worker apps: relational data, key-value data, and async tasks.
 
 ## Which One Is For What?
@@ -156,3 +165,25 @@ All three come with generous free tiers (D1: storage and reads/writes; KV: opera
 ## Summary
 
 D1, KV, and Queues complete the "store" side of Worker apps: relational, key-value, and queueing, each covering its own lane — free-tier start, serverless, and globally distributed. Combined with the existing Workers + R2 + [Tunnel](/en/article/cloudflare-tunnel/)) guides, a full-stack app can run on Cloudflare at zero cost.
+
+## FAQ
+
+### Are D1, KV, and Queues free?
+
+All three have generous free tiers (D1 storage and reads/writes, KV operations, Queues messages) — more than enough for personal projects. Beyond that it's usage-based; see Cloudflare's pricing page for current numbers.
+
+### D1 or KV — how do I choose?
+
+Structured data and SQL queries go in D1 (strong consistency); config, cache, and sessions — read-heavy data — go in KV (eventually consistent, fast at the edge). Slow work doesn't belong in the request path; hand it to Queues.
+
+### How do I wire them into a Worker?
+
+Create the resources with Wrangler, declare bindings in `wrangler.toml`, then call them via `env.DB`, `env.BLOG_KV`, and `env.MY_QUEUE`. For D1, the `prepare().bind().all()` pattern keeps queries parameterized and injection-safe.
+
+## Related Articles
+
+- [Build a Free Blog on Cloudflare Workers](/en/article/cloudflare-workers-blog/)
+- [Cloudflare R2: 10GB Free Object Storage vs S3](/en/article/cloudflare-r2-storage/)
+- [Cloudflare Tunnel: Expose Your NAS, No Public IP](/en/article/cloudflare-tunnel/)
+
+**Official docs**: [Cloudflare D1 getting started](https://developers.cloudflare.com/d1/get-started/)

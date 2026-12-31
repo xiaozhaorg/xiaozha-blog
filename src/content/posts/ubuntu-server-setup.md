@@ -15,6 +15,15 @@ coverAlt: "服务器机房中排列整齐的机柜与网络设备"
 enSlug: "ubuntu-server-setup"
 ---
 
+> **一句话结论**：新 Ubuntu 服务器先花二十分钟做完这 10 件事——更新、普通用户、SSH 密钥、防火墙、自动更新、Docker、Fail2ban、Swap、监控——再装应用，能堵掉绝大多数常见攻击路径。**适合谁**：刚开 VPS、准备自托管或部署网站/API 的人。
+
+| 项目 | 内容 |
+|---|---|
+| 适用系统 | Ubuntu Server（22.04 / 24.04 LTS 等） |
+| 价格 | 免费开源，服务器本身费用另计 |
+| 开源协议 | Ubuntu 以 GPL 等开源协议为主 |
+| 操作方式 | SSH 登录后逐项执行，文末附一键脚本 |
+
 新开一台 VPS 或拿到一台新服务器，第一件事不是装应用，而是把地基打好。默认配置的服务器是暴露在公网上的：root 密码登录、没防火墙、没自动更新——上线几天就会被扫描器盯上。
 
 这份清单按顺序做一遍，大约二十分钟，能把绝大多数常见攻击路径堵掉。文末附一键脚本。
@@ -422,3 +431,25 @@ echo "完成。请重新登录并验证 SSH 密钥可用。"
 这十件事按风险排序的话：**SSH 密钥登录 > 防火墙 > 自动更新 > 普通用户**，这四个是必做；Docker、Swap、监控按你的实际需要。
 
 做完了，这台服务器就有了一个像样的地基。接下来不管是搭博客、跑自托管应用还是部署 API，都从这儿开始。想接着装什么，可以看《自托管 20 个必备开源应用》或者《Docker Compose 入门到实战》。
+
+## 常见问题
+
+### Ubuntu Server 初始化先做哪几件？
+按风险排序：SSH 密钥登录、防火墙、自动安全更新、普通用户这四件必做；Docker、Swap、监控按实际需要再加。
+
+### 关掉 SSH 密码登录前要注意什么？
+务必先确认公钥已经装好并能登录，再关密码登录，否则 `PasswordAuthentication no` 一生效你就进不去了。用一键脚本时同理。
+
+### 这套清单适合什么服务器？
+新开的 VPS、家里的小主机、准备跑自托管应用或网站的 Ubuntu Server 都适用，大约二十分钟做完，文末有一键脚本。
+
+## 相关推荐
+
+- [Docker Compose 入门教程](/article/docker-compose-tutorial/)
+- [Uptime Kuma：免费自建网站监控](/article/uptime-kuma-monitor/)
+- [自托管开源应用 22 个](/article/self-host-apps/)
+
+## 资源汇总
+
+- Ubuntu Server 官网：https://ubuntu.com/server
+- Ubuntu 官方文档：https://documentation.ubuntu.com/

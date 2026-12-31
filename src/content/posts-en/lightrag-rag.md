@@ -10,6 +10,15 @@ coverAlt: "Knowledge graph nodes layered over vector retrieval structure"
 zhSlug: "lightrag-rag"
 ---
 
+> **Bottom line**: LightRAG adds a knowledge graph on top of vector search to answer cross-document relationship questions — but default storage is test-only and the default listener has no auth, so production needs real configuration. **Who it's for**: Teams whose questions need connecting the dots, and who will operate a service properly.
+
+| Item | Details |
+|---|---|
+| Platform | Python 3.11+ service with WebUI and REST API |
+| Price | Free and open source; the real cost is LLM calls for extraction/query |
+| License | MIT |
+| Deployment | `uv tool install "lightrag-hku[api]"`, or Docker Compose |
+
 Ever done this: toss a pile of reports into AI and ask "how are these companies actually related?" Plain vector search hands you paragraphs that mention their names, but it has no idea who connects to whom, or how that relationship shapes the conclusion. You dig through it all and still end up with scattered fragments.
 
 [LightRAG](https://github.com/HKUDS/LightRAG) is an open-source tool from HKU's team built for exactly that: on top of vector search, it builds a knowledge graph, and checks both when a question comes in.
@@ -17,6 +26,10 @@ Ever done this: toss a pile of reports into AI and ask "how are these companies 
 Think of it this way. Traditional RAG is like flipping through a book by keyword — you want a paragraph, it finds that paragraph. LightRAG also draws a relationship map on the side: who knows whom, who influenced whom, all marked on the lines. Ask "how are these two people related," and flipping through the book won't get you there. You need the map.
 
 Put plainly, it stores both "what this paragraph says" and "how these paragraphs relate."
+
+![LightRAG WebUI knowledge graph view with node details](/images/lightrag-rag-shot1.webp)
+
+*LightRAG WebUI knowledge graph view (source: official repo)*
 
 ## Install it and give it a spin
 
@@ -99,6 +112,20 @@ LightRAG does one thing: it connects entities scattered across documents into a 
 
 It's useful, but treat it as a service that needs real ops work: default storage is test-only, the default listener burns money, extraction needs a non-thinking model, and the embedding model must be chosen up front. Put those four in your plan and it holds up.
 
+## FAQ
+
+### Is LightRAG free?
+
+The software is free and open source (MIT), but every text chunk triggers an LLM call for entity extraction — model credits are the real cost. Use a fast, cheap non-reasoning model for extraction, not the default reasoning model.
+
+### How do I install LightRAG?
+
+The package is `lightrag-hku` (not lightrag-core) and needs Python 3.11+. Run `uv tool install "lightrag-hku[api]"`, fill in `.env`, start `lightrag-server`, and open the WebUI on port 9621.
+
+### Does LightRAG support Chinese?
+
+Yes. Set `SUMMARY_LANGUAGE=Chinese` in `.env` and the entities and relations in the graph come out in Chinese — no prompt hacking needed.
+
 ---
 
 **References**
@@ -107,3 +134,9 @@ It's useful, but treat it as a service that needs real ops work: default storage
 - [Paper, arXiv:2410.05779](https://arxiv.org/abs/2410.05779)
 - [Docs: from default configuration to production](https://github.com/HKUDS/LightRAG/blob/main/docs/ExploreLightRAG.md)
 - [Juejin: LightRAG's mechanism, cost and boundaries](https://juejin.cn/post/7670757585832591400)
+
+## Related
+
+- [Paperless-ngx: Scan It In, Search It Later](/en/article/paperless-ngx-documents/)
+- [Agent Skills vs MCP: What's the Difference?](/en/article/agent-skills-vs-mcp/)
+- [Ollama Guide: Run Local LLMs in 5 Minutes](/en/article/ollama-local-llm/)

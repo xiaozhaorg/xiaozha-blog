@@ -14,6 +14,15 @@ coverAlt: "配线架上编号的端口与密集的蓝灰色网线"
 enSlug: "tailscale-vs-cloudflare-tunnel"
 ---
 
+> **一句话结论**：它俩不是竞品——给别人访问的公开服务走 Cloudflare Tunnel，给自己设备用的私有连接走 Tailscale，两个都装按公开/私有分工是标准形态。**适合谁**：家里有 NAS、Jellyfin、SSH 等服务，想零开放端口从外网访问的人。
+
+| 项目 | 内容 |
+|---|---|
+| 适用场景 | 公开分享（Tunnel） vs 私有组网（Tailscale） |
+| 价格 | 两者个人使用均免费；Tunnel 需自有域名，Tailscale 个人额度够家用 |
+| 开源协议 | Tailscale 客户端开源、控制服务器可用 Headscale 自建；Tunnel 无自托管替代 |
+| 部署方式 | Tunnel 跑 cloudflared 守护进程；Tailscale 各设备装客户端组 tailnet |
+
 想把家里的服务在外网访问，2018 年的做法是在路由器上开端口映射。2026 年还这么干，等于把内网 IP 挂到扫描器脸上——几小时内就会有机器人尝试暴力破解你的 SSH。
 
 现在有两个主流方案，都做到**零开放入站端口**：Tailscale 和 Cloudflare Tunnel。
@@ -211,3 +220,25 @@ sudo cloudflared service install
 两个都装，按"公开/私有"划清边界，是 2026 年自托管远程访问的标准形态。每月成本 0 元，攻击面接近于零，比任何端口映射方案都安全。
 
 接着可以看《Cloudflare Tunnel 免费内网穿透》把公网那半配好，或者《Ubuntu Server 初始化配置》把服务器地基先打牢。
+
+**官方入口**：[Tailscale 官网](https://tailscale.com) · [Cloudflare Tunnel 产品页](https://www.cloudflare.com/products/tunnel/) · [Headscale 仓库](https://github.com/juanfont/headscale)
+
+## 常见问题
+
+### 只想选一个，选哪个？
+
+选 Tailscale。私有访问（SSH、管理面板、数据库、媒体播放）是天天用的场景，公开分享只是偶发；而且它没有域名门槛和服务条款灰区。真有公开需求时再加一个 cloudflared 容器即可。
+
+### 两个都免费吗？
+
+个人使用都免费。Cloudflare Tunnel 需要一个 DNS 托管在 Cloudflare 的域名；Tailscale 不需要域名，个人免费额度够家用，具体以官网为准。
+
+### Jellyfin 远程看视频走哪个？
+
+走 Tailscale。Cloudflare 条款限制通过 CDN 传输大量非 HTML 内容，远程放 4K 属于灰色地带；WireGuard 点对点没有这类限制。
+
+## 相关推荐
+
+- [Cloudflare Tunnel：NAS 内网穿透到公网](/article/cloudflare-tunnel/)
+- [Tailscale 连上却进不了局域网？这样解决](/article/tailscale-connected-cant-reach-lan/)
+- [RustDesk 免费远程桌面：可自建服务器](/article/rustdesk-self-hosted-remote-desktop/)

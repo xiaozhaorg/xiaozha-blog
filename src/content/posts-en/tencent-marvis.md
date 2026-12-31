@@ -10,6 +10,15 @@ coverAlt: "A laptop and work notes on a tidy office desk"
 zhSlug: "tencent-marvis"
 ---
 
+> **Bottom line**: Marvis is Tencent's OS-level AI assistant — six expert agents work in parallel, can change system settings and manage files, and your phone can remotely take over the PC; 10M free tokens a day. **Who it's for**: heavy Windows/Mac users who want to run their computer by talking to it, with a local privacy mode.
+
+| Item | Details |
+|---|---|
+| Platform | Windows / Mac desktop + iOS / Android remote access |
+| Price | Free, 10M tokens/day (check the official site) |
+| License | Commercial product, not open source |
+| Setup | Download from the official site, sign in with WeChat/QQ |
+
 Want AI to actually do your work, but it only answers one question at a time and stalls on anything complex?
 
 Tencent's Yingyongbao team launched **Marvis** — an OS-level AI assistant that takes a different route: install it and you'll see six little "workhorses" in a virtual office, six expert Agents on call 24/7. Say one thing, and they split the job.
@@ -88,3 +97,24 @@ The arrival of Marvis marks the evolution of AI assistants from chatbots to OS-l
 It's not just an important experiment by Tencent in the AI space — it represents a new paradigm:
 
 When AI can truly understand and control your computer, the traditional graphical interface interaction may be completely transformed.
+
+## FAQ
+
+### Is Marvis free?
+Yes — 10M free tokens a day, no invite code, far more than typical daily use. Check the official site for the current policy.
+
+### How do I install Marvis, and on what platforms?
+Download the Windows/Mac client from the official site and sign in with WeChat or QQ; iOS/Android apps can remotely view and control the PC. Linux doesn't get the OS-level features.
+
+### Is there a privacy mode?
+Yes. In privacy mode, parsing and chat happen locally with nothing uploaded — good for sensitive documents, though the on-device model is weaker than the cloud one.
+
+## Related
+
+- [Agent Skills: Make AI Follow Your Rules](/en/article/agent-skills/)
+- [Cline: Free Open-Source AI Coding Agent](/en/article/cline-tutorial/)
+- [What Is TraeWork?](/en/article/traework-intro/)
+
+## Resources
+
+- Marvis official site: https://marvis.qq.com/

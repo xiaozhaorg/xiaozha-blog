@@ -14,6 +14,15 @@ coverAlt: "团队成员在桌前协作交流的温馨工作场景"
 enSlug: "github-actions-advanced"
 ---
 
+> **一句话结论**：GitHub Actions 进阶就五件事：缓存依赖下载目录、矩阵构建关 fail-fast、定时任务记牢 UTC、密钥用 OIDC 替代长期凭证、工作流复用别复制 YAML。**适合谁**：已经会写基础 workflow、被构建速度和密钥管理拖住的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | GitHub 仓库内置 CI/CD |
+| 价格 | 公开仓库免费；私有仓库额度见官网 |
+| 开源协议 | 平台服务，非开源；actions 生态多为开源 |
+| 部署方式 | 仓库 .github/workflows/ 下写 YAML |
+
 会写 `on: push` + `npm test` 只算入门。真正拖慢团队的是这几件事：每次构建都重新下载依赖、测试在单个 runner 上串行跑一小时、密钥到处复制、YAML 在十几个仓库里各存一份。
 
 这篇讲 5 个能立刻见效的进阶技巧，每个都附可用的 YAML。
@@ -375,3 +384,25 @@ jobs:
 - 安装用 `npm ci` 而非 `npm install`
 
 最后一条常被忽略：`npm install` 会改 lock 文件，CI 里装的依赖可能和本地不是一套。`npm ci` 严格按 lock 安装，可复现，而且更快。
+
+## 常见问题
+
+### GitHub Actions 免费吗？
+
+公开仓库使用标准 runner 免费；私有仓库有每月免费分钟数，超出按量计费，具体额度以 GitHub 官方定价页为准。
+
+### 定时任务为什么没按北京时间跑？
+
+schedule 的 cron 跑的是 UTC。想北京时间凌晨 2 点执行要写 0 18 * * *。另外仓库 60 天无提交活动，定时工作流会被自动禁用，记得配 workflow_dispatch 兜底。
+
+### 缓存 node_modules 为什么不推荐？
+
+里面有按平台编译的原生模块，跨 runner 会崩，还绕过了 npm ci 的完整性校验。正确做法是缓存包管理器的下载目录，setup-node 里一行 cache: 'npm' 就行。
+
+官方文档：[docs.github.com/actions](https://docs.github.com/en/actions)
+
+## 相关推荐
+
+- [Git 进阶技巧：10 个让同事对你刮目相看的高级命令](/article/git-advanced-tips/)
+- [GitHub 学生包攻略：免费撸$1000+服务](/article/github-student-pack/)
+- [Docker Compose 入门教程：5分钟容器编排](/article/docker-compose-tutorial/)

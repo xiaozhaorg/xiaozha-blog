@@ -13,6 +13,15 @@ coverAlt: "数字商品商城后台界面示意图，展示商品管理与自动
 enSlug: "cffk-storefront-cloudflare"
 ---
 
+> **一句话结论**：CFFK 是跑在 Cloudflare Workers 上的开源发卡商城，商品、订单、支付、自动发货、后台全齐，一键部署不用买服务器。**适合谁**：想卖卡密、兑换码等数字商品，又不想维护服务器的个人卖家。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Cloudflare Workers + D1 |
+| 价格 | 免费开源，Cloudflare 免费额度内可零成本运行 |
+| 开源协议 | Apache-2.0 |
+| 部署方式 | README 一键部署按钮，创建 D1 并配置变量 |
+
 想搭个卖卡密、兑换码的小商城，第一步就被服务器费用劝退了？
 
 买 VPS、装环境、配数据库、部署程序，后面还有商品库存、订单、支付、发货一堆事。不熟悉服务器操作的人，光看这串清单就不想动了。
@@ -28,6 +37,10 @@ CFFK 是一个运行在 Cloudflare Workers 上的数字商品商城系统，集�
 仓库：https://github.com/34892002/cffk （Apache-2.0，TypeScript，核实 199 星，核对日期 2026-12-20）
 
 它是 EdgeKey 的升级版，在继承全栈商城、边缘部署、商品卡密管理的基础上，重构扩展了认证、订单履约、支付、推送、媒体和后台运营能力。
+
+!CFFK 商城前台：商品列表与价格、库存状态
+
+*CFFK 商城前台界面（图源：官方仓库）*
 
 ## 最大的亮点：能部署到 Cloudflare，不买服务器
 
@@ -92,6 +105,10 @@ CFFK 支持四种交付方式：
 **SEO**：站点标题描述基础配置之外，还有商品级 Title/Description、动态 Canonical、Open Graph、Twitter Card、社交分享图——准备长期运营商城的，这些省不少事。
 
 **后台**：前台商城和后台都按 shadcn 组件重构，统一 UI、支持暗黑模式，简体中文/繁体中文/英文多语言。管理路径可自定义，不固定用常见地址。
+
+!CFFK 运营后台：订单、已支付金额与订单趋势面板
+
+*CFFK 运营后台面板（图源：官方仓库）*
 
 ## 部署时要填什么？
 
@@ -159,3 +176,9 @@ CFFK 把商城、商品、订单、支付、发货、会员、通知和后台整
 ### 怎么改发卡商城的后台地址？
 
 部署时把 `ADMIN_PATH` 设成难猜的随机字符串（不含 `/`），后台地址就是 `https://你的Workers域名/${ADMIN_PATH}`。首次部署后访问 `/setup` 创建管理员。
+
+## 相关推荐
+
+- [HashPay 开源收款网关：USDT 不用买服务器](/article/hashpay-crypto-payment-gateway/)
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)
+- [在线计算器工具站：Cloudflare Pages 部署](/article/cloudflare-pages-calculator-tool/)

@@ -10,6 +10,15 @@ coverAlt: "Close-up of a glowing AI chip on a circuit board, symbolizing the com
 zhSlug: "claude-sonnet-4"
 ---
 
+> **Bottom line**: Claude Sonnet 4 is a top-tier coding model — cross-file refactoring, architecture understanding, and code review are its strengths, especially paired with Claude Code. **Who it's for**: developers with high code-quality standards who want to test AI coding on real project tasks.
+
+| Item | Details |
+|---|---|
+| Platform | Claude web/API and the Claude Code terminal tool |
+| Pricing | See Anthropic's official pricing page for subscription and API rates |
+| License | Proprietary (closed Anthropic model) |
+| Access | Anthropic API (Python SDK etc.) or Claude Code |
+
 Want an AI that actually writes code, not just autocompletes a line and falls over on a big project?
 
 **Claude Sonnet 4** is built for coding. It consistently ranks near the top on software-engineering benchmarks like SWE-bench Verified — the exact score changes with each release, so check the [official Anthropic page](https://www.anthropic.com/claude/sonnet) rather than memorizing a number from an article.
@@ -71,3 +80,23 @@ Claude Sonnet 4 is a top-tier model for programming, and combined with Claude Co
 - Claude: https://claude.ai/
 - Claude Code install: https://docs.anthropic.com/en/docs/claude-code
 - API pricing: https://www.anthropic.com/pricing
+
+## FAQ
+
+### Is Claude Sonnet 4 free?
+
+A free tier exists with limited quota; for steady use you'll need a subscription or pay-as-you-go API access. Prices shift quarterly — check Anthropic's official pricing page for live numbers.
+
+### How do I use Sonnet 4 through Claude Code?
+
+Run `npm install -g @anthropic-ai/claude-code`, then `claude` inside your project directory; users in China need a mirror and model setup (see our Claude Code guide). You can also call it directly via the Anthropic Python SDK.
+
+### Sonnet 4 vs GPT vs DeepSeek — which one?
+
+Sonnet 4 for cross-file refactoring and code review, GPT for ecosystem and tooling, DeepSeek when budget comes first (verify complex architecture work yourself). Testing on your own real tasks is the only reliable answer.
+
+## Related Articles
+
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)
+- [ChatGPT vs Claude vs Gemini 2026 Compared](/en/article/chatgpt-vs-claude-vs-gemini/)
+- [DeepSeek V4 Coding Test: 1/10 the Price, Good Enough?](/en/article/deepseek-v4-coding/)

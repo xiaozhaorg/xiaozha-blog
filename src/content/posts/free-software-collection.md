@@ -64,7 +64,7 @@ enSlug: "free-software-collection"
 - ✅ 游戏主播和网课老师几乎都在用它，收费录屏软件在功能上很难超过
 - ✅ 官网：https://obsproject.com
 
-![OBS Studio 界面：场景、来源、混音器和推流控制](/images/free-software-collection-shot1.webp)
+!OBS Studio 界面：场景、来源、混音器和推流控制
 
 *OBS Studio 主界面，场景切换、来源列表和音频混音器都在一屏里。图源：OBS 官网*
 
@@ -240,5 +240,5 @@ enSlug: "free-software-collection"
 ## 相关推荐
 
 - [自托管开源应用 22 个：告别订阅拿回数据](/article/self-host-apps/)
-- [LocalSend：手机电脑互传文件，点一下就到](/article/localsend-file-transfer/)
+- LocalSend：手机电脑互传文件，点一下就到
 - [Stirling PDF 自托管工具箱：文件不外传](/article/stirling-pdf-toolbox/)

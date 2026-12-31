@@ -14,6 +14,15 @@ coverAlt: "云层与服务器机房的云计算抽象图"
 enSlug: "docker-mirror-2026"
 ---
 
+> **一句话结论**：国内拉 Docker 镜像超时，配多个镜像源做容错即可解决，个人用户首选阿里云专属加速器。**适合谁**：在国内用 Docker Engine、Docker Desktop 或 containerd/K8s 拉镜像的人。
+
+| 项目 | 内容 |
+|---|---|
+| 适用场景 | Docker Hub 拉取超时、速度慢 |
+| 价格 | 公共镜像源与阿里云加速器免费（以各服务商官网为准） |
+| 配置对象 | Docker Engine / Docker Desktop / containerd |
+| 配置方式 | `daemon.json` 的 `registry-mirrors` 或 containerd `config.toml` |
+
 如果你在国内使用 Docker，肯定遇到过这种崩溃瞬间：`docker pull nginx` 卡在 `Pulling fs layer` 半天不动，最后报一个 `i/o timeout` 或 `TLS handshake timeout`。
 
 Docker Hub 在国内的访问时好时坏，严重影响开发效率。今天就系统整理一下 2026 年 7 月仍然可用的国内镜像加速方案，亲测有效。
@@ -203,3 +212,11 @@ date
 - **关注镜像源动态**：失效了及时切换，别死磕一个
 
 配置好镜像加速后，你会发现 Docker 用起来丝滑多了——`docker pull` 从此告别「等下一杯咖啡」的尴尬。
+
+## 相关推荐
+
+- [Docker Compose 入门教程：5分钟容器编排](/article/docker-compose-tutorial/)
+- [Docker 容器在跑却打不开？排查指南](/article/docker-running-but-cant-access/)
+- [自托管开源应用 22 个：告别订阅拿回数据](/article/self-host-apps/)
+
+**官方参考**：[Docker 官方镜像源（registry mirror）文档](https://docs.docker.com/docker-hub/image-library/mirror/)

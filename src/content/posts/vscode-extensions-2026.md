@@ -15,6 +15,15 @@ coverAlt: "MacBook 旁摆放着耳机与音乐播放器界面"
 enSlug: "vscode-extensions-2026"
 ---
 
+> **一句话结论**：20 个 VS Code 插件按 AI 编程、代码质量、效率、主题、远程开发分类，只装三个就选 GitLens、Prettier + ESLint、Remote - SSH。**适合谁**：新装 VS Code 想一次配齐，或插件装了一堆想精简的人。
+
+| 项目 | 内容 |
+|---|---|
+| 收录范围 | 20 个插件，5 大类，附安装命令与推荐配置 |
+| 价格 | 以免费为主，Copilot/Tabnine 等有付费档 |
+| 安装方式 | `code --install-extension <ID>`，文末有批量脚本 |
+| 同步方式 | Settings Sync 同步设置、快捷键与插件列表 |
+
 VS Code 的真正威力来自插件生态。装对 20 个，效率提升是实打实的；装错 50 个，启动慢一半还互相冲突。
 
 这篇按用途分类，每个插件说明**它解决什么问题、值不值得装**。文末给一条命令批量安装。
@@ -115,6 +124,10 @@ code --install-extension SonarSource.sonarlint-vscode
 ```
 
 ## 三、效率工具
+
+![GitLens 在 VS Code 中展示提交图谱](/images/vscode-extensions-2026-shot1.webp)
+
+*GitLens 的提交图谱界面（图源：GitLens 官方仓库）*
 
 ### GitLens —— Git 增强（必装）
 
@@ -315,3 +328,28 @@ done
 这三个覆盖了日常最高频的痛点。AI 补全按预算在 Codeium 和 Copilot 之间选一个，剩下的按需加。
 
 工具是杠杆，但杠杆撬不动不想动的人。装完插件，重点还是回到代码本身。
+
+## 常见问题
+
+### VS Code 插件怎么批量安装？
+
+每个插件都能用 `code --install-extension <ID>` 命令行安装，文末给了 PowerShell 和 bash 批量脚本，新机器一条命令装完。开着 Settings Sync 的话，插件列表本身也会自动同步。
+
+### 插件装多了会卡吗？
+
+会。每个插件都拖慢启动、占内存，还可能互相冲突。20 个精心选的胜过 100 个随手装的；只对特定项目有用的插件用 Profile 按项目启停，定期用 `@installed` 清理眼生的。
+
+### AI 补全插件选免费的还是 Copilot？
+
+不想付费选 Codeium，个人免费无限用；Copilot 补全质量第一梯队，免费版有月额度可先试。公司项目不能联网的看 Tabnine 本地模型，国产开源可选 CodeGeeX。
+
+## 资源汇总
+
+- [VS Code 官网](https://code.visualstudio.com/)
+- [VS Code 扩展市场](https://marketplace.visualstudio.com/vscode)
+
+## 相关推荐
+
+- [Zed 编辑器体验：Rust 写的到底多快](/article/zed-vs-vscode/)
+- [Cursor 评测：AI IDE 能取代 VS Code 吗](/article/cursor-vs-vscode/)
+- [Git 进阶技巧：10 个让同事对你刮目相看的高级命令](/article/git-advanced-tips/)

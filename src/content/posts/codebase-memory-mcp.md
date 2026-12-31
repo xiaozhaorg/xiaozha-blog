@@ -16,6 +16,15 @@ coverAlt: "MacBook 屏幕上显示着编程代码的编辑器界面"
 enSlug: "codebase-memory-mcp"
 ---
 
+> **一句话结论**：codebase-memory-mcp 把代码库索引成本地知识图谱，经 MCP 让 AI 助手查调用关系和架构，不再靠你粘贴上下文。**适合谁**：用 AI 编程助手维护大项目、又在意代码隐私的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS / Linux |
+| 价格 | 免费开源 |
+| 开源协议 | MIT |
+| 部署方式 | 本地安装，接入支持 MCP 的 AI 助手 |
+
 ## 一、问题到底出在哪？
 
 用 AI 编程助手写代码时，它不了解项目整体架构，写出的代码风格不统一、调用了不存在的函数、重复造轮子——你得一遍又一遍给它粘贴上下文。
@@ -55,6 +64,10 @@ codebase-memory-mcp 是一款高性能代码智能 MCP 服务器，它的思路�
 MCP（Model Context Protocol）是由 Anthropic 提出的模型上下文协议，它允许大模型通过标准化的方式与外部工具和数据源交互。简单说：**MCP 就是 AI 模型的「通用接口」**，就像 USB 接口之于电子设备一样。只要支持 MCP 协议的工具，都可以无缝接入到支持 MCP 的 AI 助手中。
 
 目前支持 MCP 的 AI 助手包括：Claude Desktop、Cursor IDE、Trae、各种基于 MCP 协议的 AI 编程工具。
+
+!codebase-memory-mcp 的 CBM Lens 架构视图：文件夹与符号变成可选择的块，箭头表示索引到的关系
+
+*CBM Lens 架构视图（图源：官方仓库）*
 
 ## 三、核心功能有哪些？
 
@@ -138,6 +151,10 @@ cargo build --release
 
 4. 保存配置，重启 Claude Desktop
 5. 在对话中就可以使用代码库索引功能了
+
+!CBM Lens Explore 视图：源码阅读器与文件影响、直接依赖并排显示
+
+*CBM Lens Explore 视图（图源：官方仓库）*
 
 ## 五、实际用起来怎么样？
 
@@ -237,6 +254,26 @@ codebase-memory-mcp 切中了 AI 编程时代的一个核心痛点：**如何让
 - [Anthropic Claude](https://www.anthropic.com/claude)
 
 ---
+
+## 常见问题
+
+### codebase-memory-mcp 怎么安装？
+
+包管理器、源码编译或 GitHub Release 下载二进制三选一，装好后在 Claude Desktop 等 MCP 客户端里加一条 mcpServers 配置，重启即可。
+
+### 免费吗？代码会上传吗？
+
+免费开源，索引和查询全部在本地完成，代码不上传任何服务器。
+
+### 和普通全文搜索有什么区别？
+
+它理解函数、类、调用关系这些语义结构，可以直接问「这个函数被谁调用」，全文搜索只能匹配关键词。
+
+## 相关推荐
+
+- [Agent Skills 和 MCP 有什么区别？](/article/agent-skills-vs-mcp/)
+- [MCP 生态盘点 2026：AI 编程工具外挂全解析](/article/mcp-ecosystem/)
+- [Codex CLI 教程：安装登录跑通（2026）](/article/codex-cli-getting-started/)
 
 ## 资源汇总
 

@@ -10,6 +10,15 @@ coverAlt: "A terminal showing a specification document beside the generated code
 zhSlug: "spec-kit-sdd"
 ---
 
+> **Bottom line**: Spec Kit is GitHub's spec-driven development toolkit — the AI first writes down what to build and what "done" means, then plans, breaks down tasks, implements, and checks the result against the spec. **Who it's for**: people whose AI coding keeps drifting, multi-agent features, and 0-to-1 projects; skip the ceremony for one-off scripts.
+
+| Item | Details |
+|---|---|
+| Platform | Linux / macOS / Windows; needs Python 3.11+ and uv |
+| Price | Free and open source (the cost is process: ~a dozen docs per feature) |
+| License | MIT (see official repo) |
+| Setup | `uv tool install specify-cli`, then `specify init` in your project |
+
 You've probably had this happen: you describe a feature, the AI dutifully writes three thousand lines, and it went off the rails at step two. You rewrite the prompt, try again, and drift again. Before you know it, the afternoon is gone and all you've done is wonder why it keeps getting you wrong.
 
 In plain terms: ambiguous requirements in, faithfully wrong code out. The problem usually isn't that the AI can't write code — it's that it doesn't know what you actually want.
@@ -143,3 +152,9 @@ If your pain has shifted from "it can't write code" to "it writes the wrong code
 - [github/spec-kit — official repository and docs](https://github.com/github/spec-kit)
 - [Spec Kit documentation site](https://github.github.io/spec-kit/)
 - [Juejin: Getting started with GitHub Spec Kit](https://juejin.cn/post/7705577542891421706)
+
+## Related
+
+- [Agent Skills: Make AI Follow Your Rules](/en/article/agent-skills/)
+- [Codex CLI Guide: Install, Sign In, Run (2026)](/en/article/codex-cli-getting-started/)
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)

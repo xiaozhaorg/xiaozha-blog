@@ -13,6 +13,15 @@ coverAlt: "Self-hosted temporary email interface with inbox, code extraction and
 zhSlug: "cloudflare-temp-email"
 ---
 
+> **Bottom line**: cloudflare_temp_email self-hosts a disposable mailbox on your own domain using Cloudflare's free services — send/receive, verification-code extraction and Telegram included. **Who it's for**: anyone who doesn't want sign-up spam in their main inbox and finds public temp-mail domains blocklisted.
+
+| Item | Details |
+|---|---|
+| Platform | Cloudflare Workers + Pages + D1/KV + Email Routing |
+| Price | Free within Cloudflare's free tier (bring your own domain) |
+| License | MIT |
+| Deployment | CLI, Cloudflare dashboard, or GitHub Actions |
+
 Every signup needs an email — put your real one and the spam never stops.
 Use a public disposable inbox and its domain is blacklisted everywhere, codes never arrive, and privacy is questionable.
 You want a temporary mailbox on your own domain, without running a mail server?
@@ -28,6 +37,10 @@ In one line: **a full-featured temporary email service on Cloudflare, on your ow
 The project is `dreamhunter2333/cloudflare_temp_email` on GitHub. As of 2026-12-20 it has 12,267 stars, is written in TypeScript, licensed MIT, and its latest commit was 2026-12-20 — very active. [Repository](https://github.com/dreamhunter2333/cloudflare_temp_email) · [Docs](https://temp-mail-docs.awsl.uk/en/) · [Live demo](https://mail.awsl.uk/)
 
 Official disclaimer: for learning and personal use only; don't use it for illegal activity.
+
+![cloudflare_temp_email inbox: message list with verification codes](/images/cloudflare-temp-email-shot1.webp)
+
+*The self-hosted temp-mail inbox (source: official repo screenshot)*
 
 ## What it can do
 
@@ -113,3 +126,9 @@ Yes. The README explicitly supports sending mail with attachments, and you can c
 ---
 
 Don't let signups pollute your real inbox? Build a temporary email on Cloudflare — free, on your own domain. Found it useful? Tell me how you fight spam in the comments.
+
+## Related
+
+- [Cloud Mail: Free Domain Email, No Server](/en/article/cloudflare-cloud-mail/)
+- [Build a Custom Email System on Your Domain: Complete Guide](/en/article/domain-email-system/)
+- [Free Domains in 2026: A Guide for Developers](/en/article/free-domain-2026/)

@@ -10,6 +10,15 @@ coverAlt: "Multi-layer reverse proxy chain with the attacker IP resolved at the 
 zhSlug: "fail2ban-reverse-proxy"
 ---
 
+> **Bottom line**: If Fail2ban bans 127.0.0.1, your log records the reverse proxy's IP — use Nginx's realip module to write the real client IP into the log first, then Fail2ban can ban the right address. **Who it's for**: self-hosters whose service sits behind Nginx, Docker, or a panel proxy and whose bans aren't stopping attacks.
+
+| Item | Details |
+|---|---|
+| Platforms | Linux servers (Nginx reverse-proxy setups) |
+| Price | Free and open source |
+| License | GPL-2.0-or-later (see official repo) |
+| Setup | Fail2ban on the host + Nginx `ngx_http_realip_module` |
+
 You set up Fail2ban, run `fail2ban-client status`, and see a few IPs sitting in the Banned list — looks like it's doing its job. Then you check again: the attacks haven't slowed down one bit. The login page is still being tried over and over. You look closer at one of those banned IPs — `127.0.0.1`.
 
 Plain and simple: Fail2ban is banning your reverse proxy, not the person actually trying to get in.
@@ -142,3 +151,23 @@ If the log has the real IP, Fail2ban has something to ban; when a proxy hides it
 - [Fail2ban Developing Filters / Filter Security](https://fail2ban.readthedocs.io/en/latest/filters.html)
 - [Nginx official ngx_http_realip_module docs](https://nginx.org/en/docs/http/ngx_http_realip_module.html)
 - [Juejin: Protect Gitea with Fail2ban (reverse proxy config)](https://juejin.cn/post/7180282570892902437)
+
+## FAQ
+
+### How do I install Fail2ban?
+
+Use your package manager — e.g. `sudo apt install fail2ban` on Debian/Ubuntu — then enable the jails you need (such as sshd). But behind a reverse proxy, installing isn't enough: the log must record the real client IP first, or you'll only ban the proxy.
+
+### Is Fail2ban free? Does it have a GUI?
+
+It's free and open source (GPL). There's no graphical interface — config files plus the `fail2ban-client` command, with English docs. Day to day you mostly use status and unban, which is easy to pick up.
+
+### Why do attacks continue after IPs get banned?
+
+You're probably banning the proxy address (127.0.0.1 or a Docker subnet) while the attacker's real IP never reaches the log. Check the Banned list in `fail2ban-client status` and the `$remote_addr` column in Nginx's access.log, then fix it with the realip module or a custom filter as shown above.
+
+## Related
+
+- [Ubuntu Server Setup: 10 First Steps](/en/article/ubuntu-server-setup/)
+- [Docker Container Running but Browser Can't Open It?](/en/article/docker-running-but-cant-access/)
+- [BT Panel 404 Error: Port Taken by Nginx](/en/article/bt-panel-404/)

@@ -16,6 +16,15 @@ coverAlt: "cups-web web print service interface diagram"
 zhSlug: "cups-web-home-print-server"
 ---
 
+> **Bottom line**: cups-web turns a USB printer plugged into your NAS into a LAN web printing service — upload and preview in the browser, or print straight from AirPrint. **Who it is for**: anyone with an always-on NAS or mini PC who is tired of booting the desktop for one page.
+
+| Item | Details |
+|---|---|
+| Platform | Linux host / NAS (Docker) |
+| Price | Free and open source |
+| License | MIT |
+| Deployment | Docker Compose; web UI on 1180, CUPS admin on 631 |
+
 The printer is plugged into the desktop in the study. You're in the living room with a tablet and one slip of paper to print.
 
 So you get up and boot the PC. You wait for it to slowly come up, send the file over WeChat, walk back to the computer and click print. Then remember to delete the file afterwards. Five minutes, for one page.
@@ -31,6 +40,10 @@ Page ranges accept things like `1-3,5`. When you switch printers, re-check the d
 Saved settings become presets you can pick next time. Print history keeps the original file, so a crooked or jammed job can be reprinted without hunting the file down again. There's a scheduled photo queue of up to 100 JPG, PNG or GIF files, repeating daily, weekly or monthly, which works nicely for printing kids' drawings. All-in-one owners can scan multi-page PDFs from the browser too, confirming each page on a flatbed or filling in the sheet count for an ADF.
 
 That covers the "I upload a file" path. Photos on your phone or notes in a memo app take a different route. The default Compose setup includes Avahi, so cups-web advertises AirPrint on the LAN. On an iPhone or iPad you pick the printer straight from the share sheet, no app to install. If you run 飞牛 fnOS, there's an FPK package documented in the repo, so setup is a few clicks in the web UI.
+
+![cups-web print page: printer and print settings on the left, PDF preview on the right](/images/cups-web-home-print-server-shot1.webp)
+
+*Print settings and PDF preview (source: official repository)*
 
 ## Two things to keep straight during setup
 
@@ -49,3 +62,23 @@ Job submitted but nothing comes out? CUPS accepted it, so don't hit submit again
 Missing glyphs in a converted document mean the server or browser lacks the font. Install it from the admin page, or confirm the replacement and re-check the layout. One last distinction worth knowing: Web Lite converts documents in the browser and only hands the finished PDF to the server, so it has neither scheduled tasks nor server-side conversion. You want the full build for those.
 
 The project is at [github.com/hanxi/cups-web](https://github.com/hanxi/cups-web), deployment and migration notes at [quick-start.md](https://github.com/hanxi/cups-web/blob/master/docs/quick-start.md), troubleshooting at [faq.md](https://github.com/hanxi/cups-web/blob/master/docs/faq.md), and builds at [Releases](https://github.com/hanxi/cups-web/releases/latest). Figures checked on 2026-12-24.
+
+## FAQ
+
+### How do I install cups-web?
+
+Download the release docker-compose.yml, change CUPSPASSWORD in .env, and run docker compose up -d. Add and share the printer on port 631 first, then print from the web UI on 1180.
+
+### Is it free? Can phones print directly?
+
+Free and open source. Avahi advertises AirPrint by default, so iPhone and iPad can pick the printer from the share sheet with no app.
+
+### The web UI shows no printer — now what?
+
+Usually the queue was never added and shared in the CUPS admin page on 631. Keep the two logins straight: print on 631, admin/admin first login on 1180.
+
+## Related
+
+- [22 Self-Hosted Open Source Apps Worth Running](/en/article/self-host-apps/)
+- [OpenList: Unify 45 Cloud Drives in One Page](/en/article/openlist-multi-drive-hub/)
+- [Tailscale Connected but LAN Unreachable? Fix It](/en/article/tailscale-connected-cant-reach-lan/)

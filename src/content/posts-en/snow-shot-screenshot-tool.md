@@ -16,6 +16,15 @@ coverAlt: "Snow Shot screenshot and annotation tool interface"
 zhSlug: "snow-shot-screenshot-tool"
 ---
 
+> **Bottom line**: Snow Shot packs screenshots, local OCR, pin-on-top images and screen recording into one free open-source app; recognition stays on your machine and nothing goes online unless you enable online features. **Who it's for**: anyone who constantly pulls text from chats and documents or codes against a reference image, without handing screenshots to an online OCR service.
+
+| Item | Details |
+|---|---|
+| Platform | Windows / macOS 15+ (Mini: Windows and Apple Silicon Mac only) |
+| Price | Free and open source, no paid tier |
+| License | GPL-3.0-or-later |
+| Setup | One line via WinGet / Scoop / Homebrew, or grab the installer from Releases |
+
 Taking the screenshot is the easy part. It's everything after that gets messy.
 
 A quote from a chat log you want as text. A reference image you want pinned next to your editor while you code. A short walkthrough to record for a colleague. That used to mean three apps, and the text extraction was the awkward one — screenshots with customer names or internal dashboards don't belong on a cloud OCR service.
@@ -42,6 +51,10 @@ Scoop users: `scoop bucket add extras` then `scoop install extras/snowshot`. On 
 
 The first thing to do after installing isn't capturing — it's binding a key in Global Shortcuts. After that it's press the key ↓ select ↓ extract text or pin.
 
+![Snow Shot global shortcut settings: capture, pin to screen and text recognition each get their own key](/images/snow-shot-screenshot-tool-shot1.webp)
+
+*Snow Shot's global shortcut settings (source: official site snowshot.top)*
+
 ## Full edition or Mini
 
 Two packages are published, and the difference isn't just size.
@@ -66,6 +79,10 @@ Yes. The README specifies local OCR for text extraction, and the full offline in
 
 Yes, GPL-3.0-or-later, available straight from the website and Releases with no paid tier.
 
+### Full edition or Mini — which one?
+
+When in doubt, take the full edition: OCR resources included, nothing missing. Mini drops QR codes, tables, translation and more, and you fetch OCR models yourself; it only suits people who know they just need capture and pinning, on Windows or Apple Silicon.
+
 ## Links
 
 - Website: https://snowshot.top
@@ -74,3 +91,9 @@ Yes, GPL-3.0-or-later, available straight from the website and Releases with no 
 - Downloads: https://github.com/mg-chao/snow-shot/releases
 - Edition differences: https://github.com/mg-chao/snow-shot/blob/main/docs/snow-shot-releases.md
 - Issue tracker: https://github.com/mg-chao/snow-shot/issues
+
+## Related
+
+- [22 Free Apps That Replace Paid Tools](/en/article/free-software-collection/)
+- [IT-Tools: 86 Open-Source Dev Tools in One Box](/en/article/it-tools-dev-toolbox/)
+- [LocalSend: Send Files Between Phone and PC in One Tap](/en/article/localsend-file-transfer/)

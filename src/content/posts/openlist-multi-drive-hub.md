@@ -119,5 +119,5 @@ OpenList 是 AList 在 2025 年信任危机后分出的社区分支，功能基�
 ## 相关推荐
 
 - [Syncthing 文件同步：不用网盘自动对齐](/article/syncthing-file-sync/)
-- [LocalSend：手机电脑互传文件，点一下就到](/article/localsend-file-transfer/)
+- LocalSend：手机电脑互传文件，点一下就到
 - [Paperless-ngx 文档归档：扫进来就能搜](/article/paperless-ngx-documents/)

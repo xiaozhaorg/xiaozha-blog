@@ -51,3 +51,9 @@ Hi，欢迎你来。
 
 - [本站首页](/)
 - [Astro 官网](https://astro.build)
+
+## 相关推荐
+
+- [Astro 双语站 SEO 踩坑：5 个问题](/article/astro-seo-pitfalls/)
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)
+- [自托管开源应用 22 个：告别订阅拿回数据](/article/self-host-apps/)

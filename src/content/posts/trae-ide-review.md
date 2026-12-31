@@ -14,6 +14,15 @@ coverAlt: "深色主题代码编辑器中色彩高亮的程序源码"
 enSlug: "trae-ide-review"
 ---
 
+> **一句话结论**：Trae 是字节的 AI 原生 IDE，Builder 模式能从一句话生成整个项目，中文友好、免费门槛低；大项目和插件生态还不如 Cursor/VS Code 成熟。**适合谁**：中文开发者、做快速原型和小项目、想免费试 AI 编程的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | macOS / Windows（Linux 见官网） |
+| 价格 | 主打免费，具体额度以官网为准 |
+| 开源协议 | 商业产品，非开源（基于 VS Code） |
+| 部署方式 | 官网下载安装，可导入 VS Code/Cursor 配置 |
+
 又出来一个 AI 编辑器，凭什么值得你换掉用顺手的 VS Code？
 
 Trae 是字节做的 AI 原生 IDE，免费能用、主打自动写代码。到底好不好用、适不适合你？
@@ -21,6 +30,10 @@ Trae 是字节做的 AI 原生 IDE，免费能用、主打自动写代码。到�
 这篇讲它的核心模式、一个 Demo 级任务的实测过程，以及它和 Cursor 的可核查差异。功能额度随时在变，具体数字以官网为准。
 
 先看它能干什么。
+
+!TRAE IDE 窗口：左侧项目入口，右侧与 Agent 协作面板
+
+*TRAE 桌面端 IDE 窗口与 Agent 协作面板（图源：TRAE 官方文档）*
 
 ## 一、Trae 有哪些核心模式？
 
@@ -96,3 +109,20 @@ Trae 是字节做的 AI 原生 IDE，免费能用、主打自动写代码。到�
 - macOS（Apple Silicon / Intel）
 - Windows
 - Linux（开发中）
+
+## 常见问题
+
+### Trae 免费吗？
+官方主打免费，个人上手不用先掏钱；具体免费额度和付费档位变动快，以官网为准。
+
+### Trae 怎么安装？支持 Linux 吗？
+官网下载 macOS（Apple Silicon/Intel）或 Windows 版安装即可，可导入 VS Code/Cursor 配置；Linux 支持情况见官网最新说明。
+
+### Trae 和 Cursor 选哪个？
+中文交互、免费门槛和 Builder 快速原型选 Trae；插件生态和大项目成熟度 Cursor 更稳。拿自己手上的真实项目各试一遍再决定。
+
+## 相关推荐
+
+- [Cursor 评测：AI IDE 能取代 VS Code 吗](/article/cursor-vs-vscode/)
+- [Codex CLI 教程：安装登录跑通](/article/codex-cli-getting-started/)
+- [TraeWork 是什么：AI 任务丢云端跑](/article/traework-intro/)

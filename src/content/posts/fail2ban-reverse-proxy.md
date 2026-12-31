@@ -13,6 +13,15 @@ coverAlt: "多层反向代理链路示意图，攻击者 IP 经代理后被还�
 enSlug: "fail2ban-reverse-proxy"
 ---
 
+> **一句话结论**：Fail2ban 封到 127.0.0.1 说明日志里记的是反向代理 IP，先用 Nginx realip 模块把真实 IP 写进日志，Fail2ban 才能封对人。**适合谁**：服务藏在 Nginx、Docker 或面板反代后面、攻击封不住的自托管用户。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Linux 服务器（Nginx 反向代理场景） |
+| 价格 | 免费开源 |
+| 开源协议 | GPL-2.0-or-later（见官方仓库） |
+| 部署方式 | 宿主机安装 Fail2ban + Nginx `ngx_http_realip_module` |
+
 你装好了 Fail2ban，跑 `fail2ban-client status` 一看，Banned IP 列表里躺着好几个 IP，看着挺像在干活。结果回头一看，攻击一点没停，登录口还在被人一遍遍试。你点开那个被封的 IP 仔细瞅——`127.0.0.1`。
 
 说白了，Fail2ban 封的是你的反向代理，不是真正来打你的人。
@@ -144,3 +153,23 @@ Fail2ban 在容器里跑 `iptables -I ... -j DROP`，但 **Docker 自己也在�
 - [Fail2ban 官方 Developing Filters / Filter Security](https://fail2ban.readthedocs.io/en/latest/filters.html)
 - [Nginx 官方 ngx_http_realip_module 文档](https://nginx.org/en/docs/http/ngx_http_realip_module.html)
 - [稀土掘金：使用 Fail2ban 保护 Gitea（反向代理配置）](https://juejin.cn/post/7180282570892902437)
+
+## 常见问题
+
+### Fail2ban 怎么安装？
+
+Linux 上用包管理器装即可，如 Debian/Ubuntu 的 `sudo apt install fail2ban`，装完按需启用 jail（如 sshd）。但服务在反向代理后面时，光装好不够，必须先让日志记下真实 IP，否则封的全是代理。
+
+### Fail2ban 免费吗？有中文界面吗？
+
+免费开源（GPL 协议）。它没有图形界面，靠配置文件和 `fail2ban-client` 命令管理，文档以英文为主；日常操作就 status、unban 几个命令，不难上手。
+
+### 封了 IP 攻击为什么还没停？
+
+大概率封的是代理地址（127.0.0.1 或 Docker 网段），真正的攻击者 IP 根本没进日志。先查 `fail2ban-client status` 的 Banned 列表和 Nginx access.log 的 `$remote_addr` 列，再按本文用 realip 模块或自定义 filter 修正。
+
+## 相关推荐
+
+- [Ubuntu Server 初始化：新服务器必做 10 件事](/article/ubuntu-server-setup/)
+- [Docker 容器在跑却打不开？排查指南](/article/docker-running-but-cant-access/)
+- [宝塔面板 404 打不开？端口被占用](/article/bt-panel-404/)

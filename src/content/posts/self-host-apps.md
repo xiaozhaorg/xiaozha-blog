@@ -15,6 +15,16 @@ coverAlt: "办公桌上笔记本电脑与数据图表的工作场景"
 enSlug: "self-host-apps"
 ---
 
+> **一句话结论**：22 个值得自托管的开源应用按九类整理好，笔记、网盘、影音、密码、监控都有成熟平替，数据和订阅费一起拿回来。**适合谁**：订阅越交越多、想把照片密码攥回自己手里，又愿意每月花一两个小时维护的人。
+
+| 项目 | 内容 |
+|---|---|
+| 收录范围 | 笔记 / 网盘 / 影音 / 密码 / 自动化 / 监控等九类 22 个 |
+| 价格 | 软件免费开源，成本是一台小主机或 VPS |
+| 开源协议 | 各项目不同，见各自官网 |
+| 部署方式 | 基本都能 Docker Compose 跑起来 |
+
+
 Netflix、Spotify、iCloud、Dropbox、1Password、Notion——随便挑几个加起来，一年就是上千块，数据还不在自己手里。
 
 想省钱、又想把照片和密码攥在自己手上？自托管是另一条路：在自己机器上跑这些服务的开源替代品。
@@ -95,6 +105,10 @@ Netflix、Spotify、iCloud、Dropbox、1Password、Notion——随便挑几个�
 - ✅ AI 标签 + EXIF 元数据支持好，适合有大量 RAW 照片要归档的人
 - ✅ 比 Immich 轻，但没有官方手机 App，主打「管理」而非「备份」
 - ✅ 官网：https://photoprism.app
+
+![Immich 自建相册界面：照片时间线与自动备份](/images/self-host-apps-shot1.webp)
+
+*清单里的 Immich 相册界面（图源：官方仓库 immich-app/immich）*
 
 ## 四、密码 & 安全（替代 1Password、LastPass）
 
@@ -236,3 +250,9 @@ Netflix、Spotify、iCloud、Dropbox、1Password、Notion——随便挑几个�
 不用一次全装。先挑最想替掉的那笔订阅——比如每月都在交的网盘或密码管理器——装一个对应应用，用一周。顺手了，再上下一个。
 
 觉得有用就转给同样在为订阅费纠结的朋友；你自己在用的好工具，欢迎留言补进这份清单。
+
+## 相关推荐
+
+- [自托管备份指南：3-2-1 原则防硬盘损坏](/article/selfhost-backup-strategy/)
+- [Docker Compose 入门教程：5分钟容器编排](/article/docker-compose-tutorial/)
+- [Immich 自建相册：Google Photos 免费平替](/article/immich-photo-backup/)

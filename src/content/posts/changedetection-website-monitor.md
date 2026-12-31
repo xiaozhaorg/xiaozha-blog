@@ -14,6 +14,15 @@ coverAlt: "changedetection.io 定时抓取网页并对比前后差异示意图"
 enSlug: "changedetection-website-monitor"
 ---
 
+> **一句话结论**：changedetection.io 是免费开源的网页变化监控，定时抓取、逐字对比、有变化就通知，还能只盯价格那一块。**适合谁**：等降价补货、盯公告报名页面、监控自己网站被篡改的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 自托管服务器/NAS，另有 pip 与 Windows 版 |
+| 价格 | 免费开源，官方托管订阅版 8.99 美元/月 |
+| 开源协议 | Apache-2.0 |
+| 部署方式 | 一条 Docker 命令，数据存 volume |
+
 有些页面你只能「盯」着：想买的东西等降价或补货，某个公告、招生、报名页面不知道哪天更新，软件的发布页想第一时间知道新版本。手动刷新靠的是记性，记性最不靠谱。
 
 changedetection.io 就是干这个的：一个免费开源（Apache-2.0）的网页变化监控工具。你把 URL 加进去、设好检查间隔，它定时抓取页面，和上一次的快照逐字对比，有变化就通知你——改了哪一行、哪个词，一眼能看到，不用自己对着两个版本找不同。
@@ -27,6 +36,10 @@ changedetection.io 就是干这个的：一个免费开源（Apache-2.0）的网
 - **JS 渲染的页面也能处理**：普通抓取拿不到内容的页面，可以接 Playwright/Chrome 抓取器；甚至能预先执行点击、填表、登录等「浏览器步骤」，再开始检测
 
 它和站里写过的 [Uptime Kuma](/article/uptime-kuma-monitor) 正好互补：Uptime Kuma 回答「网站还活着吗」，changedetection.io 回答「网站内容变了吗」。一个管存活，一个管变化。
+
+!changedetection.io 差异对比界面：新增内容标绿、删除内容标红
+
+*changedetection.io 的变化对比视图（图源：官方仓库）*
 
 ## 安装：一条 Docker 命令
 
@@ -55,3 +68,23 @@ docker run -d --restart always \
 
 官网：https://changedetection.io
 仓库：https://github.com/dgtlmoon/changedetection.io
+
+## 常见问题
+
+### changedetection.io 免费吗？
+
+自托管版免费开源（Apache-2.0），功能不阉割。官方另有 8.99 美元/月的托管订阅版，含浏览器抓取和代理，省掉自己维护的功夫。
+
+### changedetection.io 怎么安装？
+
+一条 Docker 命令即可，数据存在 volume 里，启动后打开 `http://127.0.0.1:5000`。新实例默认没有登录密码，先在设置里设好密码，再考虑用反向代理或内网穿透对外开放。
+
+### 只想盯价格变化，误报太多怎么办？
+
+用 CSS 选择器或 XPath 把监控范围缩小到价格元素，再配触发文本、忽略文本；商品页还有专门的补货与价格检测模式，可设价格上下限和涨跌百分比，跌破心理价才提醒。
+
+## 相关推荐
+
+- [Uptime Kuma：免费自建网站监控](/article/uptime-kuma-monitor/)
+- [Beszel 服务器监控：一个面板看全部](/article/beszel-lightweight-server-monitoring/)
+- [Gotify 自托管推送：服务器告警直达手机](/article/gotify-self-hosted-push/)

@@ -13,6 +13,18 @@ coverAlt: "OrbitStart 工作台界面，展示资源分组与工作区启动项"
 enSlug: "orbitstart"
 ---
 
+> **一句话结论**：OrbitStart 把软件、文件夹、网页和脚本按任务组织成工作区，点一下整套环境一起打开，还能尝试还原窗口位置。**适合谁**：每天开工要固定打开一堆软件、目录和网页的 Windows 用户。
+
+| 项目 | 说明 |
+|---|---|
+| 平台 | Windows 10 / 11（无 macOS / Linux 版） |
+| 价格 | 开源免费 |
+| 开源协议 | MIT |
+| 部署方式 | 本地安装：从 GitHub Releases 下载 Windows x64 安装包，无需预装 Node.js / Rust / Tauri |
+
+![OrbitStart 资源中心主界面](/images/orbitstart-shot1.webp)
+*OrbitStart 资源中心：应用、网址、脚本统一管理，右侧是工作台。图源：官方仓库 README*
+
 每天开工第一件事，是开一堆东西。
 
 剪视频：剪辑软件、素材文件夹、音效网站、项目目录。写代码：编辑器、仓库、API 文档、本地服务。每次都手动开一遍，开完才算进入状态，光这套动作就耗掉十分钟。
@@ -40,6 +52,9 @@ README 举的场景还有：编程时同时开 VS Code、仓库、API 文档和�
 
 **窗口布局捕获**是里面最贴心的功能：它能读当前正在运行的应用窗口，记下进程名、标题、路径、横纵坐标、宽高、最大化和置顶状态。你把当前的桌面布局导入工作区，下次启动时它尝试还原这套排列——连窗口位置都不用重新拖。
 
+![OrbitStart 图形化工作区编辑器](/images/orbitstart-shot2.webp)
+*OrbitStart 工作区管理：把应用、文件夹、网站编排成启动步骤，一键按顺序加载。图源：官方仓库 README*
+
 ## 能管的东西比你想的多
 
 它用一个统一的资源模型管不同类型：
@@ -61,7 +76,7 @@ README 举的场景还有：编程时同时开 VS Code、仓库、API 文档和�
 
 ## 装上就能用，还要配环境吗？
 
-普通用户直接下 Releases 里的 Windows x64 安装包（README 当前写的是 `OrbitStart_0.9.1_x64-setup.exe`），运行安装程序就行。**不需要预装 Node.js、Rust 或 Tauri**——那些是开发者构建才要的。
+普通用户直接下 Releases 里的 Windows x64 安装包（README 当前写的是 `OrbitStart_1.0.0_x64-setup.exe`），运行安装程序就行。**不需要预装 Node.js、Rust 或 Tauri**——那些是开发者构建才要的。
 
 技术栈是 Tauri 2 + React 18 + Rust + SQLite，数据全在本地，本地优先。README 里作者自己写着"（医学生业余时间 vibe coding 的小软件，非专业人士，轻喷）"——这个坦诚反而让人放心，至少没把自己包装成大厂产品。
 
@@ -69,8 +84,22 @@ README 举的场景还有：编程时同时开 VS Code、仓库、API 文档和�
 
 - **只支持 Windows。** 没有 macOS/Linux 版。
 - **窗口位置是"尝试还原"。** README 用的是"尝试"两个字——应用更新或分辨率变化后未必还原得了。
-- **还在 0.9.x。** 版本号说明它仍在打磨期，别指望零 bug。
+- **刚到 1.0。** 官方已发布 v1.0.0，但新项目仍在快速迭代，别指望零 bug。
 - **单人业余项目。** 更新节奏和长期维护取决于作者业余时间。
+
+## 常见问题
+
+### OrbitStart 怎么安装？需要配环境吗？
+
+普通用户直接去项目仓库的 Releases 下载 Windows x64 安装包，运行安装程序就行。不需要预装 Node.js、Rust 或 Tauri——那些是开发者从源码构建才要的。
+
+### OrbitStart 免费吗？数据存在哪？
+
+免费，MIT 开源，遵守协议的前提下可以随便用、改、分发。技术栈是 Tauri 2 + React 18 + Rust + SQLite，数据全在本地，本地优先。
+
+### OrbitStart 有 macOS 或 Linux 版吗？
+
+没有，只支持 Windows。另外窗口位置是"尝试还原"：应用更新或分辨率变化后未必还原得了，别指望每次都严丝合缝。
 
 ## 资源
 
@@ -81,3 +110,9 @@ README 举的场景还有：编程时同时开 VS Code、仓库、API 文档和�
 数据来自官方 README，核对日期 2026-12-08。MIT 协议，遵守协议的前提下随便用、改、分发。
 
 先建一个你每天必做的任务工作区——把软件、文件夹、网站塞进去，试一周。如果真能省下那十分钟，再慢慢把其他任务也搬进来。
+
+## 相关推荐
+
+- [Raycast：Mac 启动器取代 Spotlight](/article/raycast-productivity/)
+- [winget 完全指南：一条命令装软件](/article/winget-windows-tools/)
+- [22个免费软件平替付费工具合集](/article/free-software-collection/)

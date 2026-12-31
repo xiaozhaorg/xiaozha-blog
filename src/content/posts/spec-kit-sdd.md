@@ -13,6 +13,15 @@ coverAlt: "终端屏幕上显示规格文档与代码并排对照"
 enSlug: "spec-kit-sdd"
 ---
 
+> **一句话结论**：Spec Kit 是 GitHub 官方的规格驱动开发工具，先让 AI 把「要做什么、做到什么算好」写成规格，再照规格计划、拆任务、实现，最后自动核对有没有跑偏。**适合谁**：AI 写代码总跑偏、做多 Agent 并行功能或从 0 到 1 新项目的人；一次性小脚本不用上这套仪式。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Linux / macOS / Windows，需 Python 3.11+ 和 uv |
+| 价格 | 免费开源（成本在流程本身：一个功能产出十来个文档） |
+| 开源协议 | MIT（见官方仓库） |
+| 部署方式 | `uv tool install specify-cli`，再 `specify init` 初始化项目 |
+
 你有没有遇到过这种事：你跟 AI 描述了一个功能，它老老实实写了三千行代码，方向却从第二步就跑偏了。你改提示词，再来一遍，又跑偏。回头一看，时间全花在"它怎么又理解错了"上。
 
 说白了，含糊的需求进去，忠实的垃圾代码出来。问题往往不在 AI 写不出来，而在它不知道你到底想要什么。
@@ -146,3 +155,9 @@ Spec Kit 不是免费的——一个功能会产出十来个文档文件，这�
 - [github/spec-kit 官方仓库与文档](https://github.com/github/spec-kit)
 - [Spec Kit 官方文档站](https://github.github.io/spec-kit/)
 - [稀土掘金：上手 GitHub 官方 Spec Kit](https://juejin.cn/post/7705577542891421706)
+
+## 相关推荐
+
+- [Agent Skills 教程：让 AI 按规矩办事](/article/agent-skills/)
+- [Codex CLI 教程：安装登录跑通（2026）](/article/codex-cli-getting-started/)
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)

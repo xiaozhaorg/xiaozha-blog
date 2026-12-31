@@ -14,6 +14,15 @@ coverAlt: "Stirling PDF 在自己服务器上处理 PDF 文件示意图"
 enSlug: "stirling-pdf-toolbox"
 ---
 
+> **一句话结论**：Stirling PDF 是可自托管的 PDF 工具箱，50 多个工具（合并、拆分、转换、OCR、脱敏）在自己机器上跑，合同发票不用上传在线网站。**适合谁**：常处理敏感 PDF、家里有 NAS 或小服务器、或想用 API 批量处理文件的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 桌面应用 / 浏览器 / 自托管服务器，界面 40 多种语言 |
+| 价格 | 核心工具免费；SSO 审计等企业功能在付费 Server / Enterprise 计划 |
+| 开源协议 | open-core（核心开源，非纯 MIT 全开源） |
+| 部署方式 | 一行 Docker 先跑，长期用 Compose 挂载数据目录 |
+
 每次处理 PDF 都是一次小小的纠结：把两份合同合并、把扫描件压小一点、给发票涂掉身份证号——活儿本身一分钟搞定，但手边顺手的工具往往是某个在线网站。文件传上去之后去了哪、留多久，你一概不知道。装个桌面软件吧，又要么收费、要么臃肿得像套办公套件。
 
 Stirling PDF 换了个思路：把整个 PDF 工具箱做成一个可以自己部署的网页应用。工具在你自己的机器上跑，文件不经过任何外部服务。
@@ -33,6 +42,10 @@ Stirling PDF 换了个思路：把整个 PDF 工具箱做成一个可以自己�
 真正让它区别于「又一个 PDF 工具集」的是自动化：界面里可以把多个操作串成无代码流水线（pipeline），比如「OCR → 压缩 → 加水印」一次跑完；几乎每个工具也都有对应的 REST API，脚本和其他应用可以直接调用。处理一份文件是工具，处理一千份文件就是基础设施了。
 
 和站里写过的 [Paperless-ngx](/article/paperless-ngx-documents) 正好是上下游关系：Paperless-ngx 管文档的归档、分类和检索，Stirling PDF 管文件进库之前（或发出去之前）的加工——先涂抹、压缩、OCR，再归档，链路就完整了。
+
+!Stirling PDF 主界面：左侧 PDF 库，右侧工具列表
+
+*Stirling PDF 的主界面（图源：官方仓库 Stirling-Tools/Stirling-PDF）*
 
 ## 安装：一行 Docker 先跑起来
 
@@ -65,3 +78,23 @@ docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf
 - 官网：[stirling.com](https://stirling.com)
 - 仓库：[github.com/Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
 - 文档：[docs.stirlingpdf.com](https://docs.stirlingpdf.com)（完整功能列表和部署方式都在这里）
+
+## 常见问题
+
+### Stirling PDF 免费吗？
+
+核心工具免费开源，个人和小团队够用。SSO、审计这类企业级功能在付费的 Server / Enterprise 计划里，别指望所有功能都白拿。
+
+### 怎么安装？
+
+一行 Docker 就能试：`docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`，打开 `http://localhost:8080` 即用。长期部署按官方文档用 Compose 并挂载数据目录，也有桌面版和 Kubernetes 装法。
+
+### 有中文界面吗？
+
+有，界面支持 40 多种语言，家里人用也不用啃英文菜单。
+
+## 相关推荐
+
+- [Paperless-ngx 文档归档：扫进来就能搜](/article/paperless-ngx-documents/)
+- [PDFCraft 浏览器 PDF 工具箱：文件不上传](/article/pdfcraft-browser-pdf-tools/)
+- [IT-Tools 开源工具箱：86 个小工具一次装齐](/article/it-tools-dev-toolbox/)

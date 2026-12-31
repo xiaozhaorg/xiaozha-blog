@@ -10,6 +10,14 @@ coverAlt: "Conceptual illustration of domain name resolution and global internet
 zhSlug: "gname-eucc-free"
 ---
 
+> **In one line**: Gname's eu.cc is a free second-level domain — regular accounts can register up to 3, with full DNS support for Cloudflare, websites and email. **Who it's for**: anyone who wants a domain for a blog, test project or tunnel without yearly renewal fees.
+
+| Item | Details |
+|---|---|
+| Domain type | eu.cc second-level domain (not a TLD) |
+| Price | Free to register, no credit card |
+| Quota | Up to 3 per regular account |
+| Renewal | Manual free renewal each year; premium prefixes excluded |
 
 Freebie alert! 🎁
 
@@ -73,3 +81,23 @@ This kind of free domain is ideal for:
 ## Summary
 
 Gname's free eu.cc event lets you own up to 3 domains for free with no credit card required, and renewals are free as well (within the stated conditions). It's a solid option for students, small businesses on a tight budget, and anyone who enjoys a good freebie. Just remember the 30-day coupon validity, the 3-domain quota for regular users, and the premium-domain restrictions, and you'll have your own domains up and running in a few minutes.
+
+## FAQ
+
+### Is an eu.cc domain really free?
+
+Registration is free with no credit card, up to 3 per regular account. You do need to renew manually each year through Gname's free renewal channel, so set a reminder.
+
+### Can I use it with Cloudflare?
+
+Yes. Add the domain in Cloudflare, then point the nameservers in Gname's domain panel to the two NS addresses Cloudflare gives you; free SSL and CDN work after propagation.
+
+### Why can't I register the prefix I want?
+
+Short or numeric prefixes may be premium domains excluded from the free offer. A meaningful but less obvious prefix usually goes through.
+
+## Related reading
+
+- [Free Domains in 2026: A Guide for Developers](/en/article/free-domain-2026/)
+- [Cloudflare Tunnel: Expose Your NAS, No Public IP](/en/article/cloudflare-tunnel/)
+- [Build a Custom Email System on Your Domain: Complete Guide](/en/article/domain-email-system/)

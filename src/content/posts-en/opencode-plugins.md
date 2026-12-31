@@ -10,6 +10,18 @@ coverAlt: "OpenCode terminal with a plugin list showing what seven plugins do"
 zhSlug: "opencode-plugins"
 ---
 
+> **Bottom line**: These seven OpenCode plugins each fix a different pain — stalled sessions, bloating context, memory, parallel sessions, speed readouts, SSH, and writing less code — so add them one at a time instead of installing all seven at once. **Who it's for**: people already using OpenCode for long tasks, parallel sessions, or editing code on remote machines.
+
+| Item | Details |
+|---|---|
+| Platform | OpenCode terminal TUI (macOS / Windows / Linux, plus a desktop app); plugins are community npm packages |
+| Price | OpenCode itself is free; model usage depends on your provider; check each plugin's repo for its terms |
+| License | OpenCode itself is MIT; each plugin's license is in its own repo |
+| Setup | Local install: `opencode plugin add <package>`, added one at a time by pain point |
+
+![OpenCode terminal TUI session](/images/opencode-plugins-shot1.webp)
+*An OpenCode terminal TUI session — the interface these plugins plug into. Source: official OpenCode repository README*
+
 After a while with OpenCode, the same annoyances show up.
 
 A session stalls and you have to go back and restart it by hand. Context keeps growing, burning tokens with no obvious way to stop it. You want to see tokens per second and there's nowhere to look. With several sessions open, you can't keep track of which is which. Editing code over SSH means reconnecting every time.
@@ -73,10 +85,31 @@ Add one at a time based on the pain you actually feel — that way, when somethi
 - They aren't built-in features. If one breaks, check its own repo before filing against OpenCode core.
 - Context-pruning plugins change what the agent can see. Behaviour shifts are expected — if answers start going sideways, check whether pruning went too far first.
 
+## FAQ
+
+### How do I install an OpenCode plugin?
+
+One command: `opencode plugin add <package>`, using the package name in each plugin's heading above. Add them one at a time based on the pain you actually feel, and run `npm view <package>` first to check the latest version — that way, if something breaks, you know which plugin did it.
+
+### Are OpenCode and these plugins free?
+
+OpenCode itself is free and open source (MIT). The seven here are community plugins installed via npm; each one's license and terms live in its own repo. What can actually cost money is model usage, which depends on the provider you connect — check the official site and your provider for current pricing.
+
+### Do these plugins have a Chinese interface?
+
+The official descriptions of all seven plugins checked here are in English. Whether any of them offers a Chinese UI is up to each plugin's repo — don't assume it does; check the package's repository before installing if that matters to you.
+
 ## Resources
 
 - OpenCode: https://opencode.ai/
+- Official repository: https://github.com/anomalyco/opencode
 - Plugin docs: https://opencode.ai/docs/plugins/
 - npm search: https://www.npmjs.com/
 
 Versions and descriptions from the npm registry, checked 2026-12-08. If a plugin misbehaves, open an Issue on its own repo — don't just put up with it.
+
+## Related
+
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)
+- [Codex CLI Guide: Install, Sign In, Run (2026)](/en/article/codex-cli-getting-started/)
+- [MCP Ecosystem 2026: Plugins for AI Coding Tools](/en/article/mcp-ecosystem/)

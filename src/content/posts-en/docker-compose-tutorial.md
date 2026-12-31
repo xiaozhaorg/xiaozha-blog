@@ -10,6 +10,15 @@ coverAlt: "Close-up of developer hands on laptop keyboard writing code"
 zhSlug: "docker-compose-tutorial"
 ---
 
+> **Bottom line**: Docker Compose describes a multi-container app in one YAML file and brings the whole stack up with `docker compose up -d` — your environment becomes reproducible and version-controlled. **Who it's for**: developers running a web app plus database/cache, or anyone who wants self-hosted services defined in a file.
+
+| Item | Details |
+|---|---|
+| Platforms | Windows / macOS (Docker Desktop) / Linux |
+| Price | Free (see Docker's site for Desktop commercial terms) |
+| License | Apache-2.0 |
+| Install | Ships as a Docker plugin; run via `docker compose` |
+
 If you have ever tried to run a real web application, you already know the pain: install the database, configure the cache, set up the web server, then repeat the whole process on your laptop, your teammate's laptop, and the production server. **Docker Compose** is the tool that makes this story end well.
 
 This Docker Compose tutorial takes you from zero to a working multi-container setup in about five minutes. We will cover installation, your first `docker-compose.yml`, the commands you will use every day, a full WordPress + MySQL project, a field guide to every important YAML key, and the best practices that separate hobby projects from production-grade stacks.
@@ -732,3 +741,25 @@ Docker Compose turns "it works on my machine" into "it works on every machine". 
 The next step is to dockerize one of your own projects. Pick something you run manually today — a database, an API, a static site — and write a `docker-compose.yml` for it. Once you have a working file, commit it to the repo. Your future self, your teammates, and your CI pipeline will all thank you.
 
 If you found this Docker Compose tutorial useful, you might also like our guides on [Docker registry mirror configuration](/en/article/docker-mirror-2026/)) and [self-hosting open-source applications](/en/article/self-host-apps/)). Happy composing! 🐳
+
+## FAQ
+
+### Is Docker Compose free?
+
+Compose itself is free and open source (Apache-2.0) and ships with Docker. Note Docker Desktop has paid terms for large-company commercial use — individuals and small teams are generally covered by the free tier, check Docker's site. On Linux, Docker Engine plus the Compose plugin is entirely free.
+
+### How do I install Docker Compose?
+
+Modern Docker bundles Compose as a plugin: install Docker Desktop on macOS/Windows, or `docker-compose-plugin` on Linux as shown above. If `docker compose version` prints a version, you're ready — no need for the old standalone `docker-compose` command.
+
+### Docker Compose vs Kubernetes?
+
+Compose targets a single machine: one YAML file managing several containers, ideal for dev environments and personal self-hosting. Kubernetes targets clusters — multi-node scheduling, autoscaling, self-healing — powerful but heavy to operate. For single-host projects, Compose is enough.
+
+## Related
+
+- [Docker Container Running but Browser Can't Open It?](/en/article/docker-running-but-cant-access/)
+- [2026 Docker Registry Mirrors: Fix Slow Pulls in China](/en/article/docker-mirror-2026/)
+- [22 Self-Hosted Open Source Apps Worth Running](/en/article/self-host-apps/)
+
+**Official links**: [Docker Compose docs](https://docs.docker.com/compose/) · [GitHub repo](https://github.com/docker/compose)

@@ -10,6 +10,15 @@ ogImage: "/images/cline-tutorial-en-real.webp"
 coverAlt: "Two developers at a laptop, one pointing at the screen"
 ---
 
+> **Bottom line**: Cline is a free, open-source AI coding agent and a Claude Code alternative — any model, every action approved by you, and with local or domestic APIs your code never leaves the country. **Who it's for**: budget-sensitive developers, or anyone whose code must stay on-prem, who wants an agent inside VS Code.
+
+| Item | Details |
+|---|---|
+| Platform | VS Code / Cursor extension |
+| Pricing | Free; you only pay for your chosen model's API (zero with local models) |
+| License | Apache-2.0 |
+| Setup | Install Cline from the extension marketplace, then configure a model endpoint |
+
 In the [Claude Code hands-on guide](/en/article/claude-code-tutorial/)), I mentioned that budget-sensitive developers who require on-prem data can choose Cline. This post covers it in depth.
 
 ## What Exactly Is Cline?
@@ -65,6 +74,10 @@ In Cline, pick `OpenAI Compatible` as the provider and fill in the Base URL and 
 
 If you have overseas network access and a credit card, use the `Anthropic` official endpoint directly — the strongest models (Claude series), for those chasing the ceiling. Data leaving the country is your call.
 
+![Cline asking for approval before running a command](/images/cline-tutorial-shot1.webp)
+
+*Cline asks for approval before running terminal commands — permissions stay transparent (source: official Cline page on the VS Code Marketplace)*
+
 ## How Do Plan and Act Modes Work?
 
 Next to Cline's command input there's a mode switch:
@@ -103,3 +116,25 @@ In one sentence: **choose Cline to save money and keep data safe; choose Claude 
 Cline's significance is freeing "AI coding agents" from the paywall: models are swappable, data is controllable, permissions are transparent. Combined with domestic APIs or local Ollama, it's a fully compliant development environment.
 
 If your requirement is "code must not leave the country", this stack is worth trying; if you want the strongest model effects, go back to the [Claude Code hands-on guide](/en/article/claude-code-tutorial/)). Next up I'm planning an MCP ecosystem overview to cover the "plugin" capabilities of AI coding tools.
+
+## FAQ
+
+### Is Cline free?
+
+The extension is open source and free; you only pay for the model API you choose. With a local Ollama model it's completely free, and domestic APIs cost pennies per conversation.
+
+### How do I install it?
+
+Search `Cline` in the VS Code or Cursor extension marketplace and install the most-downloaded result; its icon appears in the sidebar. Then configure your model endpoint — that's what decides where your data goes.
+
+### Cline vs Claude Code — which is better?
+
+Choose Cline to save money and keep data safe; choose Claude Code for maximum model capability when going overseas doesn't matter. Cline's ceiling depends on the model you plug in.
+
+## Related Articles
+
+- [Claude Code Guide 2026: Use It in China](/en/article/claude-code-tutorial/)
+- [Ollama Guide: Run Local LLMs in 5 Minutes](/en/article/ollama-local-llm/)
+- [Codebase Memory MCP in Practice](/en/article/codebase-memory-mcp/)
+
+**Official repo**: [cline/cline](https://github.com/cline/cline) | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)

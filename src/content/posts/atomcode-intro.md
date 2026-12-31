@@ -15,6 +15,15 @@ coverAlt: "深色主题代码编辑器中色彩高亮的程序源码"
 enSlug: "atomcode-intro"
 ---
 
+> **一句话结论**：AtomCode 是 Rust 写的开源终端 AI 编码代理，支持任意 OpenAI 兼容 LLM，读代码、改代码、跑测试、自我验证一条龙。**适合谁**：习惯待在命令行、想用多模型或本地模型的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | macOS / Linux / Windows / HarmonyOS PC，另有 VS Code、JetBrains 插件 |
+| 价格 | 免费开源，自备 LLM API 密钥 |
+| 开源协议 | MIT |
+| 部署方式 | 一行安装脚本，或扩展市场装插件 |
+
 ## 它解决什么问题？
 
 多数 AI 编码工具是 IDE 插件或网页应用，想在终端里原生用，选择很少。
@@ -150,5 +159,25 @@ AtomCode 补上了终端里缺少 AI 编码助手的空白，多模型支持、�
 
 **资源汇总**
 - AtomCode 官网：https://atomcode.atomgit.com/
-- GitHub 仓库：https://github.com/atomcode-ai/atomcode
+- GitHub 仓库：https://github.com/atomgit-atomcode/atomcode
 - 安装脚本：https://atomcode.atomgit.com/install.sh
+
+## 常见问题
+
+### AtomCode 免费吗？
+
+工具本身免费开源（MIT），没有订阅费；但它要接 LLM，模型调用按你配置的提供商计费，用本地 Ollama 则不花 API 钱。
+
+### AtomCode 怎么安装？
+
+macOS/Linux 一行 `curl -fsSL https://atomcode.atomgit.com/install.sh | bash`，Windows 用 PowerShell 脚本，装完在项目目录运行 `atomcode`，首次启动会引导选语言、配提供商和 API 密钥。
+
+### AtomCode 和 Claude Code 有什么区别？
+
+定位相同，都是终端 AI 编码代理。AtomCode 偏小步快跑加自我验证，每步可撤销、中途易介入；Claude Code 偏一次性跑完，步骤少速度快。看重可控选前者，看重速度选后者。
+
+## 相关推荐
+
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)
+- [Codex CLI 教程：安装登录跑通（2026）](/article/codex-cli-getting-started/)
+- [2026 免费 AI 编程助手横评：谁更强](/article/free-ai-coding-tools-2026/)

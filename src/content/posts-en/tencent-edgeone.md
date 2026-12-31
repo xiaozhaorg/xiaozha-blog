@@ -10,6 +10,15 @@ coverAlt: "Data center server rack with blinking network LEDs"
 zhSlug: "tencent-edgeone"
 ---
 
+> **Bottom line**: EdgeOne is Tencent Cloud's all-in-one edge platform (CDN + DDoS + WAF); its mainland-China nodes patch Cloudflare's weak spot there, and the free tier covers a personal site. **Who it's for**: site owners whose audience is mainly in mainland China.
+
+| Item | Details |
+|---|---|
+| Platform | Tencent Cloud EdgeOne (web console) |
+| Price | Free tier included (limits in the article); pay-as-you-go beyond it |
+| License | Commercial cloud service, not open source |
+| Setup | NS or CNAME onboarding, cache rules, free HTTPS |
+
 Put your site on Cloudflare, but friends back home still see it load at a crawl?
 
 Cloudflare has nodes all over the world, but the route into mainland China has always been its weak spot.
@@ -83,3 +92,20 @@ Caveats:
 
 - Tencent EdgeOne: https://cloud.tencent.com/product/teo
 - Free tier details: https://cloud.tencent.com/document/product/1552
+
+## FAQ
+
+### Is EdgeOne free?
+There's a free tier that's enough for a personal blog or small site; beyond it you pay as you go. See the article for the included traffic/request/DDoS limits, and Tencent Cloud's site for current terms.
+
+### How do I set EdgeOne up?
+Enable it in the Tencent Cloud console, add your site via NS or CNAME onboarding, set long cache for static assets and short cache for HTML, then turn on free HTTPS.
+
+### EdgeOne or Cloudflare?
+Pick EdgeOne if your audience is mainly in mainland China; pick Cloudflare for global reach and ecosystem. You can also split traffic: EdgeOne for China, Cloudflare elsewhere.
+
+## Related
+
+- [Alibaba ESA Free CDN](/en/article/aliyun-esa-free-cdn/)
+- [Cloudflare Fast IPs: Speed Up China Access](/en/article/cloudflare-ip-optimization/)
+- [Cloudflare Tunnel Tutorial](/en/article/cloudflare-tunnel-tutorial/)

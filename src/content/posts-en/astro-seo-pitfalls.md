@@ -10,6 +10,15 @@ coverAlt: "A MacBook screen filled with dense syntax-highlighted code"
 zhSlug: "astro-seo-pitfalls"
 ---
 
+> **Bottom line**: Most Astro bilingual SEO pitfalls never throw an error and pages still open fine — only a full audit of hreflang, sitemap and noindex entries exposes them. **Who it's for**: Anyone running a multilingual Astro site or migrating to Astro from another framework.
+
+| Item | Details |
+|---|---|
+| Applies to | Astro bilingual / multilingual content sites |
+| Pitfalls covered | hreflang trailing slashes, tag-page dead links, 404 in sitemap, noindex/sitemap mismatch, CRLF parsing |
+| How to audit | Full reconciliation over build output, not sampling |
+| Fix cost | Usually one line of config — finding them is the hard part |
+
 This blog used to run on NotionNext. This year I rebuilt it on Astro 7. After the rebuild everything worked: `astro check` clean, 259 pages built, no errors anywhere.
 
 Then I ran a full audit — pulling every hreflang link, every sitemap entry, and every noindex page out of the build output and reconciling them against each other. **It found 60 dead links and a pile of indexing problems.**
@@ -292,3 +301,25 @@ Three mistakes I made in the verification script itself, all of which cost real 
 The most dangerous mindset on a migration project is "the build passed, so we are done." A build only verifies **that pages can be generated**. It does not verify **that the relationships between pages are correct** — and SEO lives entirely in those relationships: what canonical points at, what hreflang cross-references, what the sitemap lists, what noindex excludes.
 
 Half an hour writing a reconciliation script is far cheaper than months of fishing errors out of Search Console.
+
+## FAQ
+
+### Why does hreflang break on a bilingual Astro site?
+
+Usually a hand-built alternate URL is missing its trailing slash, so the target 308-redirects to the canonical page. Google requires hreflang targets to be canonical URLs with no redirects; a redirecting declaration is silently invalid and Search Console does not flag it.
+
+### What happens if a noindex page stays in the sitemap?
+
+That alone is a Search Console error. When you noindex thin pages, filter them out of the sitemap at the same time, using the same rule on both sides.
+
+### How do you catch SEO issues that never error?
+
+Do not sample. Script a full pass over the build output and reconcile every hreflang link, sitemap entry and noindex page against the real page set — that is how the 60 hreflang dead links in this post were found and zeroed.
+
+Official docs: [Astro documentation](https://docs.astro.build/)
+
+## Related
+
+- [Astro vs Next.js 2026: Static Blog Pick](/en/article/astro-vs-nextjs/)
+- [llms.txt and GEO: Get AI to Cite Your Website](/en/article/geo-llms-txt/)
+- [Build a Free Blog on Cloudflare Workers](/en/article/cloudflare-workers-blog/)

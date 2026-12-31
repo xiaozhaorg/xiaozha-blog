@@ -10,6 +10,15 @@ coverAlt: "Numbered ports and dense blue and gray cables on a network patch pane
 zhSlug: "tailscale-vs-cloudflare-tunnel"
 ---
 
+> **Bottom line**: They aren't competitors — public services for other people go through Cloudflare Tunnel, private access for your own devices goes through Tailscale; running both, split by public/private, is the standard setup. **Who it's for**: anyone with a NAS, Jellyfin or SSH at home who wants outside access with zero open ports.
+
+| Item | Details |
+|---|---|
+| Use case | Public sharing (Tunnel) vs private mesh networking (Tailscale) |
+| Price | Both free for personal use; Tunnel needs your own domain, Tailscale's personal tier covers home use |
+| License | Tailscale clients open source, control server self-hostable via Headscale; Tunnel has no self-hosted alternative |
+| Setup | Tunnel runs the cloudflared daemon; Tailscale installs a client on each device to form a tailnet |
+
 Reaching home services from outside used to mean port forwarding on your router. Doing that in 2026 is like hanging your internal IP on a scanner's wall — bots will brute-force your SSH within hours.
 
 Two mainstream approaches now both deliver **zero open inbound ports**: Tailscale and Cloudflare Tunnel.
@@ -207,3 +216,25 @@ One-line decision:
 Install both and draw the boundary along public/private — that is the standard shape of self-hosted remote access in 2026. Zero monthly cost, near-zero attack surface, safer than any port mapping scheme.
 
 Next, read our [Cloudflare Tunnel guide](#) to finish the public half, or [Ubuntu server setup](#) to lay the server foundation first.
+
+**Official links**: [Tailscale](https://tailscale.com) · [Cloudflare Tunnel](https://www.cloudflare.com/products/tunnel/) · [Headscale repo](https://github.com/juanfont/headscale)
+
+## FAQ
+
+### If I only pick one, which?
+
+Tailscale. Private access (SSH, admin panels, databases, media) is the everyday case; public sharing is occasional. It also has no domain requirement and no terms-of-service gray zone. Add a cloudflared container later if a public need shows up.
+
+### Are both free?
+
+For personal use, yes. Cloudflare Tunnel needs a domain with DNS on Cloudflare; Tailscale needs no domain and its personal tier covers home use — check the official sites for current limits.
+
+### Which one for remote Jellyfin streaming?
+
+Tailscale. Cloudflare's terms restrict serving large amounts of non-HTML content through its CDN, so remote 4K is a gray area; WireGuard peer-to-peer has no such restriction.
+
+## Related
+
+- [Cloudflare Tunnel: Expose Your NAS, No Public IP](/en/article/cloudflare-tunnel/)
+- [Tailscale Connected but LAN Unreachable? Fix It](/en/article/tailscale-connected-cant-reach-lan/)
+- [RustDesk: Free Remote Desktop You Can Self-Host](/en/article/rustdesk-self-hosted-remote-desktop/)

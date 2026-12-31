@@ -14,6 +14,15 @@ coverAlt: "蓝色光晕中的人工智能神经网络概念图"
 enSlug: "gpt56-release"
 ---
 
+> **一句话结论**：GPT-5.6 分 Sol、Terra、Luna 三档，重活用 Sol、日常用 Terra、图便宜用 Luna，先从中档试起最划算。**适合谁**：正在选 API 模型档位、不想为用不到的能力多付钱的人。
+
+| 项目 | 内容 |
+|---|---|
+| 型号 | Sol（旗舰）/ Terra（均衡）/ Luna（性价比） |
+| API 价格 | 输入 $5 / $2.5 / $1，输出 $30 / $15 / $6（每百万 token，以官网为准） |
+| 开源协议 | 闭源商业模型 |
+| 接入方式 | OpenAI API，迁移方式与之前一致 |
+
 GPT-5.6 出来了，一查发现不是单个模型，是三个：Sol、Terra、Luna。
 
 名字看不懂，价格还不一样。要不要从现在的模型换过去？API 怎么接？哪档才适合你？
@@ -84,8 +93,28 @@ Sol 干重活，Terra 干日常，Luna 干快活。先从中档试起，不够�
 
 你现在用的是哪一档？评论区说说实际体验。
 
+## 常见问题
+
+### GPT-5.6 免费吗？
+
+API 按 token 付费，三档价格见上表；ChatGPT 订阅里各档的可用范围以 OpenAI 官网说明为准。预算有限、任务偏中文，可以先试国产模型 API。
+
+### 三档里先试哪一档？
+
+先试 Terra：官方称它综合性能对标上一代 GPT-5.5，价格只有一半。复杂编码和长链推理不够用再升 Sol，高频简单任务降 Luna 省成本。
+
+### API 接入要改很多代码吗？
+
+不用。接入方式和之前保持一致，迁移成本低，具体参数和调用示例看 OpenAI API 文档。
+
 ## 资源汇总
 
 - [OpenAI 官网](https://openai.com)
 - [官方定价页](https://openai.com/api/pricing/)
 - [API 文档](https://platform.openai.com/docs)
+
+## 相关推荐
+
+- ChatGPT、Claude、Gemini 2026 横评
+- [2026 免费 AI 编程助手横评：谁更强](/article/free-ai-coding-tools-2026/)
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)

@@ -10,6 +10,15 @@ coverAlt: "Glowing AI chip on circuit board close-up, symbolizing LLM computing 
 zhSlug: "ollama-local-llm"
 ---
 
+> **One-line verdict**: Ollama is a local LLM runtime — one command runs open models like Qwen, Llama, and DeepSeek on your own machine, with a REST API and an OpenAI-compatible endpoint built in. **Who it's for**: developers and individuals who want local AI with no API bills and data that never leaves the machine.
+
+| Item | Details |
+|---|---|
+| Platform | macOS / Windows / Linux |
+| Price | Free and open source; no API costs when running locally |
+| License | MIT |
+| Deployment | Official installer, Homebrew, winget, or a one-line install script; listens on port 11434 by default |
+
 If you have ever sent a sensitive company document to an online LLM and wondered where the bytes ended up, you already understand the case for **running LLMs locally**. **Ollama** is the tool that makes it trivial.
 
 Ollama is an open-source runtime that lets you run large language models like Llama 3, Qwen 3, DeepSeek, Mistral, Phi, and Gemma on your own laptop or server. You install one binary, type one command, and within minutes you have a chat-capable model responding on your own hardware — no API keys, no per-token billing, no internet required after the initial model download.
@@ -503,3 +512,24 @@ The next step is to install Ollama, pull a 7B model, and start a conversation. Y
 
 - [ollama.com](https://ollama.com)
 - [model library](https://ollama.com/library)
+
+## FAQ
+
+### How do I install Ollama?
+
+On macOS, download the app from ollama.com or run `brew install ollama`; on Windows, use the official installer or `winget install Ollama.Ollama`; on Linux, use the one-line install script shown above. Then `ollama run llama3` downloads a model and drops you into a chat prompt.
+
+### Is Ollama free?
+
+Yes — it's MIT-licensed open source, local runs cost nothing per token, and models work offline after download. The real cost is hardware: plan on 8 GB of RAM/VRAM for 7-8B models and around 24 GB for 32B.
+
+### What are the alternatives to Ollama?
+
+LM Studio if you want a graphical desktop app and don't need an API, text-generation-webui if you want maximum knobs, and vLLM for production multi-user serving on a GPU server. For local development and apps, Ollama plus Open WebUI is the usual starting point.
+
+## Related reading
+
+- [Gemma 4 Local Deployment Guide for Consumer GPUs](/en/article/gemma-4-local-deploy/)
+- [NextChat Guide: Self-Host an AI Chat on Vercel](/en/article/nextchat-deploy-guide/)
+- [Cline: Free Open-Source AI Coding Agent](/en/article/cline-tutorial/)
+Repository: https://github.com/ollama/ollama

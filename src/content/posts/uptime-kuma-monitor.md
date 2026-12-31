@@ -15,6 +15,15 @@ coverAlt: "整洁办公桌面上的笔记本电脑与工作笔记"
 enSlug: "uptime-kuma-monitor"
 ---
 
+> **一句话结论**：Uptime Kuma 是免费开源的自托管监控，一条 Docker 命令部署，监控数量不限、20 秒间隔、90+ 告警渠道，还带公开状态页和 SSL 过期监控。**适合谁**：有服务器/NAS、想替代 UptimeRobot 免费版的个人和小团队。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Linux 服务器 / NAS（Docker 部署，Web 面板） |
+| 价格 | 免费，监控数量不限 |
+| 开源协议 | MIT |
+| 部署方式 | Docker Compose 一条命令，默认 3001 端口 |
+
 网站挂了，你是靠用户发消息才知道的？
 
 UptimeRobot 免费额度不够用，监控数据还都存在别人那里。这篇讲清怎么用 Uptime Kuma 自建一套监控，免费、好看、数据全在自己手里。
@@ -22,6 +31,10 @@ UptimeRobot 免费额度不够用，监控数据还都存在别人那里。这�
 Uptime Kuma 是一款漂亮的自托管监控工具，GitHub 60k+ Stars。功能对标 UptimeRobot，但免费额度无限、界面更好看，而且能自己掌握所有监控数据。
 
 这篇从部署讲到告警、状态页、SSL 监控和安全暴露。
+
+![Uptime Kuma 监控面板：各监控项状态与响应曲线](/images/uptime-kuma-monitor-shot1.webp)
+
+*Uptime Kuma 监控面板（图源：官方 GitHub 仓库）*
 
 ## 为什么不用 UptimeRobot？
 
@@ -161,6 +174,10 @@ Uptime Kuma 支持 90+ 通知渠道。点监控项的 **Notifications** 或全�
 - **Bark**：iOS 推送，免费
 - **企业微信 / 钉钉群机器人**：团队场景
 
+![Uptime Kuma 公开状态页](/images/uptime-kuma-monitor-shot2.webp)
+
+*Uptime Kuma 公开状态页示例（图源：官方 GitHub 仓库）*
+
 ## 公开状态页怎么做？
 
 想让别人看到你的服务状态（或者自己出门在外也能看），用 Status Page：
@@ -292,3 +309,24 @@ Uptime Kuma 是自托管里**投入产出比最高**的应用之一：一条 Doc
 
 - [@BotFather](https://t.me/BotFather)
 - [ntfy.sh](https://ntfy.sh)
+
+## 常见问题
+
+### Uptime Kuma 免费吗？
+完全免费、MIT 开源，监控数量不限、检查间隔最短 20 秒，SSL 过期监控和公开状态页都不收费——这是它替代 UptimeRobot 免费版的核心原因。
+
+### Uptime Kuma 怎么安装？
+Docker Compose 一条命令起服务，默认 3001 端口；第一次访问创建管理员账号，密码务必记好，忘了基本只能重置数据。
+
+### Uptime Kuma 有中文吗？怎么告警？
+界面支持多语言（含中文）。告警支持 Telegram、Discord、邮件、Webhook、Ntfy 等 90+ 渠道，国内常用渠道正文里也给了配置思路。
+
+## 相关推荐
+
+- [Beszel 服务器监控：一个面板看全部](/article/beszel-lightweight-server-monitoring/)
+- [Ubuntu Server 初始化：新服务器必做 10 件事](/article/ubuntu-server-setup/)
+- [Cloudflare Tunnel 教程：免费内网穿透实战](/article/cloudflare-tunnel-tutorial/)
+
+## 官网与仓库
+
+- GitHub 仓库：https://github.com/louislam/uptime-kuma

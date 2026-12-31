@@ -10,11 +10,25 @@ coverAlt: "Dense network cabling and blinking lights in a data center rack"
 zhSlug: "pihole-ad-blocking"
 ---
 
+> **Bottom line**: Pi-hole blocks ads at the DNS layer — point your router's DNS at it once and every device, TVs and IoT included, is covered. **Who it's for**: households with many devices who can keep one small always-on box running.
+
+| Item | Details |
+|---|---|
+| Platform | Linux / Raspberry Pi / NAS, via Docker |
+| Price | Free and open source |
+| License | EUPL |
+| Deployment | Docker Compose, then set it as your router DNS |
+
+
 You install an ad blocker on your phone, a browser extension on your laptop, and then give up on the TV box. Meanwhile those devices keep phoning home in the background and you have no idea where to.
 
 **Pi-hole** takes a different angle: leave every device alone, change your network's DNS instead. One configuration and everything behind the router — phones, tablets, TVs, IoT speakers, robot vacuums — is covered.
 
 This post covers the principle, Pi-hole v6 deployment, and the places where most online tutorials are still stuck on the v5 architecture and will send you into a wall.
+
+![Pi-hole v6 dashboard with blocking stats and query charts](/images/pihole-ad-blocking-shot1.webp)
+
+*The Pi-hole v6 dashboard (source: official pi-hole/web repository)*
 
 ## How Does DNS Ad Blocking Actually Work?
 
@@ -322,3 +336,25 @@ Pi-hole is the **most immediately rewarding** self-hosted service: install once,
 Suggested path for beginners: Docker deploy → change router DNS → add Chinese blocklists → run for a week, whitelisting as needed → add cloudflared for encrypted upstream → finally consider redundancy.
 
 Next, read [Tailscale vs Cloudflare Tunnel](#) to decide on remote access, or [Uptime Kuma self-hosted monitoring](#) to monitor Pi-hole itself — DNS going down is no small matter.
+
+Website: [pi-hole.net](https://pi-hole.net) · Repository: [github.com/pi-hole/pi-hole](https://github.com/pi-hole/pi-hole)
+
+## FAQ
+
+### Is Pi-hole free?
+
+Yes — free and open source (EUPL). The only cost is the small always-on machine running it: a Raspberry Pi, an old PC, or Docker on a NAS all work.
+
+### How do I install Pi-hole?
+
+This guide deploys Pi-hole v6 with Docker Compose, then points the router's DNS at it so every device is covered. You can also set DNS per device instead.
+
+### Pi-hole or AdGuard Home?
+
+Both block at the DNS layer. Pi-hole has the larger community and blocklist ecosystem; AdGuard Home ships encrypted upstream DNS out of the box. Pick based on which matters more to you.
+
+## Related reading
+
+- [Remove Android Ads Without Root](/en/article/android-ad-cleaner/)
+- [Uptime Kuma: Free Self-Hosted Monitoring](/en/article/uptime-kuma-monitor/)
+- [Beszel: Lightweight Monitoring for Small Servers](/en/article/beszel-lightweight-server-monitoring/)

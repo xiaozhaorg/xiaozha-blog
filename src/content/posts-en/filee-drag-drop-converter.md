@@ -16,6 +16,15 @@ coverAlt: "Filee drag-and-drop file conversion diagram"
 zhSlug: "filee-drag-drop-converter"
 ---
 
+> **Bottom line**: Filee converts 270 formats locally — hold Ctrl, drag a file, drop it on the target format. No window, no uploads, no Office install. **Who it's for**: anyone converting images, PDFs, and documents who doesn't want contracts or spreadsheets on an online converter.
+
+| Item | Details |
+|---|---|
+| Platforms | Windows 10/11, Linux (Ubuntu 22.04+), macOS 13+ (preview) |
+| Price | Free and open source |
+| License | MIT |
+| Install | winget / installer / Microsoft Store; Linux via install.sh |
+
 I had a HEIC photo to turn into a JPG. My first instinct was to search for an online converter, upload it, wait, download it back.
 
 Then I thought about a contract or an internal spreadsheet. That's where the workflow stops — I'm not uploading those anywhere.
@@ -25,6 +34,10 @@ So I went looking for something local. LibreOffice felt heavy for this, and most
 Filee doesn't open a window. Hold `Ctrl` (`Option` on macOS), start dragging a file, and a ring of formats appears at your cursor with only the ones that fit. Drag a photo and you won't be offered "convert to Word." Drop it on PNG and conversion starts right there, saving the result next to the original.
 
 The first time I used it I paused — there was no "open the app" step. You can also drag straight out of a browser: an image, a file link, a download, fetched without your browser's sign-in.
+
+![Filee home screen with drop zone and recent conversions](/images/filee-drag-drop-converter-shot1.webp)
+
+*Filee home screen — drop files here or hold Ctrl while dragging (source: official repo KnifeLemon/Filee)*
 
 ## Install
 
@@ -51,6 +64,10 @@ filee watch D:\Inbox --to pdf --move-originals
 
 That second one watches a folder and converts anything you drop in. RAW development, image-based PDF signing and flipping the ring with Tab are in there as well — useful to some people, not the reason I keep it installed.
 
+![Filee donut toolbar settings](/images/filee-drag-drop-converter-shot2.webp)
+
+*Filee donut toolbar settings (source: official repo KnifeLemon/Filee)*
+
 ## Offline, and where it isn't
 
 The README's privacy policy is fairly plain: conversion runs locally, with no usage data and no telemetry. The only network calls are checking GitHub for a new release on startup (turn it off in Settings), downloading an update when you ask, fetching optional engines, loading the preset gallery, and downloading a link you dragged out of a browser. The conversion itself makes no network calls.
@@ -71,6 +88,10 @@ The README says "Filee converts files on your own computer and never uploads the
 
 Common images, PDF, Word, Excel, PowerPoint, HWP, e-books and archives need nothing extra. A few formats marked in the list require an optional open-source engine downloaded on demand.
 
+### Is Filee free? Which platforms?
+
+Free and open source (MIT). Windows 10/11 and Linux (Ubuntu 22.04+) are stable; macOS 13+ is a preview build without notarization, so Mac users may want to wait.
+
 ## Links
 
 - Website: https://filee.sh
@@ -79,3 +100,9 @@ Common images, PDF, Word, Excel, PowerPoint, HWP, e-books and archives need noth
 - CLI docs: https://filee.sh/cli/
 - Preset gallery: https://filee.sh/presets
 - Engines: https://github.com/KnifeLemon/Filee/blob/main/docs/ENGINES.md
+
+## Related
+
+- [Stirling PDF: A Self-Hosted PDF Toolbox](/en/article/stirling-pdf-toolbox/)
+- [PDFCraft: Browser PDF Tools, No Uploads](/en/article/pdfcraft-browser-pdf-tools/)
+- [LocalSend: Send Files Between Phone and PC in One Tap](/en/article/localsend-file-transfer/)

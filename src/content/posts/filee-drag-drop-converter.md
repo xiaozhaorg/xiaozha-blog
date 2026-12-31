@@ -16,6 +16,15 @@ coverAlt: "Filee 拖拽文件格式转换示意图"
 enSlug: "filee-drag-drop-converter"
 ---
 
+> **一句话结论**：Filee 按住 Ctrl 拖文件就能本地转 270 种格式，不开窗口、不上传、不装 Office。**适合谁**：经常转图片/PDF/文档格式，又不想把合同表格传到在线转换站的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows 10/11、Linux（Ubuntu 22.04+）、macOS 13+（预览版） |
+| 价格 | 免费开源 |
+| 开源协议 | MIT |
+| 部署方式 | winget / 安装包 / Microsoft Store，Linux 解压跑 install.sh |
+
 有张 HEIC 照片要转 JPG，我第一反应是搜个在线转换站。传上去，等，再下回来。
 
 换成合同或者内部表格，这步就卡住了——不敢传。
@@ -25,6 +34,10 @@ enSlug: "filee-drag-drop-converter"
 Filee 解决的是这个。它不开窗口。按住 `Ctrl`（Mac 上是 `Option`），拖着文件走，光标旁边弹一个圆环，上面只列这类文件能转的格式。拖图片不会给你塞个「转 Word」。松在 PNG 上就开始转，结果默认放在原文件旁边。
 
 我第一次用愣了一下，因为整个过程里没有「打开软件」这一步。从浏览器里也能直接拖——看到一张图、一个下载链接，按住键拖出来就转，链接连浏览器登录态都不带。
+
+![Filee 主界面：拖放区与最近转换记录](/images/filee-drag-drop-converter-shot1.webp)
+
+*Filee 主界面，文件拖进来或按住 Ctrl 拖拽触发圆环（图源：官方仓库 KnifeLemon/Filee）*
 
 ## 装
 
@@ -53,6 +66,10 @@ filee watch D:\Inbox --to pdf --move-originals
 
 RAW 冲洗、给 PDF 盖手写签名、圆环按 Tab 翻面这些也都有，各有所长，用得上的自己翻文档就行。
 
+![Filee 圆环工具栏界面](/images/filee-drag-drop-converter-shot2.webp)
+
+*Filee 圆环工具栏设置页（图源：官方仓库 KnifeLemon/Filee）*
+
 ## 不联网的边界，和几个坑
 
 README 的隐私政策写得算坦白：转换全在本机，不收集使用数据，不发遥测。会联网的只有几件事——开机问 GitHub 有没有新版（设置里能关）、你点更新时下安装包、按需下引擎、打开预设库、以及下载你从浏览器拖进来的链接。日常转换这一下是彻底离线的。
@@ -73,6 +90,10 @@ README 原话是「Filee converts files on your own computer and never uploads t
 
 图片、PDF、Word、Excel、PPT、HWP、电子书、压缩包都不用。个别标了引擎标记的格式需要额外下载对应开源引擎。
 
+### Filee 免费吗？支持哪些平台？
+
+免费开源（MIT）。Windows 10/11 和 Linux（Ubuntu 22.04+）是正式版，macOS 13+ 还是预览版、未做公证，Mac 用户建议先观望。
+
 ## 入口
 
 - 官网：https://filee.sh
@@ -81,3 +102,9 @@ README 原话是「Filee converts files on your own computer and never uploads t
 - 命令行：https://filee.sh/cli/
 - 预设库：https://filee.sh/presets
 - 引擎清单：https://github.com/KnifeLemon/Filee/blob/main/docs/ENGINES.md
+
+## 相关推荐
+
+- [Stirling PDF 自托管工具箱：文件不外传](/article/stirling-pdf-toolbox/)
+- [PDFCraft 浏览器 PDF 工具箱：文件不上传](/article/pdfcraft-browser-pdf-tools/)
+- LocalSend：手机电脑互传文件，点一下就到

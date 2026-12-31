@@ -14,6 +14,15 @@ coverAlt: "程序员在双显示器上编写代码的俯拍工作台"
 enSlug: "git-advanced-tips"
 ---
 
+> **一句话结论**：Git 不止 commit 和 push：rebase -i 整理历史、reflog 找回误删提交、bisect 二分定位 bug，这 10 个命令能把日常协作的麻烦解决大半。**适合谁**：已经会基础 Git、想把提交历史和救火能力提一档的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS / Linux 命令行 |
+| 价格 | 免费开源 |
+| 开源协议 | GPL-2.0 |
+| 部署方式 | 系统包管理器安装，或见 git-scm.com |
+
 Git 远不止 `commit` 和 `push`。掌握这 10 个命令，你能把提交历史整理得像教科书、在三十秒内定位引入 bug 的那次提交、甚至救回"删掉"的代码。
 
 每个命令都配可直接抄的用法。
@@ -333,3 +342,25 @@ git submodule update --remote
 真正值得形成肌肉记忆的是前四个。尤其 `git diff --staged`——这个习惯能避免 90% 的"手滑提交"。
 
 Git 的哲学是"一切操作可逆"。理解了这一点，`reflog`、`rebase`、`reset` 这些命令就不再可怕——它们都在那个"可逆"的框架里。
+
+## 常见问题
+
+### git rebase -i 会不会把代码弄丢？
+
+只整理没 push 过的本地提交就很安全；真出问题也能用 git reflog 找回操作前的状态。铁律是不要 rebase 已经推送、别人已经在用的历史。
+
+### 误删分支或 reset --hard 后还能找回吗？
+
+大概率能。只要提交进过仓库，git reflog 都记着，默认保留 90 天。发现误操作立刻查 reflog，用 reset 或 cherry-pick 把提交捡回来。
+
+### Git 有中文界面吗？
+
+命令行本身以英文为主，但本站命令都配了可直接抄的用法和中文说明；图形客户端如 VS Code 内置的 Git 面板有中文语言包。
+
+官网：[git-scm.com](https://git-scm.com/)
+
+## 相关推荐
+
+- [GitHub Actions 进阶：5个CI/CD技巧](/article/github-actions-advanced/)
+- [Docker Compose 入门教程：5分钟容器编排](/article/docker-compose-tutorial/)
+- [2026 VS Code 必备插件：20 个效率神器](/article/vscode-extensions-2026/)

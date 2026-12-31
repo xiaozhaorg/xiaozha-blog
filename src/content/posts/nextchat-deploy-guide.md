@@ -15,6 +15,15 @@ coverAlt: "屏幕上发光的 AI 对话聊天界面"
 enSlug: "nextchat-deploy-guide"
 ---
 
+> **一句话结论**：NextChat 是开源 AI 聊天客户端，一个界面打通 OpenAI、Claude、DeepSeek、Gemini 等 16+ 家大模型，Vercel 一键部署、数据本地存储，只付 API 调用费。**适合谁**：手里有多个模型 API、不想为每个聊天产品单独付订阅费，又在意对话隐私的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Web / PWA / 桌面客户端（Windows、macOS、Linux） |
+| 价格 | 免费开源，仅支付所用模型的 API 调用费 |
+| 开源协议 | MIT |
+| 部署方式 | Vercel 一键部署，或 Docker 自托管 |
+
 ## 一、NextChat 是什么，为什么要自己部署？
 
 手里有好几个大模型的 API，却要在好几个客户端之间来回切？Dialogue 记录还存在别人服务器上，不放心？
@@ -34,6 +43,10 @@ NextChat 是一款轻量级、跨平台的开源 AI 聊天客户端。它的核�
 | **Masks 提示词库** | 内置数十种角色模板，「文案写手」「代码审查」「翻译专家」开箱即用 |
 | **多端支持** | Web 网页版 / PWA 移动端 / 桌面客户端（Tauri 打包，仅 5MB） |
 | **MCP 协议** | 支持 Model Context Protocol，可扩展工具调用能力 |
+
+!NextChat 主界面与 Masks 提示词库：左侧会话列表，中间可选文案写手等角色模板
+
+*NextChat 主界面与 Masks 角色模板（图源：官方仓库 ChatGPTNextWeb/NextChat）*
 
 ## 二、怎么从零部署？
 
@@ -122,6 +135,10 @@ NextChat 是一款轻量级、跨平台的开源 AI 聊天客户端。它的核�
 
 每个角色都支持自定义调整，设定完成后，工作时直接调用即可。
 
+!NextChat 设置页与提示词列表：语言、主题、模型等选项集中在设置面板
+
+*NextChat 设置页与提示词列表（图源：官方仓库 ChatGPTNextWeb/NextChat）*
+
 ### 5.2 Artifacts 代码预览面板
 
 当 AI 在对话中生成代码或网页时，会自动弹出 Artifacts 预览窗口。支持实时预览效果、一键复制代码、单独分享成果——无需在编辑器之间来回切换。
@@ -164,3 +181,26 @@ NextChat = **私有化部署 + 多模型支持 + 零成本 + 高隐私保护**
 - 注重数据隐私和自主控制的用户
 
 通过 Vercel 部署 NextChat，你可以轻松拥有一个完全属于自己、支持多模型、零成本运行的私人 AI 助手。无论是日常办公、学习辅助还是开发效率提升，都能发挥巨大价值。
+
+官网：https://nextchat.club
+仓库：https://github.com/ChatGPTNextWeb/NextChat
+
+## 常见问题
+
+### NextChat 免费吗？
+
+客户端本身免费开源（MIT 协议），Vercel 免费额度内部署不花钱；实际成本只有调用大模型产生的 API 费用，用 DeepSeek、Gemini 等低价或有免费额度的服务商时，个人使用通常很便宜。
+
+### NextChat 怎么安装部署？
+
+最快是 Fork 官方仓库后在 Vercel 一键部署，填好 `OPENAI_API_KEY` 和访问密码 `CODE` 两个环境变量即可；想完全自己掌控也可以用 Docker 部署到自己的服务器。两种方式本文都有步骤。
+
+### NextChat 支持中文吗？
+
+支持。界面提供简体中文（另有繁体中文、英语、日语等多种语言），内置的 Masks 角色模板里也有文案写手、简历写手等中文场景模板，开箱就能用。
+
+## 相关推荐
+
+- [Ollama 本地部署大模型教程：5 分钟跑起来](/article/ollama-local-llm/)
+- [硅基流动 SiliconFlow 是什么？一文读懂](/article/siliconflow-intro/)
+- ChatGPT、Claude、Gemini 2026 横评

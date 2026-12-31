@@ -13,6 +13,15 @@ coverAlt: "订阅管理应用界面示意图，展示续费列表、日历与花
 enSlug: "wallos-subscription-tracker"
 ---
 
+> **一句话结论**：Wallos 是开源自托管订阅管理，把所有自动续费记进去，到期前经邮件、Telegram、Gotify 等渠道提醒，多币种统计一屏看清。**适合谁**：订阅一堆、怕被自动续费偷袭，又不想把财务数据交出去的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Web + Android App，可连自建实例 |
+| 价格 | 开源免费；汇率用 Fixer 免费 API Key |
+| 开源协议 | GPL-3.0 |
+| 部署方式 | Docker（端口 8282）或 NGINX/Apache + PHP 8.3 + SQLite |
+
 视频会员、网盘会员、云存储、各种 SaaS……每个月自动扣了一堆，具体多少自己都说不清。
 某个订阅到期前没提醒，想取消的时候已经续了一年。
 用记账 App 吧，它不管自动续费这件事；用表格记吧，懒得维护。
@@ -26,6 +35,10 @@ enSlug: "wallos-subscription-tracker"
 一句话：**一个自己部署的订阅追踪器，管住所有自动续费，到期提醒你，还能统计花费。**
 
 项目在 GitHub 的 `ellite/Wallos`。截至 2026-12-20 是 9,024 星，PHP 写的，GPL-3.0 协议，最近一次提交 2026-12-16。[仓库地址](https://github.com/ellite/Wallos) · [在线演示](https://demo.wallosapp.com)（账号密码都填 `demo`，每 2 小时重置）
+
+![Wallos 订阅列表界面](/images/wallos-subscription-tracker-shot1.webp)
+
+*Wallos 订阅列表（图源：官方仓库 ellite/Wallos）*
 
 ## 能干什么
 
@@ -119,3 +132,9 @@ Wallos 支持 Gotify 作为通知渠道，填 Gotify 服务器地址和 app toke
 ---
 
 订阅扣费扣到麻木？用 Wallos 自建一个续费提醒，钱花在哪一目了然，还能接 Gotify 推送。觉得有用点个赞，评论区说说你被哪个自动续费坑过。
+
+## 相关推荐
+
+- [Actual Budget 记账：预算留在自己设备](/article/actual-budget-local-first/)
+- [Gotify 自托管推送：服务器告警直达手机](/article/gotify-self-hosted-push/)
+- [自托管开源应用 22 个：告别订阅拿回数据](/article/self-host-apps/)

@@ -13,6 +13,15 @@ coverAlt: "发光的 AI 芯片与电路板特写，象征大模型算力"
 enSlug: "vscode-codex-integration"
 ---
 
+> **一句话结论**：VS Code 装 OpenAI 官方 Codex 扩展，就能在编辑器里让 AI 读整个项目、跨文件改代码，改动以 diff 形式逐个审。**适合谁**：已经在用 VS Code、想用 Agent 改多文件又不想换编辑器的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | VS Code（另有桌面 App 和 CLI 形态） |
+| 价格 | 用 ChatGPT 订阅内额度，或按 API 用量付费 |
+| 开源协议 | 扩展为 OpenAI 官方发布，协议见官网 |
+| 部署方式 | 扩展市场搜索 Codex，认准发布者 OpenAI 后安装 |
+
 Copilot 只会补全单行，改个跨文件的需求还得自己一个个打开贴？
 
 想在 VS Code 里说一句话，让 AI 读懂整个项目、自己动手改多个文件？
@@ -63,6 +72,10 @@ Codex 支持两种 OpenAI 登录，选哪个取决于你怎么付费：
 ⚠️ 两种凭证不通用：API Key、第三方兼容 API 和 ChatGPT 登录不是一回事。用第三方模型服务要另外配置 Provider 和 Base URL，不要把 Key 写进项目源码。
 
 **登录卡住怎么办**：命令面板执行 `Developer: Reload Window`；浏览器授权成功但编辑器还没登录，退出重登一次，检查有没有弹窗拦截。
+
+![Codex 在 IDE 中展示跨文件 diff 并等待审阅](/images/vscode-codex-integration-shot1.webp)
+
+*Codex 改动以 diff 形式呈现、逐个审阅（图源：OpenAI 官方文档）*
 
 ## 四、跑通第一个任务
 
@@ -119,3 +132,23 @@ Codex 的价值不在写几行代码，而在**接管跨文件、多步骤的繁
 - [Codex 官方文档](https://developers.openai.com/codex)
 - [VS Code 官网](https://code.visualstudio.com/)
 - [OpenAI API Keys](https://platform.openai.com/api-keys)
+
+## 常见问题
+
+### VS Code 里的 Codex 怎么安装？
+
+扩展市场搜索 `Codex`，核对发布者是 OpenAI 再安装，别装名字相近的第三方插件。习惯终端的也可以 `npm install -g @openai/codex` 装 CLI，两者共享登录状态。
+
+### Codex 免费吗？
+
+没有独立的免费版：要么用 ChatGPT Plus/Pro 等订阅内的 Codex 额度登录，要么用 API Key 按用量付费。两种凭证不通用，选之前先想清怎么付费。
+
+### 和 Copilot、Cursor 有什么区别？
+
+Copilot 偏单行补全，Codex 是能读整库、跑多步骤任务的 Agent，改动可审；Cursor 能力也强但要换编辑器。已在用 VS Code 的话，Codex 扩展切换成本最低。
+
+## 相关推荐
+
+- [Codex CLI 教程：安装登录跑通（2026）](/article/codex-cli-getting-started/)
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)
+- [Cursor 评测：AI IDE 能取代 VS Code 吗](/article/cursor-vs-vscode/)

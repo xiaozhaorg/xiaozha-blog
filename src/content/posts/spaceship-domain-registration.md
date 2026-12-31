@@ -13,6 +13,15 @@ coverAlt: "域名注册界面示意图，展示域名搜索与价格对比"
 enSlug: "spaceship-domain-registration"
 ---
 
+> **一句话结论**：Spaceship 注册和续费域名都按成本价、不加价，.com 核对时 $9.48 且续费同价，DNS 可自由改 NS 不绑注册商。**适合谁**：打算长期持有域名、讨厌首年低价续费翻倍套路、要用 Cloudflare 等第三方 DNS 的人。
+
+| 项目 | 内容 |
+|---|---|
+| 注册商 | Spaceship（国际注册商，官网 spaceship.com） |
+| 价格 | 按成本价不加价；.com $9.48（2026-12-20 核对，下单以官网实时为准） |
+| 续费 | 与注册同为成本价，不玩首年亏本续费找补 |
+| DNS | 完全自由，可改 NS 到任意 DNS 服务商 |
+
 注册域名，首年 1 美元看着真香，第二年续费直接翻到十几二十刀，才发现被套进去了。
 
 想转走吧，转出费、锁定期、各种门槛，麻烦一堆。
@@ -106,3 +115,9 @@ enSlug: "spaceship-domain-registration"
 > 价格核对 2026-12-20，随时可能变动，下单前请以官网实时页面为准。
 
 你的域名注册经验，欢迎留言分享。
+
+## 相关推荐
+
+- [.COM 域名首年 20 元：Spaceship 优惠码](/article/com-domain-deal/)
+- [2026年免费域名资源合集｜个人开发者建站必备](/article/free-domain-2026/)
+- [Gname 免费 eu.cc 域名：可注册3个](/article/gname-eucc-free/)

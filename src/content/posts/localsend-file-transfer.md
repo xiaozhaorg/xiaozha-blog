@@ -27,7 +27,7 @@ enSlug: "localsend-file-transfer"
 
 这种小事最磨人。LocalSend 就是治这个的：一款开源的跨平台传文件工具，官方定位是 AirDrop 的开源替代。手机和电脑连同一个 Wi-Fi，两边打开它，点一下对方的设备名，文件就过去了。
 
-![LocalSend 桌面端界面，局域网内设备列表](/images/localsend-file-transfer-shot1.webp)
+!LocalSend 桌面端界面，局域网内设备列表
 *LocalSend 桌面端界面。图源：官网*
 
 ## 它好用在哪

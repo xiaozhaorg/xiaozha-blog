@@ -10,6 +10,14 @@ coverAlt: "Warm scene of team members collaborating around a desk"
 zhSlug: "nas-diy-guide"
 ---
 
+> **Bottom line**: A low-power mini PC around ¥2,000 plus TrueNAS Scale gives you a home data center for photos, media, and backups — no subscription fees. **Who it's for**: home users tired of cloud-drive throttling and photo subscriptions who want their data back on their own drives.
+
+| Item | Details |
+|---|---|
+| Budget | Entry under ¥2,000 / advanced around ¥5,000 |
+| Recommended OS | TrueNAS Scale (free); Synology if you want zero tinkering |
+| Storage | ZFS pool, RAIDZ1 or Mirror |
+| Remote access | Cloudflare Tunnel or Tailscale, never port forwarding |
 
 Want a home data center of your very own?
 
@@ -73,3 +81,29 @@ The heart of any home NAS is its media library. Here's a proven stack:
 - Immich - photo backup (a Google Photos alternative)
 
 ## 6. Essential Docker Apps
+
+## FAQ
+
+### How much does a DIY NAS cost?
+
+Entry level is under ¥2,000 (N100 board + 8GB RAM + 2×4TB mirrored); advanced is around ¥5,000. Do not cheap out on drives — NAS drives are tuned for 24/7 use.
+
+### TrueNAS, Unraid, or Synology?
+
+TrueNAS Scale for data integrity (strong ZFS snapshots and checksums, free); Unraid if you want to add drives one by one (paid); Synology if you want zero tinkering.
+
+### Does a NAS still need backups?
+
+Yes. RAID/ZFS protects against drive failure, not deletion or ransomware. Schedule automatic snapshots and sync critical data off-site, following the 3-2-1 rule.
+
+## Resources
+
+- [TrueNAS official site](https://www.truenas.com/truenas-scale/)
+- [OpenMediaVault official site](https://www.openmediavault.org/)
+
+## Related
+
+- [22 Self-Hosted Open Source Apps Worth Running](/en/article/self-host-apps/)
+- [Immich Self-Hosted Photos: Google Photos Alternative](/en/article/immich-photo-backup/)
+- [Jellyfin Media Server: Free Plex Alternative](/en/article/jellyfin-media-server/)
+

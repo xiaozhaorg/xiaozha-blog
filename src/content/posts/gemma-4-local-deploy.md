@@ -15,6 +15,15 @@ coverAlt: "蓝色光晕中的人工智能神经网络概念图"
 enSlug: "gemma-4-local-deploy"
 ---
 
+> **一句话结论**：Gemma 4 是谷歌开源大模型，8B 版本 4-bit 量化后在 12GB 显存的消费级显卡上就能跑，Ollama 一条命令上手。**适合谁**：想在自己电脑上本地跑大模型写代码、做摘要，又不想把数据发到云端的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 本地电脑（消费级显卡即可，规格见正文） |
+| 价格 | 免费，模型权重需接受许可后下载 |
+| 开源协议 | Gemma 许可，商用约束见官网 |
+| 部署方式 | Ollama / Transformers / vLLM 三种 |
+
 想在自己电脑上跑个大模型，又怕配置不够、显存爆掉？
 
 该下哪个版本、要多少显存、怎么一条命令跑起来——这篇一次讲透 Gemma 4 本地部署，用消费级显卡就能上手。
@@ -223,3 +232,9 @@ Gemma 4 是目前"**开源 + 消费级显卡 + 可商用**"组合里的第一梯
 - [hf.co/google/gemma-4-8b-it](https://huggingface.co/google/gemma-4-8b-it)
 - [Gemma 官方博客](https://developers.googleblog.com/en/gemma/)
 - [Ollama Gemma 4 文档](https://ollama.com/library/gemma4)
+
+## 相关推荐
+
+- [Ollama 本地部署大模型教程：5 分钟跑起来](/article/ollama-local-llm/)
+- [Gemini CLI 实战：免费终端 AI 编程工具](/article/gemini-cli-tutorial/)
+- [硅基流动 SiliconFlow 是什么？一文读懂](/article/siliconflow-intro/)

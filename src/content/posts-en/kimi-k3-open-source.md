@@ -10,6 +10,15 @@ coverAlt: "Conceptual illustration of an artificial neural network bathed in a b
 zhSlug: "kimi-k3-open-source"
 ---
 
+> **Bottom line**: Kimi K3 is a 2.8-trillion-parameter open model with a 1M-token context. It won't run on a personal computer — regular developers should use Kimi's products or its API. **Who it's for**: Developers handing heavy work like long codebases and long documents to a large model.
+
+| Item | Details |
+|---|---|
+| Parameters | 2.8 trillion total (MoE, 16 of 896 experts active) |
+| Context | 1M tokens, native vision |
+| Price | Use the products directly; API billed per token, see platform pricing |
+| License | Not specified in the official blog — check the repo LICENSE before commercial use |
+
 Moonshot AI released Kimi K3 — 2.8 trillion parameters, billed as the world's largest open model.
 
 Impressive on paper. But your first thought is probably: my machine will never run this. Is the API expensive? Is there anywhere I can just use it?
@@ -91,6 +100,20 @@ Kimi K3's significance is **pushing the open-model ceiling into the 3-trillion c
 
 What would you use it for? Tell me in the comments.
 
+## FAQ
+
+### Is Kimi K3 free?
+
+You can try it right away in Kimi's products (kimi.com, Kimi App, etc.); the API is billed per token at platform prices. Open weights don't mean free usage — running the full model locally costs far more.
+
+### Can I run Kimi K3 on my own computer?
+
+Realistically, no. The VRAM and multi-GPU requirements of a 2.8T model are beyond personal hardware; local use means waiting for community quantizations or smaller official variants.
+
+### How does Kimi K3 compare to closed models?
+
+Moonshot itself says it still trails the strongest closed models overall, but it sits at the frontier of open models, with coding, long-horizon tasks and vision as strengths. Everyday chat doesn't need it — long codebases and documents are its home turf.
+
 ## Resources
 
 - [Official Kimi blog (K3 announcement)](https://www.kimi.com/blog/kimi-k3)
@@ -98,3 +121,9 @@ What would you use it for? Tell me in the comments.
 - [Kimi website](https://kimi.moonshot.cn)
 - [ModelScope](https://www.modelscope.cn)
 - [Hugging Face](https://huggingface.co)
+
+## Related
+
+- [Ollama Guide: Run Local LLMs in 5 Minutes](/en/article/ollama-local-llm/)
+- [Gemma 4 Local Deployment Guide for Consumer GPUs](/en/article/gemma-4-local-deploy/)
+- [DeepSeek V4 Coding Test: 1/10 the Price, Good Enough?](/en/article/deepseek-v4-coding/)

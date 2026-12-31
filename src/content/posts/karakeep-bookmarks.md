@@ -27,7 +27,7 @@ enSlug: "karakeep-bookmarks"
 
 问题不在收藏这个动作，在收藏完没人整理。Karakeep（原名 Hoarder，2025 年改的名）就是冲着这个来的：开源、自托管的书签/稍后读工具，你只管往里扔，整理的事交给它。
 
-![Karakeep 主界面，保存的链接、标签与列表](/images/karakeep-bookmarks-shot1.webp)
+!Karakeep 主界面，保存的链接、标签与列表
 *Karakeep 主界面。图源：官方仓库*
 
 ## 扔进去，它自己整理

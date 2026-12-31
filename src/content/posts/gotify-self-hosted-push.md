@@ -13,6 +13,15 @@ coverAlt: "自建消息推送服务界面示意图，展示服务器告警消息
 enSlug: "gotify-self-hosted-push"
 ---
 
+> **一句话结论**：Gotify 是可自建的消息推送服务，Docker 装好后脚本里一条 curl 就把服务器告警推到手机，数据不经第三方。**适合谁**：有服务器或 NAS、想让脚本和监控主动报信，又不想依赖微信/钉钉机器人的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 服务端 Linux/Windows/ARM 等；客户端 Android + Web |
+| 价格 | 免费开源 |
+| 开源协议 | MIT |
+| 部署方式 | Docker 或官方二进制，默认监听 80 端口 |
+
 服务器半夜崩了，你第二天早上才看到？
 脚本跑失败了，日志里躺着一行红字，没人知道？
 想搞个告警推送，微信机器人配置一堆，钉钉还要建群加 key，Telegram 又得翻墙？
@@ -48,6 +57,10 @@ enSlug: "gotify-self-hosted-push"
 - ✅ **多端客户端**：Android App + CLI + 网页版
 
 对家里有 NAS、跑着几个脚本、或者管着服务器的场景，它解决的就是"让程序主动告诉我一声"这一件事。
+
+![Gotify Web 界面：按应用汇总的告警消息列表](/images/gotify-self-hosted-push-shot1.webp)
+
+*Gotify 的 Web 界面，消息按应用分组展示（图源：官方仓库 gotify/server）*
 
 ## 第一步：装服务端
 
@@ -165,3 +178,9 @@ iPhone 用户注意：官方目前只有 Android 客户端，iOS 没有官方 Ap
 ---
 
 服务器、脚本、定时任务想主动告诉你一声，用 Gotify 装一个自己的推送服务，一条 curl 直达手机。觉得有用点个赞，评论区说说你最想用它盯哪件事。
+
+## 相关推荐
+
+- [Bark 自建推送：把告警送进 iPhone](/article/bark-ios-self-hosted-push/)
+- [Uptime Kuma：免费自建网站监控](/article/uptime-kuma-monitor/)
+- [n8n 自托管自动化：Zapier 开源平替](/article/n8n-workflow-automation/)

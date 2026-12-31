@@ -16,6 +16,15 @@ coverAlt: "Oink multi-device keyboard and mouse sharing diagram"
 zhSlug: "oink-keyboard-mouse-sharing"
 ---
 
+> **One-line verdict**: Oink is a free, open-source software KVM — one keyboard and mouse controls several Macs and Windows PCs, with clipboard sync, file drag-and-drop, and shared audio, and no designated host machine. **Who it's for**: anyone with two or more computers on one desk who wants them to feel like one machine without buying a hardware KVM.
+
+| Item | Details |
+|---|---|
+| Platform | macOS 14.2+ (Apple silicon; Intel untested), Windows 10 1809+ / Windows 11 (x64) |
+| Price | Free for personal and commercial use |
+| License | GPL-3.0-only with additional terms |
+| Deployment | Installer from GitHub Releases; devices are discovered on the local network automatically, no manual IP entry |
+
 Two computers on one desk is normal — a Mac for work, a Windows machine for a game or one specific app. The trouble starts at the switch. The cursor stops dead at the screen edge, so you reach for the second keyboard. Text you copied on one side won't paste on the other, so it goes through a chat app as a detour. Getting audio from both systems into one pair of headphones means another cable.
 
 Hardware KVM boxes aren't cheap, and they don't handle the clipboard or dragging. The older software option, Synergy and friends, covers part of it but wants a designated host and tends to act up between macOS and Windows.
@@ -66,3 +75,23 @@ Licensing is GPL-3.0-only with additional terms. Personal and commercial use are
 - Bug reports: [GitHub Issues](https://github.com/oinkvm/oink/issues)
 
 Checked on 2026-12-22, from the official README and GitHub repository.
+
+## FAQ
+
+### Is Oink free? Can I use it commercially?
+
+Yes. It's open source under GPL-3.0-only with additional terms, and both personal and commercial use are free with no license purchase. Source-sharing and attribution obligations only kick in if you distribute Oink or a modified version; using it yourself carries none of them.
+
+### How do I install Oink, and what are the system requirements?
+
+Download the installer from GitHub Releases. Macs need macOS 14.2 or later (the Intel build is marked untested), and Windows needs x64 Windows 10 version 1809 or later, or Windows 11; Windows 10 LTSC also needs the WebView2 Runtime installed first. The installer isn't signed, so if SmartScreen warns you, follow the project's instruction: More info → Run anyway.
+
+### How is Oink different from Synergy or Deskflow?
+
+Oink is peer-to-peer, so there's no designated host machine, and it uses its own protocol that isn't compatible with Synergy or Deskflow — old configs can't be imported. In exchange you get clipboard sync, cross-machine drag-and-drop, and pooled audio on top of keyboard and mouse sharing.
+
+## Related reading
+
+- [LocalSend: Send Files Between Phone and PC in One Tap](/en/article/localsend-file-transfer/)
+- [Syncthing: Sync Folders Without a Cloud Drive](/en/article/syncthing-file-sync/)
+- [RustDesk: Free Remote Desktop You Can Self-Host](/en/article/rustdesk-self-hosted-remote-desktop/)

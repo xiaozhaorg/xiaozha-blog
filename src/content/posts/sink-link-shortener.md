@@ -13,6 +13,15 @@ coverAlt: "Cloudflare 短链接服务界面示意图，展示链接列表与点�
 enSlug: "sink-link-shortener"
 ---
 
+> **一句话结论**：Sink 是完全跑在 Cloudflare 免费额度上的开源短链接服务，自带点击统计、自定义 slug、密码和二维码，不用养服务器。**适合谁**：不想把短链数据交给第三方、又不想为这点功能维护一台机器的个人和小团队。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Cloudflare Workers（Pages 部署已弃用） |
+| 价格 | 免费开源，跑在 Cloudflare 免费额度内基本零成本 |
+| 开源协议 | AGPL-3.0 |
+| 部署方式 | Fork 仓库 → Cloudflare 导入 → 配置 D1 与环境变量 → 部署 |
+
 分享个链接，一串参数长得像乱码，发出去又臭又长。
 用别人的短链服务，数据经过第三方，哪天跑路了链接全变 404。
 想自己搭一个，又不想为这点功能养台服务器、花钱买域名解析。
@@ -46,6 +55,10 @@ enSlug: "sink-link-shortener"
 - 🌍 **多语言**：后台和跳转页完整 i18n
 
 还有个**内置 MCP 端点** `POST /api/mcp`，能让 AI 客户端直接管理链接和读统计。
+
+!Sink 后台的点击统计面板：访问趋势、访客地区分布
+
+*Sink 的统计分析后台（图源：官方仓库 miantiao-me/Sink 文档截图）*
 
 ## 怎么部署
 
@@ -123,3 +136,9 @@ Sink 本身是 Cloudflare 版。想本地/自建服务器跑，用兄弟版 Slit
 ---
 
 短链接不想再依赖第三方？用 Sink 在 Cloudflare 上自己搭一个，免费还带点击统计。觉得有用点个赞，评论区说说你的短链方案。
+
+## 相关推荐
+
+- [个人导航站搭建：Pages + WebStack 免费](/article/cloudflare-navigation-site/)
+- [Cloudflare Tunnel：NAS 内网穿透到公网](/article/cloudflare-tunnel/)
+- [22个免费软件平替付费工具合集](/article/free-software-collection/)

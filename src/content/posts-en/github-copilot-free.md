@@ -10,6 +10,15 @@ coverAlt: "Overhead view of a programmer writing code at a dual-monitor desk"
 zhSlug: "github-copilot-free"
 ---
 
+> **One-line verdict**: Copilot's free tier caps monthly completions and chat, but light users rarely hit the wall — run it for a month before deciding whether to pay. **Who it's for**: individual developers mainly on VS Code and GitHub who want AI coding at zero cost.
+
+| Item | Details |
+|---|---|
+| Platform | VS Code and other major editors + GitHub |
+| Price | Free tier with monthly caps; paid plans on the official site |
+| License | Commercial service, not open source |
+| Deployment | Enable on your GitHub account, then sign in from your editor |
+
 A Copilot subscription hurts when you're an individual developer.
 
 GitHub launched a free tier. How much do you actually get, is it enough to write code, and how does it differ from paid?
@@ -89,17 +98,32 @@ If you're a professional developer or team lead, the paid plan's unlimited compl
 - Codeium: https://codeium.com/
 - Cursor: https://www.cursor.com/
 
-[Previous: The Complete GitHub Student Developer Pack Guide — How Students Get $1,000+ Worth of Services Free](/article/github-student-pack/)
+[Previous: The Complete GitHub Student Developer Pack Guide — How Students Get $1,000+ Worth of Services Free](/en/article/github-student-pack/)
 
-[Next: GitHub Actions Advanced — 5 Practical Tips to Supercharge Your CI/CD](/article/github-actions-advanced/)
+[Next: GitHub Actions Advanced — 5 Practical Tips to Supercharge Your CI/CD](/en/article/github-actions-advanced/)
 
 - **Author:** [Xiaozha Blog](/about)
-- **Link:** [https://xiaozha.org/article/github-copilot-free](https://xiaozha.org/article/github-copilot-free)
+- **Link:** https://xiaozha.org/article/github-copilot-free
 - **License:** This article is licensed under the CC BY-NC-SA 4.0 license. Please credit the original source when sharing.
 
 ## Related Articles
 
-- [Claude Code: the AI coding agent in your terminal](/article/claude-code-tutorial/)
-- [NextChat: deploy your own AI assistant in one click](/article/nextchat-deploy-guide/)
-- [Zed editor: how fast is it really?](/article/zed-vs-vscode/)
-- [Essential VS Code extensions for 2026](/article/vscode-extensions-2026/)
+- [Claude Code: the AI coding agent in your terminal](/en/article/claude-code-tutorial/)
+- [NextChat: deploy your own AI assistant in one click](/en/article/nextchat-deploy-guide/)
+- [Zed editor: how fast is it really?](/en/article/zed-vs-vscode/)
+- [Essential VS Code extensions for 2026](/en/article/vscode-extensions-2026/)
+
+## FAQ
+
+### Is the Copilot free tier enough?
+
+Light users rarely hit the monthly cap; full-stack or heavy users may run out mid-month. Use the free tier for a full month and see whether you hit the wall before upgrading.
+
+### How do I enable the free tier?
+
+Activate it on your GitHub account from the official plans page, then install the Copilot extension in VS Code or another supported editor and sign in. Current quotas are on the official site.
+
+### Copilot vs Cursor vs Codeium — which one?
+
+Copilot integrates best if you live in VS Code and GitHub; Cursor is stronger at natural-language code changes; Codeium suits tight budgets. Prices change often, so compare on the official sites.
+

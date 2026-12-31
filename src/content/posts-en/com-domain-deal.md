@@ -10,6 +10,15 @@ coverAlt: "Conceptual illustration of domain name resolution and global internet
 zhSlug: "com-domain-deal"
 ---
 
+> **Bottom line**: the Spaceship code COMPROS brings a .com to about ¥20 for the first year, but it is once per account and renewals are full price. **Who it is for**: side projects that need a real domain and can live with normal renewal pricing.
+
+| Item | Details |
+|---|---|
+| Registrar | Spaceship |
+| First year | About ¥20 with code COMPROS (¥40 with COM67) |
+| Renewal | Usually $8.98–9.55/year, check the official site |
+| Limits | Once per account; the promo is time-limited |
+
 Renewing a `.com` domain costs an arm and a leg — even a small side project makes you think twice?
 
 There's a way to get the first year down to ¥20 with a Spaceship promo code.
@@ -49,3 +58,23 @@ Four steps:
 - Fine with paying normal price on renewal
 
 For long-term projects, pick a registrar with cheap renewals — don't chase the first-year price alone.
+
+## FAQ
+
+### Is a ¥20 first-year .com real?
+
+Yes if the COMPROS discount shows at checkout — confirm the total before paying. The promo is time-limited.
+
+### How many times can I use the code?
+
+Once per account. Spaceship polices promo pricing strictly and may warn about promo abuse.
+
+### What does renewal cost?
+
+Usually $8.98–9.55 per year, per the live price on the official site. For long-term projects, pick a registrar with cheap renewals instead.
+
+## Related
+
+- [Spaceship Domains at Cost, No Renewal Markup](/en/article/spaceship-domain-registration/)
+- [Free Domains in 2026: A Guide for Developers](/en/article/free-domain-2026/)
+- [Build a Custom Email System on Your Domain: Complete Guide](/en/article/domain-email-system/)

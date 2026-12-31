@@ -13,6 +13,15 @@ coverAlt: "多个 AI 角色图标组成的虚拟工程团队"
 enSlug: "gstack-virtual-team"
 ---
 
+> **一句话结论**：gstack 是给 Claude Code 的开源工作流，23 个命令把想需求、审代码、测试、发版拆给不同角色，让 AI 写的代码更容易审查和安全上线。**适合谁**：用 Claude Code 维护要上线项目、怕测试全绿却在生产炸掉的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Claude Code 为主；Codex/Cursor/Copilot/Gemini 等为实验级 |
+| 价格 | 免费开源 |
+| 开源协议 | MIT |
+| 部署方式 | 克隆仓库到技能目录后运行 setup，需 Git、Bun v1.4.2+ |
+
 你有没有让 AI 帮你写完一个功能，代码看着挺像样，结果一上线就出问题——测试一路全绿，偏偏到生产环境就炸？回头让它自己审一遍，它把自己写的东西夸得天花乱坠。
 
 [gstack](https://github.com/garrytan/gstack) 就是冲着这个麻烦来的。作者是位创业者，把自己日常用的 Claude Code 工作流开源了：23 个 slash 命令，全是 Markdown，MIT 协议，免费。说白了，它给 AI 配了个分工明确的小团队。
@@ -98,3 +107,23 @@ Use /browse from gstack for all web browsing. Never use mcp__claude-in-chrome__*
 - [garrytan/gstack 官方仓库](https://github.com/garrytan/gstack)
 - [官方评测数据与更正说明](https://github.com/garrytan/gstack-evals)
 - [gstack 安装与平台说明](https://github.com/garrytan/gstack/blob/main/docs/install.md)
+
+## 常见问题
+
+### gstack 免费吗？
+
+免费，MIT 协议开源，23 个命令全是 Markdown。它默认不发遥测，更新检查和跨模型审查都可以关。
+
+### 不用 Claude Code 能用吗？
+
+setup 支持 Codex、OpenCode、Cursor、Copilot、Gemini 等宿主，但大多是实验级，安全规则多为建议、不强制；Claude Code 才是完整支持，macOS 和 Linux 体验最好。
+
+### 新手先用哪几个命令？
+
+官方建议先跑四个：`/office-hours` 想清需求、`/review` 审改动、`/qa` 真浏览器验证、`/ship` 发版开 PR。觉得顺手再加完整流程，不用整套上。
+
+## 相关推荐
+
+- [Claude Code 教程 2026：国内使用指南](/article/claude-code-tutorial/)
+- [Agent Skills 教程：让 AI 按规矩办事](/article/agent-skills/)
+- [Codex CLI 教程：安装登录跑通（2026）](/article/codex-cli-getting-started/)

@@ -10,7 +10,15 @@ coverAlt: "AI neural network concept art in a blue glow"
 zhSlug: "gemma-4-local-deploy"
 ---
 
-![Gemma 4 local deployment](/images/remote/1677442136019-21780ecad995.webp)
+> **One-line verdict**: Gemma 4 is Google's open model family; the 8B version at 4-bit quantization runs on a 12GB consumer GPU, and Ollama gets it going with one command. **Who it's for**: anyone who wants a local LLM for coding and summarization without sending data to the cloud.
+
+| Item | Details |
+|---|---|
+| Platform | Local computer (consumer GPU is enough; see the article for specs) |
+| Price | Free; weights download after accepting the license |
+| License | Gemma license; commercial terms on the official site |
+| Deployment | Ollama / Transformers / vLLM |
+
 
 Gemma is Google's open-source LLM family built on the Gemini technology stack. Released in 2026, **Gemma 4** is a clear step up from its predecessor in code generation, reasoning, and multilingual understanding. The headline feature: **the 8B model runs smoothly on a consumer GPU with just 16GB of VRAM**.
 
@@ -216,3 +224,9 @@ References:
 - [hf.co/google/gemma-4-8b-it](https://huggingface.co/google/gemma-4-8b-it)
 - [Gemma official blog](https://developers.googleblog.com/en/gemma/)
 - [Ollama Gemma 4 docs](https://ollama.com/library/gemma4)
+
+## Related reading
+
+- [Ollama Guide: Run Local LLMs in 5 Minutes](/en/article/ollama-local-llm/)
+- [Gemini CLI in Practice: The Free Terminal AI Coding Agent](/en/article/gemini-cli-tutorial/)
+- [What Is SiliconFlow? AI Infrastructure Explained](/en/article/siliconflow-intro/)

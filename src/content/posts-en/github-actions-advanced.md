@@ -11,6 +11,15 @@ coverAlt: "A warm team collaboration scene at a work desk"
 zhSlug: "github-actions-advanced"
 ---
 
+> **One-line verdict**: Advanced GitHub Actions comes down to five things: cache the package manager's download store, disable fail-fast in matrix builds, remember cron runs in UTC, replace long-lived secrets with OIDC, and reuse workflows instead of copying YAML. **Who it's for**: developers who can write a basic workflow but are slowed down by build times and secret management.
+
+| Item | Details |
+|---|---|
+| Platform | Built-in CI/CD for GitHub repositories |
+| Price | Free for public repos; private-repo quotas on the official site |
+| License | Hosted platform, not open source; most actions are open source |
+| Deployment | YAML files under .github/workflows/ in your repo |
+
 `on: push` plus `npm test` is the tutorial version. What actually slows a team down is different: dependencies re-downloaded on every run, a test suite serialized for an hour on one runner, secrets copy-pasted into a dozen repos, and the same YAML maintained in fifteen places.
 
 Here are five techniques you can apply today, each with working configuration.
@@ -372,3 +381,25 @@ Run through this checklist before calling it done:
 - Installs use `npm ci`, not `npm install`
 
 That last one is easy to overlook: `npm install` mutates the lock file, so CI can end up testing a different dependency set than your machine. `npm ci` installs strictly from the lock file, is reproducible, and is faster.
+
+## FAQ
+
+### Is GitHub Actions free?
+
+Standard runners are free for public repositories. Private repositories include monthly free minutes, with overage billed per use — check GitHub's pricing page for current quotas.
+
+### Why didn't my scheduled workflow run at local time?
+
+The schedule cron runs in UTC, so convert your local time first. Also note that 60 days without repository activity disables scheduled workflows; keep workflow_dispatch as a manual fallback.
+
+### Why not cache node_modules directly?
+
+It contains platform-compiled native modules that break across runners, and it skips npm ci integrity checks. Cache the package manager's download store instead — one cache: 'npm' line in setup-node.
+
+Official docs: [docs.github.com/actions](https://docs.github.com/en/actions)
+
+## Related reading
+
+- [Git Advanced Tips: 10 Commands Worth Knowing](/en/article/git-advanced-tips/)
+- [GitHub Student Pack: Claim $1,000+ in Free Services](/en/article/github-student-pack/)
+- [Docker Compose Tutorial: Container Orchestration in 5 Min](/en/article/docker-compose-tutorial/)

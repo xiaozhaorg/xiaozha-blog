@@ -13,6 +13,15 @@ coverAlt: "一个人形机器人坐在窗边的木质长椅上低头阅读手中
 enSlug: "geo-llms-txt"
 ---
 
+> **一句话结论**：让 AI 引用你的站，核心是三件事：放行 AI 搜索引用爬虫、用 llms.txt 给 AI 一份站点导读、内容本身有信息增量。**适合谁**：有个人博客或文档站、想出现在 ChatGPT、DeepSeek 等 AI 答案里的站长。
+
+| 项目 | 内容 |
+|---|---|
+| 适用对象 | 个人博客、文档站、内容站 |
+| 成本 | 免费，纯配置，约一小时 |
+| 规范 | llms.txt 规范见 llmstxt.org |
+| 部署方式 | llms.txt 放站点根目录，robots.txt 显式声明爬虫规则 |
+
 越来越多人遇到问题的第一反应，已经不是打开 Google 或百度，而是直接问 ChatGPT、DeepSeek、Perplexity。
 
 这对个人博客是个新问题：传统 SEO 折腾的是搜索结果列表里的排名，而 AI 问答里的"答案位"是另一套逻辑。你写的文章就算在 Google 排第一，AI 回答时也可能引用别人的内容——因为它压根没"读"你的站，或者读了但没读懂你是干什么的。
@@ -275,9 +284,6 @@ llms.txt 和 robots.txt 的**识别周期约 2-4 周**——AI 爬虫有自己�
 
 它也不能雪中送炭。AI 引用的底层逻辑是"多源交叉核验下你的内容更可信"，llms.txt 只是让 AI 更容易找到并读你这个信源。内容不行，配了也白配；内容够硬，这是性价比最高的一小时。
 
----
-
-**相关阅读**：这篇是本站 SEO 系列的延伸，传统搜索优化踩的坑见 [Astro 双语站 SEO 踩坑记](/article/astro-seo-pitfalls/)。想让站本身跑在免费额度上，看 [用 Cloudflare Pages 搭建导航站](/article/cloudflare-navigation-site/)；国内访问加速看 [Cloudflare 国内加速实战](/article/cloudflare-ip-optimization/)。
 
 ---
 
@@ -285,3 +291,23 @@ llms.txt 和 robots.txt 的**识别周期约 2-4 周**——AI 爬虫有自己�
 
 - [llmstxt.org](https://llmstxt.org/)
 - [富媒体结果测试工具](https://search.google.com/test/rich-results)
+
+## 常见问题
+
+### 配了 llms.txt 就能被 AI 引用吗？
+
+不能保证。它只是让 AI 更容易找到并读懂你的站，识别周期约 2-4 周；真正决定引用的是内容质量和多源交叉核验下的可信度。
+
+### 禁掉 GPTBot 会影响 ChatGPT 引用我吗？
+
+不会。GPTBot 是训练爬虫，ChatGPT 搜索引用靠的是 OAI-SearchBot。禁训练爬虫、放行引用爬虫，两件事互不影响。
+
+### llms.txt 里要放全站所有链接吗？
+
+不要。只放站内约 5% 的高价值内容加导航页，链接顺序就是权重排序，堆全站 URL 反而稀释重点。
+
+## 相关推荐
+
+- [Astro 双语站 SEO 踩坑：5 个问题](/article/astro-seo-pitfalls/)
+- [个人导航站搭建：Pages + WebStack 免费](/article/cloudflare-navigation-site/)
+- [Cloudflare 优选 IP：国内加速配置指南](/article/cloudflare-ip-optimization/)

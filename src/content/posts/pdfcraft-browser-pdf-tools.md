@@ -13,6 +13,15 @@ coverAlt: "浏览器端 PDF 工具箱界面示意图，展示本地处理文件�
 enSlug: "pdfcraft-browser-pdf-tools"
 ---
 
+> **一句话结论**：PDFCraft 是纯浏览器跑的开源 PDF 工具箱，合并、拆分、压缩、转换、加密全在本地用 WebAssembly 处理，文件一个字节都不上传。**适合谁**：要处理合同、证件扫描件等敏感 PDF，又不想传给陌生在线站、也不想装软件的人。
+
+| 项目 | 内容 |
+| --- | --- |
+| 平台 | Web 浏览器（在线版直接用，也可自建） |
+| 价格 | 免费开源 |
+| 开源协议 | AGPL-3.0 |
+| 部署方式 | 在线使用 / Docker / 静态托管（Vercel、Netlify、Cloudflare Pages 等） |
+
 合同、身份证扫描件、财务报表要压缩一下，你敢传到网上那些免费 PDF 站吗？
 传上去之前有没有想过——文件存在人家服务器多久？会不会被拿去训练？
 想找个能信的，要么收费，要么功能七零八落？
@@ -44,6 +53,10 @@ enSlug: "pdfcraft-browser-pdf-tools"
 还有个贴心细节：标准角度旋转会保留表单字段、书签、内部链接、附件和元数据——很多工具一旋转就把这些弄丢了。
 
 **关于工具数量**，两个官方口径不一致，如实说：仓库描述写"90+ tools"，README 正文写"80+ tools"。具体多少，以仓库和网站当前实际页面为准，我就不替它选一个数字了。
+
+!PDFCraft 工作流编辑器界面，合并与压缩节点串联
+
+*PDFCraft 工作流编辑器：把合并、压缩等操作串成流水线。图源：[官方仓库 README](https://github.com/PDFCraftTool/pdfcraft)*
 
 ## 怎么用
 
@@ -118,3 +131,9 @@ npm run build
 ---
 
 PDF 处理不想再传到陌生网站？用 PDFCraft 在自己浏览器里全干完，文件一个字节都不出门。觉得有用点个赞，评论区说说你最常用哪个 PDF 工具。
+
+## 相关推荐
+
+- [Stirling PDF 自托管工具箱：文件不外传](/article/stirling-pdf-toolbox/)
+- [Paperless-ngx 文档归档：扫进来就能搜](/article/paperless-ngx-documents/)
+- [Filee 文件转换：拖一下转270种格式](/article/filee-drag-drop-converter/)

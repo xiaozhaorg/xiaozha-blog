@@ -10,6 +10,14 @@ coverAlt: "Close-up of chips and data cables densely packed on a green circuit b
 zhSlug: "github-student-pack"
 ---
 
+> **In one line**: The GitHub Student Developer Pack bundles JetBrains, Copilot, cloud credits and free domains for enrolled students — over $1,000 in value once your student status is verified. **Who it's for**: students who want to learn coding or run a site without paying for tools.
+
+| Item | Details |
+|---|---|
+| Who can apply | Currently enrolled students |
+| Price | Free; combined value over $1,000 (see official site) |
+| Verification | School email / proof of enrollment |
+| Where to apply | education.github.com/pack |
 
 The GitHub Student Developer Pack is one of the best perks available to students. Dozens of paid services become completely free with it — the combined value easily tops $1,000. Here's a complete guide to getting the pack, covering who qualifies, how to apply, and which benefits are actually worth grabbing.
 
@@ -71,3 +79,23 @@ The GitHub Student Developer Pack is one of the best perks available to students
 - **DigitalOcean + Namecheap** (building a website)
 - **Figma + Canva** (design)
 - Getting the full bundle can save you a significant amount of money.
+
+## FAQ
+
+### Can I apply without a school email?
+
+Yes. Upload a student ID or proof of enrollment instead; review usually takes 1-3 business days. A school email is simply the fastest route.
+
+### Do the benefits survive graduation?
+
+Most are tied to student status and expire within 1-2 years after you graduate; JetBrains and Copilot Pro do not renew. Use one-time credits and free domains while you are still enrolled.
+
+### How many times can I claim the pack?
+
+Each partner offer can be claimed once in a lifetime, even if you re-enroll later. Activate time-limited credits only when you are ready to use them.
+
+## Related reading
+
+- [GitHub Copilot Free: Is It Good Enough?](/en/article/github-copilot-free/)
+- [Free Domains in 2026: A Guide for Developers](/en/article/free-domain-2026/)
+- [Ubuntu Server Setup: 10 First Steps](/en/article/ubuntu-server-setup/)

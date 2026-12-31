@@ -10,6 +10,15 @@ coverAlt: "Cloud computing deployment concept with clouds and server room"
 zhSlug: "vercel-vs-cloudflare"
 ---
 
+> **Bottom line**: Vercel wins on Next.js/React integration and DX, at the cost of a 100GB free bandwidth cap and no commercial use on Hobby; Cloudflare Pages wins on unlimited bandwidth, global reach and free tiers, with a lower-level ecosystem. **Who it's for**: indie developers and small teams picking a static/front-end hosting platform.
+
+| Item | Details |
+|---|---|
+| Compared | Vercel vs Cloudflare Pages |
+| Price | Both have free tiers (limits in the article) |
+| License | Commercial cloud platforms, not open source |
+| Setup | Connect a Git repo, push to deploy |
+
 If you have ever deployed a static site in the last few years, you have almost certainly stared at a choice between two platforms: **Vercel** and **Cloudflare Pages**. Both are free for personal projects, both connect to your Git repository and redeploy on every push, and both promise global edge delivery with automatic HTTPS. So which one should you actually use in 2026?
 
 The honest answer is: **it depends on your project**. Vercel is the natural home for Next.js and React-heavy applications, while Cloudflare Pages is the bandwidth-unlimited, Workers-powered workhorse that shines for content-heavy and traffic-spiky sites. This guide breaks down both platforms feature by feature — deployment experience, performance, pricing, functions, databases, domains — and ends with a clear decision framework.
@@ -281,3 +290,25 @@ Vercel and Cloudflare Pages are both superb platforms, and for most projects the
 My rule of thumb: **static and content-heavy → Cloudflare Pages. Next.js and React → Vercel.** Everything else is gravy.
 
 If you're self-hosting instead, our guide on [self-hosted open source apps](/en/article/self-host-apps/)) and the [Docker Compose tutorial](/en/article/docker-compose-tutorial/)) are good places to start. And if you're already on Cloudflare, don't miss our [R2 storage guide](/en/article/cloudflare-r2-storage/)) to get zero-egress object storage running today.
+
+## FAQ
+
+### Which free tier is bigger, Vercel or Cloudflare Pages?
+Cloudflare Pages offers unlimited free bandwidth and allows commercial use; Vercel Hobby caps bandwidth at 100GB/month and forbids commercial use. See the comparison table for builds/functions, and both official sites for current terms.
+
+### Vercel or Cloudflare Pages for a personal blog?
+Static content sites are easier on Cloudflare Pages, especially if your domain is already on Cloudflare; pick Vercel for Next.js-heavy apps using ISR and framework features.
+
+### Can I use both?
+Yes — a common setup is the main site on one and previews/backup on the other, or split by project: content on Pages, Next.js apps on Vercel.
+
+## Related
+
+- [Build a Free Blog on Cloudflare Workers](/en/article/cloudflare-workers-blog/)
+- [Astro vs Next.js 2026](/en/article/astro-vs-nextjs/)
+- [Umami Analytics: Open Source, Zero-Cost Hosting](/en/article/umami-zero-cost-analytics/)
+
+## Resources
+
+- Vercel: https://vercel.com
+- Cloudflare Pages docs: https://developers.cloudflare.com/pages/

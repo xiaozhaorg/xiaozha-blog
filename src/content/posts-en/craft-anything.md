@@ -10,6 +10,15 @@ coverAlt: "Craft Anything workbench showing the study, build, check, and ready w
 zhSlug: "craft-anything"
 ---
 
+> **Bottom line**: Craft Anything studies how the original software works, has a coding agent build your version, then checks it against the original. Pure Rust and open source, but still early alpha. **Who it is for**: developers who want to recreate a website, app, or game and can tolerate rough edges.
+
+| Item | Details |
+|---|---|
+| Platform | Windows / macOS / Linux / FreeBSD |
+| Price | Free and open source (bring your own coding agent) |
+| License | MIT OR Apache-2.0 |
+| Deployment | Release installers, or cargo from source |
+
 You find a website with great interactions and want to build your own version.
 
 Then you hit a wall: how is it organized internally? What structure does it use? Where does the data come from? You dig through DevTools for half an hour and still end up guessing. Ask AI to build it from a screenshot and it produces something that looks vaguely right but isn't.
@@ -36,6 +45,10 @@ When a decision is yours, it asks in plain words via question and approval cards
 
 Both drive the same engine.
 
+![A website project in Craft Anything: checks list mismatches and similarity, an approval card, and four-step progress](/images/craft-anything-shot1.webp)
+
+*Website project page: checks, similarity, and approval card (source: official repository)*
+
 ## Does It Actually Run Today?
 
 This is the important part. The README is unusually specific about status (data from the official README, checked 2026-12-08):
@@ -55,6 +68,10 @@ This is the important part. The README is unusually specific about status (data 
 **Released:** installers for Windows, macOS, Linux, and FreeBSD on the Releases page — still alpha.
 
 The first line says it plainly: **Status: early alpha.** Don't treat it as a stable production tool.
+
+![Craft Anything Advanced workbench: function list, pseudo-C, agent Q&A, and the evidence ledger](/images/craft-anything-shot2.webp)
+
+*The Advanced workbench (source: official repository)*
 
 ## Installation Is Simple, But There's a Bar
 
@@ -83,6 +100,26 @@ New projects go in `Documents/Craft Anything`. Each folder holds `craft.json` (r
 - **It recreates layout, style, and behaviour — not assets.** The agent is told not to copy logos, photos, or text unless you confirm you own them or have permission.
 - **Early alpha, uneven capability.** Website rebuilds are the most mature; app and game behaviour checks are still on the way.
 - **Rust 1.97 is a real requirement.** Older environments need a toolchain upgrade first.
+
+## FAQ
+
+### How do I install Craft Anything?
+
+Grab an installer from Releases, or build from source with Rust 1.97+ via cargo run --release; the doctor command reports what is missing.
+
+### Is it free? Is there a Chinese README?
+
+Yes, open source and free, with a Simplified Chinese README. Building still needs a signed-in coding agent on your machine, which you pay for separately.
+
+### Can I use it to clone someone else's software?
+
+Only software you own or are allowed to examine. It never bypasses DRM, logins, or anti-cheat, and rebuilds recreate layout and behaviour, not assets.
+
+## Related
+
+- [Build Your First AI Skill From Scratch](/en/article/build-your-own-skill/)
+- [Agent Skills: Make AI Follow Your Rules](/en/article/agent-skills/)
+- [agent-browser: Let AI Click Web Pages Itself](/en/article/agent-browser/)
 
 ## Resources
 

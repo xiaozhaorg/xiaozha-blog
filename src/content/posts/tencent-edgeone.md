@@ -14,6 +14,15 @@ coverAlt: "数据中心服务器机架上闪烁的网络指示灯"
 enSlug: "tencent-edgeone"
 ---
 
+> **一句话结论**：EdgeOne 是腾讯云把 CDN、DDoS、WAF 打包的一站式边缘加速，国内节点是它补 Cloudflare 短板的核心卖点，免费额度够个人站起步。**适合谁**：访客主要在国内、又不想自己拼凑防护的个人站长和小站。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 腾讯云 EdgeOne（Web 控制台配置） |
+| 价格 | 有免费额度（流量/请求/DDoS 上限见正文），超出按量计费 |
+| 开源协议 | 商业云服务，非开源 |
+| 部署方式 | NS 或 CNAME 接入，配缓存规则后开免费 HTTPS |
+
 网站挂了 Cloudflare，国内朋友打开还是慢半拍？
 
 Cloudflare 节点全球铺得广，但国内访问这条线一直不太理想。
@@ -87,3 +96,20 @@ EdgeOne 赢在国内节点和访问速度；Cloudflare 赢在全球节点数量�
 
 - 腾讯云 EdgeOne：https://cloud.tencent.com/product/teo
 - 免费额度说明：https://cloud.tencent.com/document/product/1552
+
+## 常见问题
+
+### EdgeOne 免费吗？
+有免费额度，个人博客、小站点基本够用；超出后按量计费。免费版包含的流量、请求数和 DDoS 防护上限见正文，最新口径以腾讯云官网为准。
+
+### EdgeOne 怎么接入？
+腾讯云控制台开通后添加站点，支持 NS 接入和 CNAME 接入两种；配好静态长缓存、HTML 短缓存，再一键开免费 HTTPS 即可。
+
+### EdgeOne 和 Cloudflare 选哪个？
+访客主要在国内选 EdgeOne，国内节点更快；要兼顾海外选 Cloudflare，全球节点和生态更稳。也可以国内走 EdgeOne、海外走 Cloudflare 分流。
+
+## 相关推荐
+
+- [阿里云 ESA 免费 CDN](/article/aliyun-esa-free-cdn/)
+- [Cloudflare 优选 IP：国内加速配置指南](/article/cloudflare-ip-optimization/)
+- [Cloudflare Tunnel 教程：免费内网穿透实战](/article/cloudflare-tunnel-tutorial/)

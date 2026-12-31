@@ -10,6 +10,15 @@ coverAlt: "Close-up of a glowing AI chip and circuit board, symbolizing large-mo
 zhSlug: "deepseek-v4-coding"
 ---
 
+> **Bottom line**: DeepSeek V4 is good enough for coding at roughly a tenth of GPT-5.6 pricing — best for high-volume, low-complexity work; do not judge complex architecture work by one example. **Who it is for**: anyone whose API bill hurts and who wants cheaper everyday coding help.
+
+| Item | Details |
+|---|---|
+| Platform | API service (OpenAI-compatible) |
+| Price | $0.14/1M input, $0.28/1M output |
+| License | Commercial API; terms on the official site |
+| Deployment | Swap base_url and api_key |
+
 Watching your API bill climb while coding with GPT-5.6? Want something cheaper that still pulls its weight?
 
 DeepSeek V4 costs about a tenth as much. Can it actually write code, or is cheap just cheap?
@@ -107,6 +116,26 @@ Know a few things up front so the switch doesn't catch you off guard.
 - Long-context performance is a bit weaker than GPT's
 - Exceptionally strong at Chinese — great for Chinese comments and requirements
 - Pairs well with Cursor / Cline to stretch the cost even further
+
+## FAQ
+
+### How do I wire up the DeepSeek V4 API?
+
+It is OpenAI-compatible: point base_url at https://api.deepseek.com/v1, add your api_key, and existing SDK code mostly runs as-is.
+
+### Is it really a tenth of the price?
+
+Per the table in this post: $0.14/1M input and $0.28/1M output versus $3/$12 for GPT-5.6. At high call volume that gap shows up directly on the bill.
+
+### How are Chinese and long context?
+
+Chinese is strong, including comments and requirements. Long context trails GPT slightly and peak hours may rate-limit, so keep retries for important jobs.
+
+## Related
+
+- [ChatGPT vs Claude vs Gemini 2026 Compared](/en/article/chatgpt-vs-claude-vs-gemini/)
+- [What Is SiliconFlow? AI Infrastructure Explained](/en/article/siliconflow-intro/)
+- [2026 Free AI Coding Assistants Compared](/en/article/free-ai-coding-tools-2026/)
 
 ## Resources
 

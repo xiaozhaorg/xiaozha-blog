@@ -14,6 +14,15 @@ coverAlt: "图片压缩前后对比效果展示"
 enSlug: "cloudflare-image-compressor"
 ---
 
+> **一句话结论**：纯前端图片压缩工具部署到 Cloudflare Pages，图片在浏览器本地处理不上传，零服务器成本。**适合谁**：想做工具站练手、或给博客配一个自用压缩页的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 浏览器（纯前端）+ Cloudflare Pages 托管 |
+| 价格 | 免费（Pages 免费额度内） |
+| 开源协议 | 核心库 browser-image-compression 为 MIT |
+| 部署方式 | GitHub 连接 Pages 或直接上传静态文件 |
+
 图片太大加载慢，压缩一下又怕失真。这是很多人处理图片时的痛点。
 
 今天用 Cloudflare Pages 搭一个在线图片压缩工具，纯前端处理，图片不上传服务器，隐私安全，零成本运行。
@@ -152,3 +161,28 @@ WebP 格式通常比 JPG 小 25-35%，质量几乎无损。
 用 Cloudflare Pages 部署图片压缩工具，零成本、隐私安全、部署简单。做好 SEO 优化后，靠搜索流量就能持续带来用户。
 
 工具站的核心是解决实际问题，先把一个功能做到极致，再考虑扩展。
+
+## 常见问题
+
+### 压缩后的图片会上传到服务器吗？
+
+不会。压缩全程在浏览器里用 JavaScript 完成，图片不离开你的设备，这也是它比在线压缩网站更适合处理私密图片的原因。
+
+### 真的免费吗？需要买服务器吗？
+
+免费。静态页面托管在 Cloudflare Pages 免费额度内，不需要服务器；想要好看的地址再绑一个自己的域名即可。
+
+### 支持哪些格式？能转 WebP 吗？
+
+支持 JPG、PNG、WebP 等常见格式互转，任意格式都能转 WebP，通常比 JPG 小 25-35%，画质几乎无损。
+
+## 资源汇总
+
+- Cloudflare Pages 官方文档：https://developers.cloudflare.com/pages/
+- 压缩核心库：https://github.com/Donaldcwl/browser-image-compression
+
+## 相关推荐
+
+- [roim-picx 免费图床：Cloudflare 自建](/article/roim-picx-cloudflare-image-hosting/)
+- [IT-Tools 开源工具箱：86 个小工具一次装齐](/article/it-tools-dev-toolbox/)
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)

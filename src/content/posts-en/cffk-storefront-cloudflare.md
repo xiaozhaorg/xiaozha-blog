@@ -13,6 +13,15 @@ coverAlt: "Digital goods storefront admin interface with product management and 
 zhSlug: "cffk-storefront-cloudflare"
 ---
 
+> **Bottom line**: CFFK is an open-source digital-goods storefront running on Cloudflare Workers — products, orders, payments, automatic key delivery and an admin panel included, one-click deploy with no server to buy. **Who it's for**: Solo sellers of keys, codes and other digital goods who do not want to maintain a server.
+
+| Item | Details |
+|---|---|
+| Platform | Cloudflare Workers + D1 |
+| Price | Free and open source; runs at zero cost within Cloudflare's free tier |
+| License | Apache-2.0 |
+| Deployment | One-click deploy button in the README; create D1 and set variables |
+
 Want to set up a small shop selling license keys and redemption codes—and get stopped at the first step by server costs?
 
 Buy a VPS, install the environment, configure a database, deploy the app—then handle inventory, orders, payments and delivery. If you're not comfortable with servers, that list alone is enough to make you give up.
@@ -28,6 +37,10 @@ It targets personal shops and lightweight digital-goods sales. Setting up a key-
 Repo: https://github.com/34892002/cffk (Apache-2.0, TypeScript, 199 stars at verification, checked 2026-12-20)
 
 It's the upgraded version of EdgeKey, inheriting the full-stack storefront, edge deployment, and product/key management while rebuilding and extending authentication, order fulfillment, payments, notifications, media, and backend operations.
+
+![CFFK storefront: product list with prices and stock status](/images/cffk-storefront-cloudflare-shot1.webp)
+
+*CFFK storefront UI (source: official repository)*
 
 ## The big draw: deploys to Cloudflare, no server needed
 
@@ -88,6 +101,10 @@ Pick the method that fits what you sell, rather than being stuck with key-based 
 **SEO**: beyond site title and description, product-level Title/Description, dynamic canonical, Open Graph, Twitter Card, and social share images—useful if you plan to run the shop long-term.
 
 **Backend**: frontend and admin rebuilt with shadcn components, unified UI, dark mode, and Simplified Chinese / Traditional Chinese / English. Admin path is customizable, not fixed to the usual URL.
+
+![CFFK admin dashboard: orders, paid amount and order trend panel](/images/cffk-storefront-cloudflare-shot2.webp)
+
+*CFFK admin dashboard (source: official repository)*
 
 ## What to fill in during deployment
 
@@ -155,3 +172,9 @@ Alipay, e-pay, BEpusdt, Stripe, HashPay and PerPay. Supporting an interface does
 ### How do I change the admin path?
 
 Set `ADMIN_PATH` during deployment to an unguessable random string (no `/`). Your admin URL becomes `https://your-workers-domain/${ADMIN_PATH}`. After the first deploy, visit `/setup` to create the admin.
+
+## Related
+
+- [HashPay: Open-Source USDT Payments, No Server](/en/article/hashpay-crypto-payment-gateway/)
+- [Build a Free Blog on Cloudflare Workers](/en/article/cloudflare-workers-blog/)
+- [Free Calculator Tool Site on Cloudflare Pages](/en/article/cloudflare-pages-calculator-tool/)

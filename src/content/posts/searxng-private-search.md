@@ -14,6 +14,16 @@ coverAlt: "SearXNG 把查询分发给多个搜索引擎再合并结果示意图"
 enSlug: "searxng-private-search"
 ---
 
+> **一句话结论**：SearXNG 是自建的元搜索引擎，聚合多家结果、没有账号画像，搜索入口握在自己手里。**适合谁**：不想让搜索记录变成广告画像、有一台小服务器或 NAS 的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Linux 服务器 / NAS，Docker 部署 |
+| 价格 | 免费开源 |
+| 开源协议 | AGPL-3.0 |
+| 部署方式 | 官方 Compose 模板，默认 8080 端口 |
+
+
 你有没有发现，搜过一次「露营帐篷」，接下来几天到处都是帐篷广告？搜索引擎记住的不只是你搜了什么，还有你的账号、设备、位置和点击习惯，慢慢拼出一张画像。换个号称隐私的搜索引擎，本质上还是把记录交给另一家公司保管。
 
 SearXNG 的答案更彻底：搜索入口自己搭。它是一个免费开源的元搜索引擎（metasearch engine），自己不爬全网建索引，而是把你的查询同时发给多个搜索服务和数据库，把返回的结果合并、去重后呈现在一个页面上。项目官方的说法很直接：用户不被追踪，也不被画像。
@@ -68,3 +78,23 @@ docker compose up -d
 - 官网：[searxng.org](https://searxng.org)
 - 仓库：[github.com/searxng/searxng](https://github.com/searxng/searxng)（AGPL-3.0 开源）
 - 文档：[docs.searxng.org](https://docs.searxng.org)（安装、配置、限流器都在这里）
+
+## 常见问题
+
+### SearXNG 免费吗？
+
+免费开源（AGPL-3.0），成本是跑它的那台小服务器。官方 Compose 模板一条命令就能起。
+
+### SearXNG 怎么安装？
+
+用主仓库 `container/` 目录的官方 Compose 模板部署，别照旧教程用已被取代的 searxng-docker 仓库；起来后改 `core-config/settings.yml` 配置引擎。
+
+### SearXNG 有中文搜索吗？
+
+有，默认语言和启用的引擎都在配置文件里自己定，可以把中文搜索引擎加为上游，结果质量取决于上游本身。
+
+## 相关推荐
+
+- [FreshRSS 自托管阅读器：订阅自己管](/article/freshrss-self-hosted-reader/)
+- [Karakeep 自托管书签：AI 自动打标签](/article/karakeep-bookmarks/)
+- [Memos 自托管笔记：碎碎念的时间线](/article/memos-self-hosted-notes/)

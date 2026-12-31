@@ -14,11 +14,25 @@ coverAlt: "数据中心机架中密集的网络线缆与闪烁的指示灯"
 enSlug: "pihole-ad-blocking"
 ---
 
+> **一句话结论**：Pi-hole 在 DNS 层拦广告，改一次路由器 DNS，全网设备（包括电视和 IoT）一起生效。**适合谁**：家里设备多、想一次配好全家受益，又愿意维护一台小服务器的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Linux / 树莓派 / NAS，Docker 部署 |
+| 价格 | 免费开源 |
+| 开源协议 | EUPL |
+| 部署方式 | Docker Compose 起服务，路由器 DNS 指向它 |
+
+
 手机装广告拦截、电脑装浏览器插件、电视盒子没办法装——最后总有几个设备在放广告。更麻烦的是，这些设备后台在往哪发数据，你根本不知道。
 
 **Pi-hole** 换了个思路：不改任何设备，改你整个网络的 DNS。一次配置，路由器底下所有设备——手机、平板、电视、IoT 音箱、扫地机器人——全部生效。
 
 这篇讲清原理、Pi-hole v6 部署，以及那些网上教程还在用 v5 旧架构、容易踩坑的地方。
+
+![Pi-hole v6 管理面板：拦截统计与查询图表](/images/pihole-ad-blocking-shot1.webp)
+
+*Pi-hole v6 管理面板（图源：官方仓库 pi-hole/web）*
 
 ## DNS 拦广告是怎么做到的？
 
@@ -326,3 +340,25 @@ Pi-hole 是自托管里**收益最直接**的一个：装一次，全网设备�
 给新手的建议路径：先 Docker 部署 → 改路由器 DNS → 加中文屏蔽列表 → 用一周，遇到误杀就白名单 → 稳定后加 cloudflared 加密上游 → 最后考虑双机冗余。
 
 配好之后接着看《Tailscale vs Cloudflare Tunnel》决定怎么远程访问，或者《Uptime Kuma 自建监控》把 Pi-hole 自己也监控起来——DNS 挂了可不是小事。
+
+官网：[pi-hole.net](https://pi-hole.net)　仓库：[github.com/pi-hole/pi-hole](https://github.com/pi-hole/pi-hole)
+
+## 常见问题
+
+### Pi-hole 免费吗？
+
+免费开源（EUPL 协议），成本只有跑它的那台小机器。树莓派、旧电脑、NAS 上的 Docker 都行，不用为软件本身付费。
+
+### Pi-hole 怎么安装？
+
+本文用 Docker Compose 部署 Pi-hole v6，起好后把路由器 DNS 指向它的 IP，全网设备自动生效；不想改路由器也可以逐个设备改 DNS。
+
+### Pi-hole 和 AdGuard Home 哪个好？
+
+两者都是 DNS 层拦截。Pi-hole 社区和屏蔽列表生态更成熟，AdGuard Home 自带加密 DNS 上游更省事；本文对比了 v6 的现状，按你更看重生态还是开箱即用来选。
+
+## 相关推荐
+
+- [安卓去广告不 root：肉呆去广告工具](/article/android-ad-cleaner/)
+- [Uptime Kuma：免费自建网站监控](/article/uptime-kuma-monitor/)
+- [Beszel 服务器监控：一个面板看全部](/article/beszel-lightweight-server-monitoring/)

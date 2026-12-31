@@ -133,6 +133,6 @@ Mac 版是预览版，而且没签名，首次打开要手动放行，摄像头�
 
 ## 相关推荐
 
-- [LocalSend：手机电脑互传文件，点一下就到](/article/localsend-file-transfer/)
+- LocalSend：手机电脑互传文件，点一下就到
 - [Oink 键鼠共享：一套键鼠控多台电脑](/article/oink-keyboard-mouse-sharing/)
 - [Syncthing 文件同步：不用网盘自动对齐](/article/syncthing-file-sync/)

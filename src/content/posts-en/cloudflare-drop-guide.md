@@ -10,6 +10,15 @@ coverAlt: "Blue storage array lights in cloud server room"
 zhSlug: "cloudflare-drop-guide"
 ---
 
+> **Bottom line**: Cloudflare Drop cuts static deployment to the bone — no account, drag a folder into the browser, get a public URL in seconds; note an unclaimed deployment only lives for 1 hour, so claim it into your account to keep it. **Who it's for**: developers sharing demos, prototypes, and temporary pages fast.
+
+| Item | Details |
+|---|---|
+| Platform | Drag-and-drop in the browser; static files only (HTML/CSS/JS/images/fonts) |
+| Pricing | Free |
+| License | Cloudflare managed service, not open source |
+| Deployment | Open cloudflare.com/drop, drop a folder or zip; claim to bind a domain |
+
 Want to put a static page online for someone to see — but a server, environment setup, Nginx, SSL, and DNS eat half your day?
 
 On July 8, 2026, Cloudflare launched **Cloudflare Drop**, which cuts all of that down to this: no account, no server, no technical skill. Drag a folder into the browser and get a public URL in seconds.
@@ -50,7 +59,7 @@ First, make sure you have a folder of static assets. The simplest example: a bas
 
 ### Step 2: Drag and drop
 
-- Open the [Cloudflare Drop website](https://drop.cloudflare.com)
+- Open the [Cloudflare Drop website](https://www.cloudflare.com/drop)
 - Drag your website folder right onto the center of the page
 - Wait a few seconds for the upload and deployment
 - Once it's done, you'll get a URL like `https://xxx.drop.cloudflare.dev`
@@ -118,7 +127,7 @@ When filing a bug on an open-source project, deploying a minimal reproduction wi
 
 - Per-file size limits
 - Limited total storage space
-- Unclaimed sites expire (after about 30 days)
+- Unclaimed sites are kept for only about 1 hour — claim yours into your account promptly
 - Traffic limits (plenty for normal use)
 
 ### When it's not a good fit
@@ -163,11 +172,11 @@ Cloudflare Drop is simple in scope, but it hits a very precise need: "I just wan
 
 For developers, it's an excellent tool for showing off demos. For beginners, it's the lowest-barrier way to get started building websites. For teams, it's a great way to share prototypes fast.
 
-If you haven't tried it yet, open [drop.cloudflare.com](https://drop.cloudflare.com) right now, drag an HTML file in, and feel it for yourself — having your own website in seconds is a genuinely great feeling.
+If you haven't tried it yet, open [www.cloudflare.com/drop](https://www.cloudflare.com/drop) right now, drag an HTML file in, and feel it for yourself — having your own website in seconds is a genuinely great feeling.
 
 **Related links:**
 
-- [Cloudflare Drop website](https://drop.cloudflare.com)
+- [Cloudflare Drop website](https://www.cloudflare.com/drop)
 - [Cloudflare Pages documentation](https://developers.cloudflare.com/pages/)
 - [Cloudflare](https://www.cloudflare.com/)
 
@@ -175,6 +184,28 @@ If you haven't tried it yet, open [drop.cloudflare.com](https://drop.cloudflare.
 
 ## Resources
 
-- [Cloudflare Drop website](https://drop.cloudflare.com)
+- [Cloudflare Drop website](https://www.cloudflare.com/drop)
 - [Cloudflare Pages documentation](https://developers.cloudflare.com/pages/)
 - [Cloudflare](https://www.cloudflare.com/)
+
+## FAQ
+
+### Is Cloudflare Drop free? Do I need an account?
+
+Free, and no account needed to deploy — drag in a folder and it's live in seconds. But an unclaimed deployment is a temporary preview that only stays live for 1 hour; click Claim and sign in or sign up within that window to keep it.
+
+### Drop vs Cloudflare Pages — what's the difference?
+
+Drop is fast, temporary, and zero-barrier, made for demos and prototypes; Pages adds Git integration and framework builds for production projects. Use Pages for anything with a backend, SEO needs, or a long life.
+
+### Does it support PHP or Node dynamic sites?
+
+No. Drop only serves static assets (HTML, CSS, JavaScript, images, fonts) — no server scripts or databases. For framework projects, build locally first and drop the output folder.
+
+## Related Articles
+
+- [Build a Free Blog on Cloudflare Workers](/en/article/cloudflare-workers-blog/)
+- [Free Navigation Site with Pages and WebStack](/en/article/cloudflare-navigation-site/)
+- [Free Domains in 2026: A Guide for Developers](/en/article/free-domain-2026/)
+
+**Official site**: [Cloudflare Drop](https://www.cloudflare.com/drop/)

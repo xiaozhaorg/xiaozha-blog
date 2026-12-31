@@ -13,6 +13,15 @@ coverAlt: "Subscription tracker interface with renewal list, calendar and spendi
 zhSlug: "wallos-subscription-tracker"
 ---
 
+> **Bottom line**: Wallos is open-source, self-hosted subscription tracking — log every auto-renewal, get reminded before it charges via email, Telegram, Gotify and more, with multi-currency stats on one screen. **Who it's for**: anyone with a pile of subscriptions who fears surprise renewals and won't hand financial data to a SaaS.
+
+| Item | Details |
+|---|---|
+| Platform | Web + Android app, can connect to your own instance |
+| Price | Free and open source; exchange rates via a free Fixer API key |
+| License | GPL-3.0 |
+| Deployment | Docker (port 8282) or NGINX/Apache + PHP 8.3 + SQLite |
+
 Video memberships, cloud storage, every SaaS you signed up for — money is silently deducted each month and you can't say how much.
 A subscription renewed before you could cancel it.
 A budgeting app doesn't track recurring subscriptions; a spreadsheet is too much trouble to maintain.
@@ -26,6 +35,10 @@ The whole path: **one Docker command → sign up → add subscriptions → confi
 In one line: **a self-hosted subscription tracker that keeps auto-renewals in check, reminds you before they charge, and shows your spending.**
 
 The project is `ellite/Wallos` on GitHub. As of 2026-12-20 it has 9,024 stars, is written in PHP, licensed GPL-3.0, and its latest commit was 2026-12-16. [Repository](https://github.com/ellite/Wallos) · [Live demo](https://demo.wallosapp.com) (username and password both `demo`, resets every 2 hours)
+
+![Wallos subscription list](/images/wallos-subscription-tracker-shot1.webp)
+
+*Wallos subscription list (source: official repo ellite/Wallos)*
 
 ## What it can do
 
@@ -119,3 +132,9 @@ Wallos supports Gotify as a notification channel. Enter your Gotify server addre
 ---
 
 Tired of silent auto-renewals? Self-host Wallos and see every subscription, with reminders you can route to Gotify. Found it useful? Tell me which subscription caught you off guard in the comments.
+
+## Related reading
+
+- [Actual Budget: Keep Your Budget on Your Devices](/en/article/actual-budget-local-first/)
+- [Gotify: Self-Hosted Push Alerts to Your Phone](/en/article/gotify-self-hosted-push/)
+- [22 Self-Hosted Open Source Apps Worth Running](/en/article/self-host-apps/)

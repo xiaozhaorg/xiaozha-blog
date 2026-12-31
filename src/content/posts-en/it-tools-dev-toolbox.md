@@ -13,6 +13,15 @@ coverAlt: "Online developer toolbox interface illustration with category navigat
 zhSlug: "it-tools-dev-toolbox"
 ---
 
+> **Bottom line**: IT-Tools packs 86 everyday utilities into one page that runs entirely in your browser — use the official site or self-host it with one Docker command. **Who it's for**: Developers who keep searching ad-filled tool sites for Base64, hashes and JSON formatting.
+
+| Item | Details |
+|---|---|
+| Platform | Web (runs locally in the browser) |
+| Price | Free and open source |
+| License | GPL-3.0 |
+| Deployment | Use it-tools.tech directly, or one-line Docker |
+
 Need to Base64-encode a string, hash a password, or pretty-print some JSON? What do you do — search "online tool", land on an ad-stuffed site, and close three pop-ups before finding the input box?
 
 Worse, you never remember which domain you used last time. So you search again, get a different pile of unfamiliar sites, and some of them quietly ship your data to their servers. A secret key, an access token — would you paste that in?
@@ -28,6 +37,10 @@ The project is `CorentinTh/it-tools` on GitHub. As of 2026-12-20 it has 41,532 s
 The hosted version is at [it-tools.tech](https://it-tools.tech). Open it and use it — no signup, no login. It's continuously deployed via Vercel, with a clean interface and no ad slots.
 
 The key point: **it's front-end only**. Most tools compute locally in your browser, so the text, passwords, and keys you paste in aren't uploaded to a server. That matters when you're handling sensitive data.
+
+![IT-Tools UI with category sidebar and tool cards](/images/it-tools-dev-toolbox-shot1.webp)
+
+*IT-Tools category navigation and tool list (source: UI screenshot from the official repo banner)*
 
 ## What tools are included
 
@@ -107,3 +120,9 @@ Mainly data control and availability. A self-hosted instance runs on your intern
 ---
 
 Still Googling a tool for every tiny task? Put IT-Tools on your NAS and get 86 utilities in one shot. Found it useful? Let me know which tool you use most in the comments.
+
+## Related
+
+- [NewsNow: All Trending Lists on One Clean Page](/en/article/newsnow-hot-news-aggregator/)
+- [Snow Shot: Local OCR and Pinned Screenshots](/en/article/snow-shot-screenshot-tool/)
+- [Stirling PDF: A Self-Hosted PDF Toolbox](/en/article/stirling-pdf-toolbox/)

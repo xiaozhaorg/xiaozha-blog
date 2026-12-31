@@ -15,6 +15,15 @@ coverAlt: "云端服务器机房的蓝色存储阵列灯光"
 enSlug: "cloudflare-drop-guide"
 ---
 
+> **一句话结论**：Cloudflare Drop 把静态网站部署砍到极致——不用注册账号，把文件夹拖进网页，几秒钟拿到公开网址；注意未认领的部署只保留 1 小时，要长期用须在时限内认领到自己账号。**适合谁**：想快速分享 Demo、原型和临时页面的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 浏览器拖拽部署，静态文件（HTML/CSS/JS/图片/字体） |
+| 价格 | 免费 |
+| 开源协议 | Cloudflare 托管服务，非开源 |
+| 部署方式 | 打开 cloudflare.com/drop 拖入文件夹或 zip，认领后可绑域名 |
+
 想把一个静态页面发出去给人看，还得买服务器、配环境、装 Nginx、申请 SSL、配 DNS——一套下来大半天就没了？
 
 2026 年 7 月 8 日，Cloudflare 上线的 **Cloudflare Drop** 把这套流程砍到了极致：不用注册账号、不用配服务器，把文件夹拖进网页，几秒钟就给你一个能公开访问的网址。
@@ -71,7 +80,7 @@ Cloudflare Drop 是一款零门槛静态网站临时部署工具，用户只需�
 
 ### 第二步：拖拽部署
 
-- 打开 [Cloudflare Drop 官网](https://drop.cloudflare.com)
+- 打开 [Cloudflare Drop 官网](https://www.cloudflare.com/drop)
 - 直接把你的网站文件夹拖到页面中央
 - 等待几秒钟上传和部署
 - 部署完成后，你会得到一个形如 `https://xxx.drop.cloudflare.dev` 的网址
@@ -137,7 +146,7 @@ Cloudflare Drop 是一款零门槛静态网站临时部署工具，用户只需�
 
 - 单文件大小限制
 - 总存储空间有限
-- 未认领的网站有过期时间（约 30 天）
+- 未认领的网站只保留约 1 小时，记得及时认领到自己的账号
 - 流量限制（普通使用足够）
 
 ### 不适合的场景
@@ -187,11 +196,11 @@ Cloudflare Drop 虽然功能简单，但它切中了一个非常精准的需求�
 
 对于开发者来说，它是一个绝佳的 Demo 展示工具；对于初学者来说，它是最低门槛的建站入门；对于团队协作来说，它是快速分享原型的利器。
 
-如果你还没试过，不妨现在就打开 [drop.cloudflare.com](https://drop.cloudflare.com)，拖一个 HTML 文件进去感受一下——几秒钟拥有自己的网站，这种感觉真的很爽。
+如果你还没试过，不妨现在就打开 [www.cloudflare.com/drop](https://www.cloudflare.com/drop)，拖一个 HTML 文件进去感受一下——几秒钟拥有自己的网站，这种感觉真的很爽。
 
 **相关链接：**
 
-- [Cloudflare Drop 官网](https://drop.cloudflare.com)
+- [Cloudflare Drop 官网](https://www.cloudflare.com/drop)
 - [Cloudflare Pages 文档](https://developers.cloudflare.com/pages/)
 - [Cloudflare 官网](https://www.cloudflare.com/)
 
@@ -199,6 +208,28 @@ Cloudflare Drop 虽然功能简单，但它切中了一个非常精准的需求�
 
 ## 资源汇总
 
-- [Cloudflare Drop 官网](https://drop.cloudflare.com)
+- [Cloudflare Drop 官网](https://www.cloudflare.com/drop)
 - [Cloudflare Pages 文档](https://developers.cloudflare.com/pages/)
 - [Cloudflare 官网](https://www.cloudflare.com/)
+
+## 常见问题
+
+### Cloudflare Drop 免费吗？要注册账号吗？
+
+免费，部署时不用注册账号，拖进文件夹几秒就上线。但未认领的部署是临时预览，只保留 1 小时；想长期保留，要在时限内点 Claim 登录或注册 Cloudflare 账号认领。
+
+### Drop 和 Cloudflare Pages 有什么区别？
+
+Drop 是快速、临时、零门槛，适合 Demo 和原型分享；Pages 支持 Git 集成和框架构建，是生产级正式项目。需要后端逻辑、SEO 或长期运营的站用 Pages。
+
+### 支持 PHP、Node 这类动态网站吗？
+
+不支持。Drop 只托管静态资源（HTML、CSS、JavaScript、图片、字体），服务端脚本和数据库跑不了；框架项目先本地构建，把产物文件夹拖进去。
+
+## 相关推荐
+
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)
+- [个人导航站搭建：Pages + WebStack 免费](/article/cloudflare-navigation-site/)
+- [2026年免费域名资源合集｜个人开发者建站必备](/article/free-domain-2026/)
+
+**官网**：[Cloudflare Drop](https://www.cloudflare.com/drop/)

@@ -14,9 +14,22 @@ coverAlt: "Vikunja 把同一批任务以列表、看板、甘特图和表格四�
 enSlug: "vikunja-self-hosted-task-manager"
 ---
 
+> **一句话结论**：Vikunja 是开源自托管任务管理，列表、看板、甘特图、表格四视图共用同一批任务，Todoist 和 Trello 的免费平替，数据在自己服务器。**适合谁**：有台小服务器、不想为待办清单年年续费的个人和小团队。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Web（浏览器访问），任务可经 CalDAV 同步到日历/待办客户端 |
+| 价格 | 自托管免费且不限用户数；官方托管个人版每月 4 欧元 |
+| 开源协议 | AGPLv3 |
+| 部署方式 | Docker 单容器，默认 SQLite，端口 3456 |
+
 待办工具是最容易被订阅绑架的一类软件：免费版限制项目数、提醒要付费、看板视图要付费，等你把工作和生活全塞进去之后，每年续费就成了固定支出。更别说你的全部计划——在做什么、卡在哪、什么时候到期——都躺在别人服务器上。
 
 Vikunja 是个开源（AGPLv3）的自托管待办与项目管理工具，口号很直白：「你真正拥有的任务管理器」。它想同时替代 Todoist 的清单和 Trello 的看板，而且自托管版不限制用户数，官方也明确说自托管会一直免费。
+
+![Vikunja 任务总览界面](/images/vikunja-self-hosted-task-manager-shot1.webp)
+
+*Vikunja 任务总览（图源：官方网站 vikunja.io）*
 
 ## 好用在哪
 
@@ -55,3 +68,23 @@ docker run -p 3456:3456 \
 
 官网：https://vikunja.io
 仓库：https://github.com/go-vikunja/vikunja
+
+## 常见问题
+
+### Vikunja 免费吗？
+
+自托管完全免费，官方明确说自托管会一直免费且不限制用户数。不想运维服务器可以用官方托管版，个人版每月 4 欧元。
+
+### Vikunja 怎么安装？
+
+Docker 一个容器即可，默认 SQLite，映射 3456 端口。注意 `VIKUNJA_SERVICE_PUBLICURL` 要填实际访问地址，挂载目录权限给 UID 1000，正式用套反向代理上 HTTPS。
+
+### 能从 Todoist / Trello 迁移吗？
+
+能。官方提供 Todoist、Trello 和 Microsoft To-Do 的导入器；日常使用还能用 CalDAV 把任务同步到已有日历客户端，不用再装专用 App。
+
+## 相关推荐
+
+- [Memos 自托管笔记：碎碎念的时间线](/article/memos-self-hosted-notes/)
+- [Karakeep 自托管书签：AI 自动打标签](/article/karakeep-bookmarks/)
+- [Actual Budget 记账：预算留在自己设备](/article/actual-budget-local-first/)

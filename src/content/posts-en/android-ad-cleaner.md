@@ -10,6 +10,15 @@ coverAlt: "Android Ad Cleaner interface showing system ad cleanup and tested dev
 zhSlug: "android-ad-cleaner"
 ---
 
+> **Bottom line**: This ad cleaner needs no root, no bootloader unlock, and no flashing — it only flips switches the system and apps already provide, killing hot lists, feed screens, and store promotions on Chinese Android phones, with one-command rollback. **Who it's for**: Chinese Android users sick of system ads who don't want rooting to void their warranty.
+
+| Item | Details |
+|---|---|
+| Platforms | Android phones (phone app needs Android 11+); desktop client for Mac / Windows 10/11 |
+| Price | Free and open source |
+| License | MIT |
+| Deployment | Desktop client over USB, phone APK, or a manual checklist |
+
 You tap the search dropdown and a trending list hits you in the face.
 
 Swipe left to the negative-one screen and it's nothing but news feeds and promotions. The app store homepage has carousels, splash ads, and floating events, none of which you asked for. You go looking for switches and find almost none.
@@ -44,6 +53,10 @@ The README lists five paths. Pick by what you have:
 | Phone app | Don't want a computer at all | Android 11+ and Wi-Fi |
 
 **The desktop client is the easiest**: plug in your phone, it detects the model, OS version, and whether a device script exists, you tick the categories, hit run, and watch a progress bar with live logs. It reminds you to turn off developer mode at the end. Builds for Mac (Apple and Intel silicon) and Windows 10/11.
+
+![Android ad cleaner desktop client selection screen](/images/android-ad-cleaner-shot1.webp)
+
+*The desktop client's "choose what to turn off" step: marketing notifications toggled per channel, while order and delivery notices stay (source: official repo, rddmwmddr/android-ad-cleaner)*
 
 **Phone-only? Install the app.** Android 11+, same v0.4.5 `android-arm64.apk`, confirmation happens in the system popup.
 
@@ -93,3 +106,23 @@ The official disclaimer is equally direct: it only calls public settings, result
 MIT licensed, current version v0.4.5 (2026-11-18). Have a computer? Grab the desktop client. Phone only? Install the APK. Kill the marketing notifications first — the difference is immediate.
 
 Hit an issue? Open an Issue on the repo. Find it useful? A Star tells the author someone's actually using it.
+
+## FAQ
+
+### Does removing these ads need root? Will it affect warranty or updates?
+
+No root, no bootloader unlock, no flashing. It only uses public settings switches from the system and apps and never touches the system partition, so warranty and OTA updates are unaffected.
+
+### Is it free, and how do I install it?
+
+Free and open source (MIT). With a computer, grab the desktop client (Mac/Windows), plug in your phone, tick the categories, and run. Phone-only users install the Android 11+ APK, or follow the manual checklist.
+
+### Can I undo it if something goes wrong?
+
+Yes. Suspended ad packages and disabled marketing channels each have a restore command, in-app switches can be flipped back following the checklist paths, and it snapshots your settings before making changes.
+
+## Related reading
+
+- [Aerial: A Clean Apple TV-Style TV Launcher](/en/article/aerial-tv-clean-launcher/)
+- [Pi-hole: Network-Wide Ad Blocking via DNS](/en/article/pihole-ad-blocking/)
+- [22 Free Apps That Replace Paid Tools](/en/article/free-software-collection/)

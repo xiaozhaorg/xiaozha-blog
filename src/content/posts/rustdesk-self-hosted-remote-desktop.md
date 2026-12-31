@@ -14,9 +14,23 @@ coverAlt: "RustDesk 通过自建中继服务器连接两台电脑进行远程桌
 enSlug: "rustdesk-self-hosted-remote-desktop"
 ---
 
+> **一句话结论**：RustDesk 是免费开源的远程桌面，输入 ID 和一次性密码就能连，中继服务器还能自己搭。**适合谁**：帮家人修电脑、远程连自己机器，不想被商业软件的检测和广告打扰的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Windows / macOS / Linux / Android / iOS |
+| 价格 | 开源版免费，Pro 版付费 |
+| 开源协议 | AGPL-3.0 |
+| 部署方式 | 客户端开箱即用；中继可 Docker 自建 |
+
+
 远程桌面这事，痛点从来不是「能不能连上」，而是连上之前的折腾：TeamViewer 弹商业用途检测，向日葵要登录、要看广告，微软自带的远程桌面又要求专业版系统加一堆网络配置。只是想帮爸妈装个软件、或者在外面连一下家里那台开着的电脑，犯不着先过五关。
 
 RustDesk 是这几年口碑最好的开源平替，用 Rust 写的，客户端和服务端都开源。它最大的好处是开箱即用：两边装上客户端，输入对方的 ID 和一次性密码就能连，不用注册账号。Windows、macOS、Linux 都有桌面版，手机上也能装客户端去控制电脑。
+
+![RustDesk 连接管理器界面](/images/rustdesk-self-hosted-remote-desktop-shot1.webp)
+
+*RustDesk 连接管理器（图源：官方仓库 rustdesk/rustdesk）*
 
 ## 日常好用在哪
 
@@ -48,3 +62,23 @@ sudo docker compose up -d
 
 官网：https://rustdesk.com
 仓库：https://github.com/rustdesk/rustdesk
+
+## 常见问题
+
+### RustDesk 免费吗？
+
+开源版免费，个人和家庭用功能足够。设备管理、地址簿同步、权限分组这些团队功能在付费 Pro 版里。
+
+### RustDesk 怎么安装？
+
+两边装上客户端，输入对方 ID 和一次性密码即可连接，不用注册账号。macOS 记得先给录屏和辅助功能权限。
+
+### RustDesk 是向日葵、TeamViewer 的平替吗？
+
+是，而且没有商业用途检测和广告。代价是开源版没有账号体系和网页控制台，管几十台设备要么上 Pro，要么每台单独配。
+
+## 相关推荐
+
+- LocalSend：手机电脑互传文件，点一下就到
+- [NectarLink：手机通知文件都进电脑](/article/nectarlink-phone-pc-link/)
+- [Syncthing 文件同步：不用网盘自动对齐](/article/syncthing-file-sync/)

@@ -16,9 +16,22 @@ coverAlt: "ArcMD 本地 Markdown 编辑器界面示意图"
 enSlug: "arcmd-native-markdown-editor"
 ---
 
+> **一句话结论**：ArcMD 是纯 Go 加 MyGo 写的本地 Markdown 编辑器，不套 Electron 和 WebView，主打长文档打字不卡，还把性能测试口径一并公开。**适合谁**：写几万字长文、受够 Electron 编辑器迟滞的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | macOS 13+ / Windows / Linux（README 支持列表含 Android） |
+| 价格 | 免费开源 |
+| 开源协议 | MIT |
+| 部署方式 | Releases 安装包，或 Homebrew `brew install --cask ciao1019/tap/arcmd` |
+
 文档写到几万字，光标开始慢半拍。你打完一个字，眼睛已经移到下一行，屏幕才补上。这种时候挺磨人的，尤其正顺着思路往下写。
 
 ArcMD 是想治这个的。它是纯 Go 加 MyGo 写的本地 Markdown 编辑器，没有 Electron，也没有 WebView，界面取了 Arc 那套竖向侧栏和多彩 Space。官网在 [arcmd.wl.do](https://arcmd.wl.do/)，仓库在 [GitHub](https://github.com/Ciao1019/ArcMD)。到 2026-12-24 查是 2,130 个星、151 个 fork、59 个未关闭的 Issue，版本 0.9.5，2026-11-09 才建库，MIT 许可。HelloGitHub 上标的 4.4k 是旧快照。
+
+![ArcMD 编辑器写作界面](/images/arcmd-native-markdown-editor-shot1.webp)
+
+*ArcMD 写作界面：竖向侧栏加多彩 Space，正文排版与代码块同屏（图源：官方仓库 Ciao1019/ArcMD）*
 
 ## 它把「怎么测的」也一并贴了出来
 
@@ -59,3 +72,23 @@ brew install ciao1019/tap/arcmd-cli
 ```
 
 项目在 [github.com/Ciao1019/ArcMD](https://github.com/Ciao1019/ArcMD)，官网 [arcmd.wl.do](https://arcmd.wl.do/)，命令行文档在 [arcmd.wl.do/cli](https://arcmd.wl.do/cli/)，安装包去 [Releases](https://github.com/Ciao1019/ArcMD/releases)。上面这些数字核对于 2026-12-24。
+
+## 常见问题
+
+### ArcMD 免费吗？
+
+免费开源，MIT 许可。macOS、Windows、Linux 安装包都在 GitHub Releases，macOS 桌面版要求 13 或更高版本。
+
+### ArcMD 怎么安装？
+
+macOS 用 Homebrew：`brew install --cask ciao1019/tap/arcmd`，会同时链接 `arcmd` 命令行工具；其他系统去 Releases 挑对应安装包。只要独立 CLI 的话，macOS 13+ 和 Linux 可单独装 `arcmd-cli`。
+
+### ArcMD 能替代 Obsidian 吗？
+
+定位不同：ArcMD 是本地 Markdown 编辑器，文件就是独立 .md，知识卡片也存在空间目录下，带 Obsidian 风格的 CLI 语法；但它版本还早（0.9.5），插件生态远不如 Obsidian。冲着长文不卡可以试，别急着把全部笔记一次性搬进去。
+
+## 相关推荐
+
+- [Inkstone 自托管笔记：不用服务器](/article/inkstone-markdown-notebook/)
+- [Memos 自托管笔记：碎碎念的时间线](/article/memos-self-hosted-notes/)
+- [Zed 编辑器体验：Rust 写的到底多快](/article/zed-vs-vscode/)

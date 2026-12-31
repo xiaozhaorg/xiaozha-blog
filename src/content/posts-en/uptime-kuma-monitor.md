@@ -10,6 +10,15 @@ coverAlt: "Clean office desk with laptop and work notes"
 zhSlug: "uptime-kuma-monitor"
 ---
 
+> **Bottom line**: Uptime Kuma is free, open-source, self-hosted monitoring — one Docker command, unlimited monitors, 20-second checks, 90+ alert channels, public status pages and SSL expiry tracking. **Who it's for**: individuals and small teams with a server/NAS replacing UptimeRobot's free tier.
+
+| Item | Details |
+|---|---|
+| Platform | Linux server / NAS (Docker, web dashboard) |
+| Price | Free, unlimited monitors |
+| License | MIT |
+| Setup | One Docker Compose command, port 3001 by default |
+
 You deploy a blog, a NAS, or an API — and then it goes down at 3 a.m. without you noticing. Downtime is invisible until a user complains, and by then it has already cost you trust. The classic fix, UptimeRobot, is fine — until you hit its free-tier ceiling: limited monitor count, limited check intervals, and no SSL expiry tracking.
 
 **Uptime Kuma** is the self-hosted answer. It is a beautiful, open-source monitoring tool with 60k+ GitHub stars, a real-time status dashboard, and 90+ notification channels. You run it on your own server, so there are no monitor limits, no paid tiers, and no third-party account between you and your data.
@@ -17,6 +26,10 @@ You deploy a blog, a NAS, or an API — and then it goes down at 3 a.m. without 
 This complete tutorial covers Docker deployment, every important monitor type, notification setup (Telegram, Discord, Slack, email, webhooks, Ntfy), public status pages, SSL certificate monitoring, exposing it safely through Cloudflare Tunnel, backup and migration, and a final comparison against UptimeRobot, StatusCake, and other tools.
 
 ---
+
+![Uptime Kuma dashboard with monitor status and response charts](/images/uptime-kuma-monitor-shot1.webp)
+
+*Uptime Kuma dashboard (source: official GitHub repo)*
 
 ## What Is Uptime Kuma and Why Self-Host It?
 
@@ -207,6 +220,10 @@ No subscriptions, no push gateways, no cost.
 
 ---
 
+![Uptime Kuma public status page](/images/uptime-kuma-monitor-shot2.webp)
+
+*Uptime Kuma public status page example (source: official GitHub repo)*
+
 ## How Do You Make a Public Status Page?
 
 One of Uptime Kuma's best features is a **public status page** — a real-time, always-on dashboard you can share with users or clients.
@@ -391,3 +408,24 @@ Your next step is simple: `docker compose up -d`, add your blog, your API, and y
 
 - [@BotFather](https://t.me/BotFather)
 - [Ntfy](https://ntfy.sh)
+
+## FAQ
+
+### Is Uptime Kuma free?
+Completely — MIT open source, unlimited monitors, 20-second minimum intervals, and SSL expiry checks plus status pages included. That's the core reason to replace UptimeRobot's free tier.
+
+### How do I install Uptime Kuma?
+One Docker Compose command, port 3001 by default. Create the admin account on first visit and keep the password safe — losing it basically means resetting the data.
+
+### How do alerts work?
+90+ notification channels including Telegram, Discord, email, webhooks and Ntfy; the UI is multilingual.
+
+## Related
+
+- [Beszel: Lightweight Monitoring for Small Servers](/en/article/beszel-lightweight-server-monitoring/)
+- [Ubuntu Server Setup: 10 First Steps](/en/article/ubuntu-server-setup/)
+- [Cloudflare Tunnel Tutorial](/en/article/cloudflare-tunnel-tutorial/)
+
+## Official links
+
+- GitHub repo: https://github.com/louislam/uptime-kuma

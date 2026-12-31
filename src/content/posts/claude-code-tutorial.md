@@ -15,6 +15,15 @@ coverAlt: "开发者双手放在笔记本键盘上编写代码的特写"
 enSlug: "claude-code-tutorial"
 ---
 
+> **一句话结论**：Claude Code 是终端原生的 AI 编程代理，能自己读代码、改文件、跑测试；国内不用魔法也能用，靠 CC Switch 或国产模型 API 接入。**适合谁**：习惯命令行、要做跨文件重构或接手陌生项目的开发者。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 终端 CLI，Windows / macOS / Linux（需 Node.js 18+） |
+| 价格 | 官方订阅 Pro $20/月起；接国产模型 API 按用量付费 |
+| 开源协议 | 非开源（Anthropic 官方产品） |
+| 部署方式 | npm 全局安装，国内走镜像源，模型用 CC Switch 等方案切换 |
+
 听说 Claude Code 编程很强，兴冲冲想去试——结果卡在第一步：要海外账号、要订阅、还要魔法上网。国内就想用个 AI 编程工具，怎么这么难？
 
 这篇专为国内开发者写：除了常规安装使用，重点讲怎么用 CC Switch、阿里云百炼、QuickRouter 这些方案，不用魔法、不用海外账号，也能把 Claude Code 跑起来。
@@ -232,6 +241,10 @@ export ANTHROPIC_MODEL="deepseek-chat"
 
 > 💡 CLAUDE.md 是新手最容易忽略的文件。第一天就写好它，能省掉后续无数麻烦——AI 会自动遵守你设定的规则，不再需要每次提醒。
 
+![Claude Code 在终端里审计测试覆盖率的界面](/images/claude-code-tutorial-shot1.webp)
+
+*Claude Code 终端界面：描述目标后它自己拆任务、读文件、跑命令（图源：官方仓库 anthropics/claude-code 的 demo）*
+
 ## 六、实战能干什么？5 个场景
 
 ### 场景 1：接手新项目快速理解
@@ -352,3 +365,25 @@ Claude Code 不是 IDE 的替代品，而是 IDE 的补充。它的真正价值�
 🌟 本文涉及的 CC Switch 项目地址：<https://github.com/farion1231/cc-switch> —— 完全开源免费，给作者点个 Star 支持一下国产开源。
 
 下一篇我会写《Cline 实战：开源免费版 Claude Code》—— 重点讲本地化部署和数据不出境方案，敬请关注。
+
+## 常见问题
+
+### Claude Code 免费吗？国内能用吗？
+
+官方订阅 Pro $20/月起，但工具本身可以接 DeepSeek、Qwen 等国产模型 API 按用量付费，国内不用魔法、不用海外账号。用 CC Switch 图形化切换供应商是最省事的方案。
+
+### 怎么安装？
+
+先装 Node.js 18+，再用国内镜像源执行 `npm install -g @anthropic-ai/claude-code --registry=https://registry.npmmirror.com`，`claude --version` 能输出版本号就装好了。Windows 建议同时装 Git for Windows。
+
+### 和 Cursor、Cline 比选哪个？
+
+追求极致效率、习惯终端选 Claude Code；喜欢图形界面选 Cursor；预算敏感、要求数据不出境选开源的 Cline。成本上 Cline 本体免费，只付模型 API 费用。
+
+## 相关推荐
+
+- [Cline 教程：开源免费的 AI 编程代理](/article/cline-tutorial/)
+- [Codex CLI 教程：安装登录跑通（2026）](/article/codex-cli-getting-started/)
+- [Cursor 评测：AI IDE 能取代 VS Code 吗](/article/cursor-vs-vscode/)
+
+**官网/仓库**：[anthropics/claude-code](https://github.com/anthropics/claude-code)

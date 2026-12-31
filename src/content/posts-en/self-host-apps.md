@@ -10,6 +10,16 @@ coverAlt: "Laptop with data charts on office desk"
 zhSlug: "self-host-apps"
 ---
 
+> **Bottom line**: 22 self-hostable open-source apps across nine categories — notes, storage, media, passwords, monitoring — mature replacements that bring your data and subscription money back. **Who it's for**: anyone tired of stacking subscriptions who can spare an hour or two a month on maintenance.
+
+| Item | Details |
+|---|---|
+| Coverage | 22 apps across nine categories: notes, storage, media, passwords, automation, monitoring and more |
+| Price | Software is free and open source; cost is a small host or VPS |
+| License | Varies by project — see each official site |
+| Deployment | Nearly all run under Docker Compose |
+
+
 Somewhere between your streaming bill, your cloud storage subscription, your password manager, your note-taking app, and your team chat tool, a pile of monthly payments quietly adds up to more than your electricity bill. **Self-hosting is the counter-move**: run the same class of software on hardware you own, under a license that never expires, with data that never leaves your control.
 
 This guide collects **20 open-source applications that are genuinely worth self-hosting** in 2026. They're organized by category — notes, cloud storage, media, passwords, automation, monitoring, file sync, collaboration, and bookmarks — and every single one can be deployed in minutes with Docker on any Linux box, a Raspberry Pi, or a cheap VPS.
@@ -209,6 +219,10 @@ The tl;dr is a Docker Compose stack with `ghcr.io/immich-app/immich-server` plus
 PhotoPrism vs Immich: PhotoPrism is better for managing and curating an existing library; Immich is better for ongoing automatic backup from phones.
 
 ---
+
+![Immich photo timeline with automatic backup](/images/self-host-apps-shot1.webp)
+
+*Immich from this list (source: official immich-app/immich repository)*
 
 ## 4. Password Managers (Replaces 1Password, LastPass)
 
@@ -522,3 +536,9 @@ Most apps here run fine on 2 cores and 8 GB of RAM. Lightweight ones like Navidr
 Website addresses verified 2026-12-11. Features and pricing change, so check each project's current docs before deploying.
 
 For the deployment mechanics, our [Docker Compose tutorial](/en/article/docker-compose-tutorial/) covers everything from installation to production best practices. If you're new to remote servers, start with the [Ubuntu server setup guide](/en/article/ubuntu-server-setup/). Happy self-hosting! 🐳
+
+## Related reading
+
+- [Self-Hosted Backup Guide: The 3-2-1 Rule](/en/article/selfhost-backup-strategy/)
+- [Docker Compose Tutorial: Container Orchestration in 5 Min](/en/article/docker-compose-tutorial/)
+- [Immich Self-Hosted Photos: Google Photos Alternative](/en/article/immich-photo-backup/)

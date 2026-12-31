@@ -10,6 +10,15 @@ coverAlt: "Clean office desk with laptop and work notes"
 zhSlug: "jellyfin-media-server"
 ---
 
+> **Bottom line**: Jellyfin is a fully free, open-source media server — no account, no feature walls, free hardware transcoding and clients on every platform. The most solid Plex/Emby alternative. **Who it's for**: Anyone building a home media library without paying for Plex Pass.
+
+| Item | Details |
+|---|---|
+| Platform | Docker server; Web / iOS / Android / Android TV / desktop clients |
+| Price | Completely free, no paywall |
+| License | GPL-2.0 |
+| Deployment | Docker Compose, default port 8096 |
+
 If you have ever tried to watch a movie on your own server through Plex, you have probably hit the paywall: free tier limits on mobile apps, hardware transcoding behind a Plex Pass subscription, and a growing list of features locked behind paid plans. **Jellyfin** is the open-source, fully free answer to that.
 
 Jellyfin is a self-hosted media server that streams your movies, TV shows, music, and photos to any device — web browser, phone, tablet, smart TV. There is no premium tier, no feature gating, no telemetry. You install it, point it at your media, and it just works.
@@ -32,6 +41,10 @@ In short, Jellyfin does for media what Plex does — but:
 Jellyfin works with: movies (`.mkv`, `.mp4`, `.avi`, etc.), TV shows (with season/episode organization), music (`.flac`, `.mp3`, etc., with ID3 tag reading), photos, audiobooks, and live TV (with an IPTV or tuner source).
 
 ---
+
+![Jellyfin home screen with movie, music and TV libraries](/images/jellyfin-media-server-shot1.webp)
+
+*Jellyfin home and media libraries (source: jellyfin.org)*
 
 ## Why Jellyfin Instead of Plex?
 
@@ -449,3 +462,25 @@ Jellyfin is the best free, open-source media server in 2026. In this guide you l
 10. **Apply tips** for naming, NFOs, and subtitles.
 
 The next step is to copy some media onto your server, scan the library, and start watching. If you found this guide useful, you might also enjoy our tutorials on [Immich self-hosted photo backup](/en/article/immich-photo-backup/)) and [Ubuntu Server initial setup](/en/article/ubuntu-server-setup/)). Happy streaming! 🎬
+
+## FAQ
+
+### Is Jellyfin free?
+
+Yes — fully free and open source (GPL-2.0). Hardware transcoding and all clients are free, and no account is required. That's the biggest difference from Plex and Emby.
+
+### How do I install Jellyfin?
+
+One Docker Compose command starts the server; open port 8096 and follow the setup wizard: admin account, libraries, metadata language. Put the year in movie folder names and use S01E01 for episodes for the best scraping results.
+
+### Does Jellyfin support Chinese?
+
+Yes. Set metadata language to Chinese and country to China in the wizard so scrapers prefer Chinese titles and summaries; the UI itself is localized too.
+
+Official site: [jellyfin.org](https://jellyfin.org/) · Repo: [github.com/jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
+
+## Related
+
+- [Immich Self-Hosted Photos: Google Photos Alternative](/en/article/immich-photo-backup/)
+- [Cloudflare Tunnel: Expose Your NAS, No Public IP](/en/article/cloudflare-tunnel/)
+- [Docker Compose Tutorial: Container Orchestration in 5 Min](/en/article/docker-compose-tutorial/)
