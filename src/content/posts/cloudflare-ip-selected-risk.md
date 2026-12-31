@@ -13,6 +13,15 @@ coverAlt: "网络节点与延迟曲线示意图，一条优选线路从通畅变
 enSlug: "cloudflare-ip-selected-risk"
 ---
 
+> **一句话结论**：优选 IP 确实会失效——它借的是当前线路上表现好的 Anycast 节点，路由和 IP 池一变就劣化；但慢和 502 不全是它的锅，先分层定位再决定换不换。**适合谁**：访客以国内为主、源站在境外、用优选 IP 给站点加速的站长。
+
+| 项目 | 说明 |
+|---|---|
+| 适用场景 | 访客以中国大陆为主、源站在境外、没条件用国内 CDN 的站点 |
+| 价格 | 优选 IP 本身不花钱，成本在测速和维护；Cloudflare 套餐以官网为准 |
+| 失效原因 | 路由调整、节点被 QoS/干扰、IP 池增删回收，线路质量持续漂移 |
+| 维护方式 | 定时测速 + API 自动改 DNS，或 DNS 分线路解析，或改用 Cloudflare Tunnel |
+
 配好优选 IP 的那天，延迟从两三百毫秒掉到几十毫秒，页面秒开。然后你把它忘在脑后。
 
 几周或几个月后，网站突然又慢了，甚至直接 502。你开始怀疑：是不是 IP 被封了？是不是该换一批？还是要重新测速？
@@ -83,10 +92,24 @@ enSlug: "cloudflare-ip-selected-risk"
 
 优选 IP 是一份会过期的加速券，不是永久资产。配好之后真正要做的，是知道它什么时候失效、怎么快速确认是不是它的问题，以及有没有更省心的替代方案。这三件事想清楚了，掉速那天你就不会手忙脚乱。
 
----
+## 常见问题
 
-**延伸阅读**
+### 优选 IP 多久会失效一次？
 
-- [Cloudflare 国内加速实战：优选 IP 配置指南](./cloudflare-ip-optimization/)
-- [Cloudflare Tunnel 慢怎么解决](./cloudflare-tunnel-slow/)
-- [Cloudflare Tunnel 是什么](./cloudflare-tunnel/)
+没有固定周期，快则几周、慢则几个月，取决于运营商路由和 Cloudflare 地址池怎么变。它不是被谁封掉，而是线路质量在漂移，所以重点不是猜日期，是能快速确认是不是它的问题。
+
+### 网站 502 了，是不是优选 IP 被封了？
+
+先别下这个结论，502 通常是源站没响应。先在服务器本机 curl 一下应用端口，本机都不通就是应用或容器的问题，换多少 IP 都没用；源站正常再往边缘和 IP 层查。
+
+### 有没有不用维护优选 IP 的替代方案？
+
+有两条：DNS 按线路智能解析，让不同地区各走各的节点；或者改用 Cloudflare Tunnel，不暴露源站 IP 也不用挑地址，代价是速度上限受 Tunnel 制约。追求极致速度才值得继续维护优选 IP。
+
+**官网/仓库**：[Cloudflare 开发者文档](https://developers.cloudflare.com/)（DNS、Tunnel 等官方说明以这里为准）
+
+## 相关推荐
+
+- [Cloudflare 优选 IP：国内加速配置指南](/article/cloudflare-ip-optimization/)
+- [Cloudflare Tunnel 慢怎么办？定位瓶颈](/article/cloudflare-tunnel-slow/)
+- [Cloudflare Tunnel：NAS 内网穿透到公网](/article/cloudflare-tunnel/)

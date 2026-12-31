@@ -14,13 +14,28 @@ coverAlt: "LocalSend transferring files between phone and computer"
 zhSlug: "localsend-file-transfer"
 ---
 
+> **In one line**: a free, open-source way to send files between phone and computer on the same Wi-Fi — tap the device name and it goes, no account, no cloud, no compression. **Who it's for**: anyone moving photos and videos between phone and computer, especially in mixed Apple/Android households.
+
+| Item | Details |
+|---|---|
+| Platforms | Windows / macOS / Linux / Android / iOS |
+| Price | Free and open source |
+| License | Apache-2.0 |
+| Install | App store or package manager on each platform; no server needed |
+
 You shoot a video on your phone and want it on your computer for editing. Send it through a chat app and it gets compressed. Plug in a cable, if you can find the cable. Upload it to a cloud drive and you wait twice, once up and once down.
 
 LocalSend fixes exactly this. It is an open-source, cross-platform file transfer app, positioned by its makers as an open-source alternative to AirDrop. Put your phone and computer on the same Wi-Fi, open the app on both, tap the other device's name, and the file is on its way.
 
+![LocalSend desktop interface with nearby devices](/images/localsend-file-transfer-shot1.webp)
+*LocalSend on desktop. Source: official website*
+
 ## Why it is good
 
 **Every platform.** Windows, macOS, Linux, Android and iOS all have clients. iPhone to a Windows laptop, Android to a Mac — no tool-switching. The more mixed your devices, the more it saves you.
+
+![LocalSend mobile interface](/images/localsend-file-transfer-shot2.webp)
+*LocalSend on mobile. Source: official website*
 
 **No account, no cloud.** There is no sign-up and no server. Files stay inside your local network, sent over HTTPS with a certificate generated on each device on the fly. For ID photos or contract scans, you do not have to wonder whose server they passed through.
 
@@ -52,6 +67,17 @@ One more caveat: office and campus networks often enable client isolation, so de
 
 If you only send the occasional photo and everything you own is Apple, AirDrop is already enough.
 
+## FAQ
+
+### Is LocalSend free? How do I install it?
+Yes, fully free and open source (Apache-2.0). Install it from your platform's app store or package manager — Winget on Windows, Play Store or F-Droid on Android. It has no built-in auto-update, so store installs age better.
+
+### Can it transfer over different networks?
+No, it only works on the same local network — that is the price of no cloud and no account. For sending over distance or long-term storage, a cloud drive is still the tool; the two complement each other.
+
+### Why can't my devices see each other?
+Check the firewall first: allow LocalSend through on first launch, opening port 53317 (TCP and UDP). Office and campus networks with client isolation also hide devices from each other — try a different network.
+
 ## Get it
 
 - Website: [localsend.org](https://localsend.org)
@@ -59,3 +85,9 @@ If you only send the occasional photo and everything you own is Apple, AirDrop i
 - Download: search LocalSend in your platform's app store, or grab an installer from the Releases page
 
 I wrote about [NectarLink](/en/article/nectarlink-phone-pc-link) before, which syncs notifications, verification codes and clipboard in one heavier package. If all you want is to move files quietly, LocalSend is the lighter tool. Installing both is fine; pick per situation.
+
+## Related
+
+- [Syncthing: Sync Folders Without a Cloud Drive](/en/article/syncthing-file-sync/)
+- [NectarLink: Phone Notifications and Files on Your PC](/en/article/nectarlink-phone-pc-link/)
+- [OpenList: Unify 45 Cloud Drives in One Page](/en/article/openlist-multi-drive-hub/)

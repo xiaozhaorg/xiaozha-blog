@@ -13,6 +13,15 @@ coverAlt: "iOS self-hosted push illustration with server alerts arriving in the 
 zhSlug: "bark-ios-self-hosted-push"
 ---
 
+> **Bottom line**: Bark is the iOS half of self-hosted push — install the app, grab a key, run your own bark-server, and one request from any script lands an alert in your iPhone's notification shade. **Who it's for**: iPhone users who want server/script alerts without handing messages to a third-party push service.
+
+| Item | Details |
+| --- | --- |
+| Platform | iOS app + self-hosted server |
+| Price | Free (you pay for your own server if self-hosting) |
+| License | MIT |
+| Deployment | App from the App Store; server via Docker / Docker Compose / binary, or use the official server |
+
 The last post was about Gotify, and half the comments were probably iPhone users who realized — the official client is Android-only.
 The script sends the alert, Android lights up, and the iPhone stays silent.
 You want something iOS can use, without handing your messages to a third party?
@@ -49,6 +58,10 @@ https://api.day.app/YOUR_KEY/test%20message
 ```
 
 The `YOUR_KEY` segment is the device key — effectively this phone's push address. Copy it somewhere safe.
+
+![Bark app home screen showing the test URL with the device key](/images/bark-ios-self-hosted-push-shot1.webp)
+
+*Image source: official Finb/Bark repository*
 
 The default server is `api.day.app`. It works out of the box, but messages pass through the author's server. To keep everything in your own hands, self-host below.
 
@@ -181,3 +194,9 @@ Bark is iOS-only. On Android, use Gotify from the previous post, or a third-part
 ---
 
 Your iPhone can finally receive its own server alerts. Add Bark for the iOS end, pair it with Gotify, and push a notification from any script with one request. Found it useful? Tell me what push setup you use in the comments.
+
+## Related reading
+
+- [Gotify: Self-Hosted Push Alerts to Your Phone](/en/article/gotify-self-hosted-push/)
+- [Uptime Kuma: Free Self-Hosted Monitoring](/en/article/uptime-kuma-monitor/)
+- [n8n Self-Hosted Automation: Open-Source Zapier](/en/article/n8n-workflow-automation/)

@@ -13,6 +13,15 @@ coverAlt: "iOS 自建消息推送示意图，展示服务器告警推送到 iPho
 enSlug: "bark-ios-self-hosted-push"
 ---
 
+> **一句话结论**：Bark 是 iOS 专用的自建推送方案，装 App 拿 key、自己搭 bark-server，脚本里一条请求就能把告警推到 iPhone 通知栏。**适合谁**：用 iPhone、想收服务器/脚本告警，又不想把消息交给第三方推送服务的人。
+
+| 项目 | 说明 |
+| --- | --- |
+| 平台 | iOS（App）+ 自建服务端 |
+| 价格 | 免费（自建服务器成本自付） |
+| 开源协议 | MIT |
+| 部署方式 | App Store 装 App；服务端 Docker / Docker Compose / 二进制，也可用官方服务器 |
+
 上一篇写了 Gotify，评论区估计有一半人是 iPhone 用户，看完发现——官方客户端只有 Android。
 脚本告警发出来了，安卓那边弹得欢，iPhone 安安静静。
 想找个 iOS 能用的，又不想把消息交给第三方服务器？
@@ -49,6 +58,10 @@ https://api.day.app/你的key/测试内容
 ```
 
 中间那串 `你的key` 就是设备 key，相当于这台手机的推送地址。先复制存好。
+
+![Bark App 首页显示的测试 URL，中间是设备 key](/images/bark-ios-self-hosted-push-shot1.webp)
+
+*图源：官方仓库 Finb/Bark*
 
 官方默认服务器是 `api.day.app`，直接用它能推送，但消息经过作者的服务器。要完全自己掌握，就往下自建。
 
@@ -182,3 +195,9 @@ Bark 是 iOS 专用。Android 用上一篇的 Gotify，或者用 Bark 的第三�
 ---
 
 iPhone 终于能收到自己的服务器告警了。用 Bark 补上 iOS 这一端，和 Gotify 组双端，脚本一条请求直达通知栏。觉得有用点个赞，评论区说说你还在用哪些推送方案。
+
+## 相关推荐
+
+- [Gotify 自托管推送：服务器告警直达手机](/article/gotify-self-hosted-push/)
+- [Uptime Kuma：免费自建网站监控](/article/uptime-kuma-monitor/)
+- [n8n 自托管自动化：Zapier 开源平替](/article/n8n-workflow-automation/)

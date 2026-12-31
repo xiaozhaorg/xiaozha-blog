@@ -13,6 +13,14 @@ coverAlt: "Multi-cloud-drive hub interface illustration with unified file list a
 zhSlug: "openlist-multi-drive-hub"
 ---
 
+> **One-line verdict**: OpenList is the community fork of AList that aggregates 45 cloud drives and storage services into one page for browsing, previewing, and downloading — free and open source. **Who it's for**: anyone juggling multiple drive memberships or a home NAS who wants a single file entry point.
+
+| Item | Details |
+|---|---|
+| Platform | Self-hosted service; Docker / Linux one-line script (amd64/arm64) / manual binary |
+| Price | Free and open source |
+| License | AGPL-3.0 |
+| Deployment | Self-host via Docker or the install script, default port 5244 |
 Aliyun Drive, Baidu Netdisk, OneDrive, Quark — sound familiar? You've paid for several memberships, yet your files are still scattered everywhere. To find one show, you first have to remember which drive you put it on, then open each app and dig around.
 
 There was a popular fix for this: AList, which aggregated all your drives into one page. But in 2025 the original project went through a trust crisis — code ownership and commercialization direction left people uneasy, and many started looking for an alternative.
@@ -106,3 +114,9 @@ The project uses each platform's official SDKs/APIs and only performs redirects 
 ---
 
 Still hopping between drives to find a file? Put OpenList in front of 45 storage services and get one unified entry point. Found it useful? Tell me which drive you'd connect first in the comments.
+
+## Related reading
+
+- [Syncthing: Sync Folders Without a Cloud Drive](/en/article/syncthing-file-sync/)
+- [LocalSend: Send Files Between Phone and PC in One Tap](/en/article/localsend-file-transfer/)
+- [Paperless-ngx: Scan It In, Search It Later](/en/article/paperless-ngx-documents/)

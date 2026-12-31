@@ -10,6 +10,15 @@ coverAlt: "A network path split into local service, tunnel, edge and client segm
 zhSlug: "cloudflare-tunnel-slow"
 ---
 
+> **Bottom line**: Don't randomly tweak config when Tunnel is slow — measure TTFB segment by segment with curl to find whether the bottleneck is local, the tunnel, the edge, or the client; in China, suspect QUIC first. **Who it's for**: anyone already publishing home services through Cloudflare Tunnel but hitting slow loads or stuttering video.
+
+| Item | Details |
+|---|---|
+| Platform | cloudflared runs on Windows / macOS / Linux / Docker |
+| Price | Available on Cloudflare's free plan (large-scale media delivery is restricted by the terms) |
+| License | cloudflared is Apache-2.0; the Tunnel service itself — see the official site |
+| Setup | Run cloudflared locally; it dials out, so no public IP or port forwarding needed |
+
 "The tunnel is connected. Why is it so much slower than going direct?"
 
 That's the most common complaint once Cloudflare Tunnel is up and running. It shows up in different flavours: pages take seconds to open, the homepage is fine but video stutters, small uploads work but big ones die halfway, it's fast at home but slow outside, fast on your phone but slow on the TV box.
@@ -18,7 +27,10 @@ Different symptoms, different causes. Copying someone's `--protocol` flag or swi
 
 ## Step 1: break "slow" into pieces
 
-Every request crosses four segments: **client → Cloudflare edge → tunnel → your local service**. Any one of them being slow feels like "Cloudflare Tunnel is slow."
+Every request crosses four segments: **client → Cloudflare edge → tunnel → your local service**. Any one of them being slow feels like
+
+![Cloudflare Tunnel request path](/images/cloudflare-tunnel-slow-shot1.webp)
+*How a request travels through the Cloudflare edge and tunnel to your local service. Source: official docs* "Cloudflare Tunnel is slow."
 
 Measure two numbers instead of guessing:
 
@@ -116,14 +128,28 @@ Work down this list in order:
 6. Change device, network and DNS to isolate the client
 7. Still slow? Consider Tailscale
 
+## FAQ
+
+### Is Cloudflare Tunnel free?
+
+Yes, it works on the free plan and is plenty for publishing personal web services. But the free plan's terms restrict large-scale media delivery, so don't use it as a public CDN for something like Jellyfin.
+
+### Tunnel is slow in China — what should I change first?
+
+Add `protocol: http2` to your cloudflared config to force TCP 443, ruling out carriers that handle QUIC (UDP 443) poorly. Restart, then compare TTFB with curl to see if it dropped.
+
+### Tunnel or Tailscale?
+
+Tunnel is a publishing tool: it exposes a web service to anyone. Tailscale is a connectivity tool: your own devices join the home network. For reaching all your home services remotely, prefer Tailscale.
+
 ## The bottom line
 
 "Cloudflare Tunnel slow" isn't one problem — it's four problems with the same symptom. Locate the segment first, then match the fix. That beats copying someone else's config every time.
 
----
+## Related posts
 
-**Further reading**
+- [Cloudflare Tunnel explained](/en/article/cloudflare-tunnel/) — install, create a tunnel, basic config
+- [Tailscale vs Cloudflare Tunnel](/en/article/tailscale-vs-cloudflare-tunnel/) — publishing vs connecting
+- [Cloudflare IP optimization](/en/article/cloudflare-ip-optimization/) — another angle on edge routing
 
-- [Cloudflare Tunnel: free reverse proxy explained](./cloudflare-tunnel/) — install, create a tunnel, basic config
-- [Tailscale vs Cloudflare Tunnel](./tailscale-vs-cloudflare-tunnel/) — publishing vs connecting
-- [Cloudflare IP optimization](./cloudflare-ip-optimization/) — another angle on edge routing
+**Official docs**: [Cloudflare Tunnel documentation](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/)

@@ -14,9 +14,21 @@ coverAlt: "Karakeep self-hosted bookmarks with AI auto-tagging"
 zhSlug: "karakeep-bookmarks"
 ---
 
+> **In one line**: an open-source, self-hosted bookmark and read-it-later app where AI tags and summarizes what you save, and full-text search covers page content, PDFs and even OCR'd image text. **Who it's for**: compulsive savers, former Pocket/Omnivore users, and self-hosters with a NAS or server already running.
+
+| Item | Details |
+|---|---|
+| Platforms | Web / Chrome, Firefox, Safari extensions / iOS / Android |
+| Price | Self-hosting is free; hosted Karakeep Cloud pricing on the website; online AI APIs are pay-per-use |
+| License | AGPL-3.0 |
+| Deploy | Docker Compose (port 3000 by default); full setup includes Meilisearch and headless Chrome |
+
 Your browser bookmarks have grown into the hundreds, folders inside folders. Then you need that article from last month, remember roughly what it was about, cannot recall the title for the life of you, dig for ten minutes, give up, and go back to a search engine hoping for luck.
 
 The problem is not saving things. It is that nobody organizes them afterwards. Karakeep (formerly Hoarder, renamed in 2025) exists for exactly this: an open-source, self-hosted bookmark and read-it-later app where you just throw things in and it does the organizing.
+
+![Karakeep dashboard with saved links, tags and lists](/images/karakeep-bookmarks-shot1.webp)
+*The Karakeep dashboard. Source: official repository*
 
 ## Throw it in, it sorts itself out
 
@@ -49,8 +61,25 @@ If running a server sounds like too much, there is an official hosted option, Ka
 
 If your whole collection is a few dozen links, the browser's built-in bookmarks plus search are plenty; do not maintain a server for that. And if you want deep notes with backlinks, this does not replace a real note-taking app — Karakeep handles "save it and find it again", not "write it".
 
+## FAQ
+
+### Is Karakeep free?
+The self-hosted version is free and open source (AGPL-3.0); your cost is the server. AI tagging through an online API like OpenAI is pay-per-use and grows with your collection, while a local Ollama model costs electricity and GPU instead.
+
+### Can I use it without AI?
+Yes, AI is optional. Without it Karakeep still works as a bookmark and read-it-later app with full-text search, lists and archiving — you just lose the automatic tagging and summaries, which are its biggest convenience.
+
+### Can I migrate from Pocket or browser bookmarks?
+Yes, there are built-in importers for Pocket, Omnivore and browser bookmarks, so your old collection carries over. Try a small batch first before importing everything.
+
 ## Get it
 
 - Website: [karakeep.com](https://karakeep.com), with a live demo to poke around first
 - Repository: [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) (AGPL-3.0)
 - Docs: [docs.karakeep.com](https://docs.karakeep.com), including the Docker setup steps
+
+## Related
+
+- [FreshRSS: Self-Host Your RSS Reader](/en/article/freshrss-self-hosted-reader/)
+- [Memos: A Self-Hosted Timeline for Quick Notes](/en/article/memos-self-hosted-notes/)
+- [Inkstone: Self-Hosted Markdown Notes on Cloudflare](/en/article/inkstone-markdown-notebook/)

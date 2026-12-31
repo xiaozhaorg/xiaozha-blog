@@ -16,6 +16,15 @@ coverAlt: "NectarLink 手机与电脑互联工具示意图"
 enSlug: "nectarlink-phone-pc-link"
 ---
 
+> **一句话结论**：NectarLink 把手机通知、短信、文件传输和剪贴板同步合并成一个应用，电脑手机本地直连、端到端加密，不用注册账号，也不用再装 Phone Link、KDE Connect、LocalSend 三套。**适合谁**：安卓手机 + 电脑天天一起用、受够了验证码抄来抄去和文件倒手的人。
+
+| 项目 | 说明 |
+|---|---|
+| 平台 | Android 8.0+；Windows 10 2004+/11、Linux（Ubuntu 24.04+ 等）、macOS 14.4+（预览版） |
+| 价格 | 免费开源，不用注册账号 |
+| 开源协议 | 应用 GPL-3.0-or-later，核心库 MPL-2.0 |
+| 部署方式 | 两端各装一个应用，扫码或比对 6 位码配对，本地网络/USB/Tailscale 直连 |
+
 手机弹了验证码，你正盯着电脑改东西。摸起手机、解锁、看一眼，再一个字一个字输进电脑。
 
 同事把文件发在手机上，想存到电脑，得开 LocalSend 或者微信文件传输助手。
@@ -35,6 +44,10 @@ NectarLink 是作者 Bee 自己被这三件事烦出来的：Phone Link 看通�
 | Phone Link：看通知、读短信 | 通知和短信落在电脑上，能直接回 |
 | KDE Connect：复制粘贴跨设备 | 一端复制，另一端粘贴 |
 | LocalSend：传文件 | 文件、文件夹双向传，断线续传 |
+
+![NectarLink 电脑端主页：手机通知和正在播放的音乐](/images/nectarlink-phone-pc-link-shot1.webp)
+
+*NectarLink 电脑端主页，手机通知直接落在电脑上。图源：官方仓库*
 
 ## 验证码和消息，在电脑上就能处理
 
@@ -61,6 +74,10 @@ NectarLink 是作者 Bee 自己被这三件事烦出来的：Phone Link 看通�
 反过来也能用手机控制电脑：触控板、空鼠标、键盘、语音输入、演示遥控，还有一组 Stream Deck 风格的按钮格（媒体、快捷键、应用、OBS 命令）。锁屏、睡眠、唤醒都能从手机发。
 
 摄像头和声音也接了：手机当电脑的摄像头，Zoom、Teams、Meet、OBS 里都能选；用手机拍照或扫文档，图片直接落到电脑剪贴板；手机还能当电脑的扬声器和麦克风（麦克风要配 VB-CABLE 这类虚拟声卡）。
+
+![NectarLink 应用页：两个手机应用各开一个电脑窗口](/images/nectarlink-phone-pc-link-shot2.webp)
+
+*手机应用各自开一个窗口，有自己的任务栏图标。图源：官方仓库*
 
 ## 装上就能用吗？先把系统版本对一遍
 
@@ -99,3 +116,23 @@ Mac 版是预览版，而且没签名，首次打开要手动放行，摄像头�
 - 社区：[Discord](https://nectarlink.org/discord)
 
 数据核对于 2026-12-22，来自官方 README 与 GitHub 仓库。
+
+## 常见问题
+
+### NectarLink 免费吗？需要注册账号吗？
+
+免费且开源，不用注册账号。两端装好后扫码配对，连接默认走本机网络、USB 线或 Tailscale，QUIC + TLS 1.3 加密，不经过服务器。
+
+### 支持 iPhone 吗？有中文吗？
+
+目前手机端只有 Android（8.0 及以上），iPhone 用不了。界面支持简体中文，官方也有中文 README，照着装没什么障碍。
+
+### 和 KDE Connect、LocalSend 比，值得换吗？
+
+它的卖点是通知、短信、剪贴板、文件一个应用全包，还能和 LocalSend 设备互通。代价是项目还很新、Mac 版是未签名的预览版；现在三套用得顺的话，可以先观望。
+
+## 相关推荐
+
+- [LocalSend：手机电脑互传文件，点一下就到](/article/localsend-file-transfer/)
+- [Oink 键鼠共享：一套键鼠控多台电脑](/article/oink-keyboard-mouse-sharing/)
+- [Syncthing 文件同步：不用网盘自动对齐](/article/syncthing-file-sync/)

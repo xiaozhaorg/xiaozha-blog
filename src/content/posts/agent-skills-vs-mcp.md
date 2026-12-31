@@ -13,6 +13,15 @@ coverAlt: "实习生、电脑与岗位手册的示意图，分别对应 MCP 和 
 enSlug: "agent-skills-vs-mcp"
 ---
 
+> **一句话结论**：MCP 管 AI 能不能碰到工具和数据，Agent Skills 管碰到了之后按什么规矩干——一个是接口，一个是岗位手册，多数时候要配合用而不是二选一。**适合谁**：给 Claude Code 等 AI 编程工具装了 MCP、却发现它还是不按团队规矩办事的人。
+
+| 项目 | 说明 |
+|---|---|
+| MCP 是什么 | 工具调用协议，把 Git、数据库、浏览器等外部能力接给 AI |
+| Agent Skill 是什么 | 一个文件夹，核心是 SKILL.md 操作说明，命中任务才加载全文 |
+| 价格 | 两者都是开放标准/格式，本身免费；具体 MCP 服务和 AI 客户端以各自官网为准 |
+| 怎么装 | MCP 在客户端里配服务地址或命令；Skill 把文件夹放进 Skill 目录 |
+
 有个读者问我：我给 Claude Code 装了 Git 的 MCP，为什么它还是不按我们团队的格式写提交信息？
 
 这个问题一下戳中了大多数人刚接触这两个东西时的困惑——MCP 和 Skill 好像都是"让 AI 变强"的，装了 MCP，AI 不就该什么都会了吗？
@@ -32,6 +41,10 @@ enSlug: "agent-skills-vs-mcp"
 一个解决"能不能碰到"，一个解决"碰到了之后怎么干"。
 
 开头那个问题就有答案了：Git MCP 给了 AI 读 diff 的能力，但"提交信息怎么写"是规矩，得写进 Skill。你给实习生配了电脑，不等于他自动知道你们公司的文档规范。
+
+![MCP 架构示意图：AI 应用经 MCP 协议连接数据源与工具](/images/agent-skills-vs-mcp-shot1.webp)
+
+*MCP 在 AI 应用和外部工具之间做标准化连接。图源：MCP 官网*
 
 ## 两者到底差在哪
 
@@ -103,10 +116,24 @@ MCP 给 AI 工具，Skill 给 AI 规矩。工具决定它"够不够得着"，规
 
 下次再纠结该配哪个，就问自己一句：我这个实习生，是缺一台能上网的电脑，还是缺一本写着"我们这儿活儿怎么干"的手册？多数时候答案会自己冒出来。
 
----
+## 常见问题
 
-**延伸阅读**
+### 只装 MCP、不写 Skill 行不行？
 
-- [Agent Skills 从写到用](./agent-skills/)——Skill 的字段和三层加载怎么设计
-- [从零做出你的第一个 Skill](./build-your-own-skill/)——用 git 提交信息当例子，走一遍完整流程
-- [MCP 生态大盘点](./mcp-ecosystem/)——主流客户端支持情况和值得装的服务器
+一次性操作行，比如查一次数据库、截个图，工具接上就能干。但只要涉及固定规矩——提交信息格式、周报口径、排查流程——没有 Skill，AI 每次都得你重新交代，还容易跑偏。
+
+### Skill 和 MCP 哪个先学？
+
+先想清楚你缺什么：AI 碰不到你的数据和工具，先补 MCP；碰得到但不按规矩办，先写 Skill。从最烦的那件重复活开始，别一次上太多。
+
+### 装 MCP 和 Skill 有安全风险吗？
+
+有，两者都是实打实的授权。MCP 只给需要的目录和只读账号，别一把授权整个磁盘；Skill 里能放脚本，装之前把内容读一遍再用。
+
+**官网/仓库**：[MCP 官网](https://modelcontextprotocol.io/) ／ [Agent Skills 官网](https://agentskills.io/)
+
+## 相关推荐
+
+- [Agent Skills 教程：让 AI 按规矩办事](/article/agent-skills/)
+- [Skill 教程：从零做你的第一个 Skill](/article/build-your-own-skill/)
+- [MCP 生态盘点 2026：AI 编程工具外挂全解析](/article/mcp-ecosystem/)

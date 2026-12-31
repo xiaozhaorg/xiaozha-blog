@@ -13,6 +13,18 @@ coverAlt: "A terminal window running the codex command, showing a local AI codin
 zhSlug: "codex-cli-getting-started"
 ---
 
+> **Bottom line**: All four Codex CLI install methods give you the same `codex` command — pick one, sign in one of two ways, ask one question to confirm, and you're running. **Who it's for**: anyone who wants an AI coding agent in the terminal and already has a ChatGPT plan or an OpenAI API key.
+
+| Item | Details |
+|---|---|
+| Platform | macOS / Linux / Windows |
+| Price | Free software; model usage draws on your ChatGPT plan or pay-as-you-go API billing |
+| License | Apache-2.0 |
+| Setup | Local terminal install (standalone installer / npm / Homebrew) |
+
+![Codex CLI terminal interface](/images/codex-cli-getting-started-shot1.webp)
+*Codex CLI editing code in the terminal. Source: official repository*
+
 Want to use Codex in your terminal but got stuck at step one? The official site shows four install tabs (macOS/Linux, Windows, npm, Homebrew) — which one is yours? And at sign-in, should you pick "Sign in with ChatGPT" or an API key?
 
 This walkthrough follows OpenAI's current official Quickstart. Three steps: **install → sign in → run it**. Everything happens in your own terminal, no server needed. Each step tells you what it does, which OS it is for, and when you actually need it.
@@ -183,3 +195,9 @@ With a paid ChatGPT account, sign in with ChatGPT — quota is bundled into the 
 Install commands, sign-in methods, and slash commands were compiled from the official repository README and docs, checked on 2026-12-13. Official pages change; trust what they show when you run it.
 
 Stuck on a step? Check the troubleshooting table above first. If this helped, share it with someone just getting started with Codex. Any errors not covered here — leave a comment and I will add them to the table.
+
+## Related posts
+
+- [Claude Code tutorial](/en/article/claude-code-tutorial/) — another terminal AI coding agent
+- [Cline tutorial](/en/article/cline-tutorial/) — AI coding inside VS Code
+- [Using Codex in VS Code](/en/article/vscode-codex-integration/) — if you'd rather skip the terminal

@@ -10,6 +10,15 @@ coverAlt: "Two devices linked in a virtual network, with a wall between them and
 zhSlug: "tailscale-connected-cant-reach-lan"
 ---
 
+> **Bottom line**: A green Tailscale light only means devices with the client can reach each other; reaching a NAS or printer without the client takes a subnet router on an always-on machine at home. **Who it's for**: anyone who connects to Tailscale away from home but still can't ping devices on their home LAN.
+
+| Item | Details |
+| --- | --- |
+| Platform | Windows / macOS / Linux / iOS / Android, and more |
+| Price | Free Personal plan; paid plans on the official site |
+| License | Client BSD-3-Clause; coordination server is closed source |
+| Deployment | Official client plus an account; subnet routing needs one always-on device at home |
+
 "Tailscale says connected. Why can't I reach my NAS at home?"
 
 The machine is listed as online, the light is green. You type `192.168.1.100`, wait, and it times out.
@@ -173,3 +182,23 @@ Keep the order. Rule out cheap problems like exit nodes and wrong addresses befo
 - [Tailscale docs: Can't connect to local area network](https://tailscale.com/docs/reference/troubleshooting/connectivity/connect-lan-failure)
 - [Tailscale docs: Can't connect to other tailnet devices](https://tailscale.com/docs/reference/troubleshooting/connectivity/connect-device-failure)
 - Related: [Tailscale vs Cloudflare Tunnel: which remote access should you choose?](/en/article/tailscale-vs-cloudflare-tunnel/)
+
+## FAQ
+
+### How do I set up a subnet router?
+
+Pick an always-on Linux machine at home with Tailscale installed, enable IP forwarding, then advertise the subnet with `tailscale set --advertise-routes=192.168.1.0/24`. Finally approve the route in the admin console under Machines — all three steps are required.
+
+### Is Tailscale free?
+
+Personal use has a free plan, and features like subnet routing work on it. Teams and advanced permissions are paid; check the official pricing page for current limits and prices.
+
+### Does every device need the Tailscale client?
+
+Devices that can run the client should — reaching them by their `100.x` address is the simplest path. A NAS, printer, or camera that can't run it doesn't need to; the subnet router carries traffic to them.
+
+## Related reading
+
+- [Tailscale vs Cloudflare Tunnel: Which to Choose](/en/article/tailscale-vs-cloudflare-tunnel/)
+- [Cloudflare Tunnel: Expose Your NAS, No Public IP](/en/article/cloudflare-tunnel/)
+- [RustDesk: Free Remote Desktop You Can Self-Host](/en/article/rustdesk-self-hosted-remote-desktop/)

@@ -16,6 +16,15 @@ coverAlt: "Aerial 国产电视干净桌面示意图"
 enSlug: "aerial-tv-clean-launcher"
 ---
 
+> **一句话结论**：Aerial 给国产安卓电视换上 Apple TV 式干净桌面，常用 App 摆底栏、手机扫码排图标，但去不掉固件的开机广告。**适合谁**：受够厂商桌面推荐流、愿意折腾 ADB 的小米/TCL/索尼等安卓电视用户。
+
+| 项目 | 说明 |
+| --- | --- |
+| 平台 | Android TV 5.0+（4.0–4.4 用 Aerial Lite 测试版） |
+| 价格 | 免费 |
+| 开源协议 | MIT |
+| 部署方式 | ADB 安装 APK（一行命令 / Agent / 手动），也可 U 盘装 APK 后再配守护 |
+
 你有没有被自家电视气过。
 
 开机先陪它播十几秒广告。好不容易进去了，满屏推荐、会员、购物入口，想找自己装的 App 得翻半天。更憋屈的是，花几千块买的电视，连按个主页键都得回它那套桌面。
@@ -26,7 +35,15 @@ Aerial 就是治后面这个毛病的：给国产安卓电视换一套桌面，�
 
 常用 App 排在最底下一条玻璃板上，往下拉才是全部应用。小米藏起来的「应用中心」「米家」也都在，不用再满设置里刨。
 
+![Aerial 首页：常用 App 排在底部玻璃板上](/images/aerial-tv-clean-launcher-shot1.webp)
+
+*图源：官方仓库 pengchujin/aerial-tv*
+
 最戳我的是能在手机上排图标。拿遥控器在电视上挪图标，按得人烦躁；扫一下电视上的二维码，手机里出现一模一样的格子，拖一拖、改个名、换个图标，完事。
+
+![往下滚动后的 Aerial 应用网格](/images/aerial-tv-clean-launcher-shot2.webp)
+
+*图源：官方仓库 pengchujin/aerial-tv*
 
 还有个挺贴心的小设定：开机直接进 HDMI。接的是 Apple TV 还是 Switch，图标都能换。家里拿电视当大屏显示器用的，这个实在。至于那 114 段 Apple TV 航拍屏保，4K、杜比视界都支持，好看是好看，我猜你看两天就不留意了。
 
@@ -81,3 +98,23 @@ README 里居然教人把一段话发给能在电脑上跑命令的 AI，让它�
 - 分品牌开 ADB：[adb-by-brand.md](https://github.com/pengchujin/aerial-tv/blob/main/docs/devices/adb-by-brand.md)
 - Agent 安装说明：[aerial.qust.me/agent.md](https://aerial.qust.me/agent.md)
 - 还原：[install.sh restore](https://github.com/pengchujin/aerial-tv#还原)
+
+## 常见问题
+
+### Aerial 能去掉开机广告吗？
+
+不能。开机广告是电视固件播的，Aerial 只接管进系统之后的那一屏桌面。冲着去广告装它会失望，它解决的是桌面满屏推荐、找不到自己 App 的问题。
+
+### Aerial 免费吗？怎么安装？
+
+免费开源，MIT 协议。安装要先给电视开 ADB 调试，再用一行命令、让能跑命令的 AI Agent 代装，或手动 `adb install` APK；只用 U 盘装 APK 还不够，主页键和待机守护要另外配。
+
+### 哪些电视能装？装坏了能还原吗？
+
+小米、TCL、索尼等安卓电视大多可以，动手前先对官方机型支持表；LG webOS、三星 Tizen 和不带安卓兼容的鸿蒙智慧屏装不了。原桌面和账号都还在，可按官方还原命令退回，不用 root。
+
+## 相关推荐
+
+- [安卓去广告不 root：肉呆去广告工具](/article/android-ad-cleaner/)
+- [Jellyfin 影音库指南：Plex 免费平替](/article/jellyfin-media-server/)
+- [22个免费软件平替付费工具合集](/article/free-software-collection/)

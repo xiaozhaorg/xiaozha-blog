@@ -10,6 +10,14 @@ coverAlt: "Blinking network indicator lights on a data center server rack"
 zhSlug: "cloudflare-ip-optimization"
 ---
 
+> **One-line verdict**: Cloudflare optimized IPs means speed-testing locally to find the lowest-latency Cloudflare node IPs, then pointing your domain at them via DNS (grey cloud) so visitors in mainland China get fast access site-wide. **Who it's for**: site owners whose Cloudflare-fronted site loads slowly from China.
+
+| Item | Details |
+|---|---|
+| Platform | Speed-test tool for Windows / macOS / Linux; DNS on Cloudflare or DNSPod |
+| Price | Free (open-source tool, free DNS tiers suffice) |
+| License | GPL-3.0 (the CloudflareSpeedTest tool) |
+| Deployment | Local speed test to pick IPs + DNS A records with the orange proxy off; optional carrier split-routing and auto-update script |
 Using Cloudflare but pages still take seconds to open in mainland China? High latency, packet loss, random timeouts?
 
 The problem isn't your server — it's that Cloudflare assigned your visitors a far-away node by default.
@@ -259,3 +267,9 @@ This approach has been proven in practice and is the best practice for website a
 - [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) - speed test tool
 - [DNSPod split-horizon resolution](https://docs.dnspod.cn/api/) - API documentation
 - [Cloudflare SSL/TLS settings](https://developers.cloudflare.com/ssl/) - official documentation
+
+## Related reading
+
+- [Do Cloudflare Fast IPs Expire? Auto-Switching](/en/article/cloudflare-ip-selected-risk/)
+- [Cloudflare Tunnel Slow? Find the Bottleneck](/en/article/cloudflare-tunnel-slow/)
+- [Tencent EdgeOne: Free CDN, Cloudflare Alternative](/en/article/tencent-edgeone/)

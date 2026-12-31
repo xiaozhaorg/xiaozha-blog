@@ -16,6 +16,15 @@ coverAlt: "NectarLink Android and PC connection diagram"
 zhSlug: "nectarlink-phone-pc-link"
 ---
 
+> **In one line**: NectarLink merges phone notifications, texts, file transfer and clipboard sync into one app — PC and phone connect directly, end-to-end encrypted, no account, and no need for Phone Link, KDE Connect and LocalSend as three separate installs. **Who it's for**: Android + PC users who are tired of copying verification codes by hand and shuttling files between devices.
+
+| Item | Details |
+|---|---|
+| Platforms | Android 8.0+; Windows 10 2004+/11, Linux (Ubuntu 24.04+ etc.), macOS 14.4+ (preview) |
+| Price | Free and open source; no account needed |
+| License | Apps GPL-3.0-or-later, core library MPL-2.0 |
+| Setup | Install on both devices, pair by QR code or 6-digit code; direct connection over LAN, USB or Tailscale |
+
 A verification code lands on your phone while you're mid-edit on the PC. You pick up the phone, unlock it, read the code, then type it in by hand.
 
 A colleague sends a file to your phone. To get it onto the computer, you open LocalSend or a chat app as a detour.
@@ -35,6 +44,10 @@ The repo was started in October 2026. At the time of checking (2026-12-22) it ha
 | Phone Link: notifications, texts | Notifications and texts land on the PC; reply there |
 | KDE Connect: clipboard sync | Copy on one device, paste on the other |
 | LocalSend: file transfer | Files and folders both ways, with resume |
+
+![NectarLink desktop home: phone notifications and now-playing music](/images/nectarlink-phone-pc-link-shot1.webp)
+
+*The NectarLink desktop home, with phone notifications landing on the PC. Source: official repository*
 
 ## Codes and messages, handled on the PC
 
@@ -61,6 +74,10 @@ If you only want to type, the PC keyboard can input into the phone without mirro
 The other direction works too: touchpad, air mouse, keyboard, voice typing and a presentation remote from the phone, plus a Stream Deck-style Deck of buttons for media, shortcuts, apps and OBS commands. Lock, sleep and wake the PC from the phone.
 
 The camera and audio options are broader than expected. The phone works as a webcam in Zoom, Teams, Meet, OBS and the Camera app. Continuity Camera takes a photo or scans a document with the phone and drops it on the PC clipboard. The phone can be the PC's speaker, or its microphone through a virtual audio cable such as VB-CABLE.
+
+![NectarLink Apps page: two phone apps in their own PC windows](/images/nectarlink-phone-pc-link-shot2.webp)
+
+*Phone apps each get their own window and taskbar icon. Source: official repository*
 
 ## Before installing, check the OS version
 
@@ -99,3 +116,23 @@ If your current three-app setup is working, the choice comes down to whether you
 - Community: [Discord](https://nectarlink.org/discord)
 
 Checked on 2026-12-22, from the official README and GitHub repository.
+
+## FAQ
+
+### Is NectarLink free? Do I need an account?
+
+It's free and open source, with no account to create. Install on both devices and pair by QR code; connections run over your local network, a USB cable or Tailscale, encrypted with QUIC + TLS 1.3, with no server in between.
+
+### Does it support iPhone? Is there a Chinese UI?
+
+The phone side is Android-only for now (8.0 and up), so iPhone users are out of luck. The interface includes Simplified Chinese, and there's an official Chinese README.
+
+### Is it worth switching from KDE Connect and LocalSend?
+
+The pitch is notifications, texts, clipboard and files in one app, and it can still talk to LocalSend devices. The trade-off is that the project is young and the Mac build is an unsigned preview; if your current trio works fine, waiting is reasonable.
+
+## Related reading
+
+- [LocalSend: Send Files Between Phone and PC in One Tap](/en/article/localsend-file-transfer/)
+- [Oink: One Keyboard and Mouse for Several PCs](/en/article/oink-keyboard-mouse-sharing/)
+- [Syncthing: Sync Folders Without a Cloud Drive](/en/article/syncthing-file-sync/)

@@ -13,6 +13,15 @@ coverAlt: "两台设备已连成虚拟网络，但中间隔着一堵墙，墙后
 enSlug: "tailscale-connected-cant-reach-lan"
 ---
 
+> **一句话结论**：Tailscale 绿灯只代表装了客户端的设备互通，访问没装客户端的 NAS、打印机，要靠一台常开设备做子网路由带路。**适合谁**：在外连上了 Tailscale、却 ping 不通家里局域网设备的人。
+
+| 项目 | 说明 |
+| --- | --- |
+| 平台 | Windows / macOS / Linux / iOS / Android 等 |
+| 价格 | 个人版免费，付费套餐见官网 |
+| 开源协议 | 客户端 BSD-3-Clause，协调服务器闭源 |
+| 部署方式 | 装官方客户端登录账号；子网路由需家里一台常开设备 |
+
 "Tailscale 明明显示已连接，怎么还是进不去家里的 NAS？"
 
 节点列表里那台机器亮着绿灯，状态是在线。你兴冲冲打开 `192.168.1.100`，转了半天，超时。
@@ -176,3 +185,23 @@ tailscale ping 100.x.y.z
 - [Tailscale 官方：Can't connect to local area network](https://tailscale.com/docs/reference/troubleshooting/connectivity/connect-lan-failure)
 - [Tailscale 官方：Can't connect to other tailnet devices](https://tailscale.com/docs/reference/troubleshooting/connectivity/connect-device-failure)
 - 相关阅读：[Tailscale vs Cloudflare Tunnel：自托管远程访问该选哪个？](/article/tailscale-vs-cloudflare-tunnel/)
+
+## 常见问题
+
+### 子网路由怎么装？
+
+在家里挑一台常开的 Linux 设备装好 Tailscale，先开 IP 转发，再用 `tailscale set --advertise-routes=192.168.1.0/24` 声明网段。最后去管理后台 Machines 页面勾选批准这条路由，三步缺一不可。
+
+### Tailscale 免费吗？
+
+个人使用有免费套餐，子网路由这类功能个人版就能用。团队和高级权限是付费套餐，具体额度和价格见官网定价页。
+
+### 每台设备都要装 Tailscale 吗？
+
+能装客户端的设备直接装、用 `100.x` 地址互访最省事。装不了的 NAS、打印机、摄像头不用装，靠子网路由那台设备替它们带路即可。
+
+## 相关推荐
+
+- [Cloudflare Tunnel vs Tailscale](/article/tailscale-vs-cloudflare-tunnel/)
+- [Cloudflare Tunnel：NAS 内网穿透到公网](/article/cloudflare-tunnel/)
+- [RustDesk 免费远程桌面：可自建服务器](/article/rustdesk-self-hosted-remote-desktop/)

@@ -13,6 +13,15 @@ coverAlt: "热点新闻聚合站界面示意图，多个平台热榜汇集到一
 enSlug: "newsnow-hot-news-aggregator"
 ---
 
+> **一句话结论**：开源热榜聚合页，微博、知乎、B站等多个平台热点聚在一个干净界面，Cloudflare Pages 免费就能自建。**适合谁**：想一页刷完今天热榜、又不想把浏览习惯交给别人的人；项目处于向 NewsNext 过渡期，介意长期维护的先看文末说明。
+
+| 项目 | 说明 |
+|---|---|
+| 平台 | Web（自部署） |
+| 价格 | 开源免费；Cloudflare Pages / Vercel 免费额度可跑 |
+| 开源协议 | MIT |
+| 部署方式 | Fork 仓库导入 Cloudflare Pages 或 Vercel，或 Docker 自建 |
+
 微博热搜、知乎热榜、B站热门、豆瓣、GitHub Trending……想看看今天都在聊什么，得挨个开 App、挨个点开。
 开完一圈，正事没干，广告倒看了十几条。
 想找个干净的页面一次刷完，还不想把浏览习惯交给别人？
@@ -37,6 +46,9 @@ enSlug: "newsnow-hot-news-aggregator"
 - ✅ **支持 MCP**：可以作为 MCP 服务接进 AI 工具
 
 对只想"一页看完今天热榜"的人，它解决的就是"入口干净、一次刷完"这一件事。
+
+![NewsNow 界面，多个平台热榜卡片并排展示](/images/newsnow-hot-news-aggregator-shot1.webp)
+*NewsNow 热榜界面。图源：官方仓库*
 
 ## 怎么部署
 
@@ -147,6 +159,12 @@ RSS 订阅的是你主动关注的内容源，NewsNow 聚合的是各平台"大�
 ### 现在还值得自建吗？
 
 能用，但要接受它处于交接期：当前版本功能完整、可正常部署，只是新一代 NewsNext 在路上、官方暂停接收贡献。介意长期维护的话，可以先关注新版本再决定投入。
+
+## 相关推荐
+
+- [FreshRSS 自托管阅读器：订阅自己管](/article/freshrss-self-hosted-reader/)
+- [Karakeep 自托管书签：AI 自动打标签](/article/karakeep-bookmarks/)
+- [Inkstone 自托管笔记：不用服务器](/article/inkstone-markdown-notebook/)
 
 ---
 

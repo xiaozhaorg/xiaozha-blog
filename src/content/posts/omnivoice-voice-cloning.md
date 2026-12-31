@@ -13,6 +13,14 @@ coverAlt: "音频波形与语音合成界面，展示声音克隆与多语言配
 enSlug: "omnivoice-voice-cloning"
 ---
 
+> **一句话结论**：OmniVoice 是开源声音克隆 TTS，一段参考录音零样本复刻音色，还能说 600 多种语言，Apache 2.0 可商用。**适合谁**：做多语言视频配音、想用自己声音批量合成内容的人。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | Python 项目，支持 NVIDIA / Apple Silicon / Intel Arc 显卡，也可走 CPU；另有 Colab 和在线 Demo |
+| 价格 | 免费开源 |
+| 开源协议 | Apache 2.0 |
+| 部署方式 | `pip install omnivoice` 本地部署，或浏览器里跑 Colab |
 做多语言视频最烦的就是配音。
 
 请人配，一句中文一句英文，成本蹭蹭涨；用现成 TTS，声音千篇一律，听两秒就出戏；想用自己的声音，还得先录几十分钟素材去训练模型。
@@ -112,3 +120,9 @@ omnivoice-infer-batch \
 零样本，一段参考音频加对应文字就行，不用提前训练模型。注意别拿别人的录音随便克隆，涉及授权和合规问题。
 
 想试的话，最快是打开上面的在线 Demo，丢一段自己的录音听听效果，再去 GitHub 看部署。觉得有用转给做多语言内容的朋友；你试过的效果，欢迎留言说说。
+
+## 相关推荐
+
+- [Ollama 本地部署大模型教程：5 分钟跑起来](/article/ollama-local-llm/)
+- [Gemma 4 本地部署指南：消费级显卡能跑](/article/gemma-4-local-deploy/)
+- [硅基流动 SiliconFlow 是什么？一文读懂](/article/siliconflow-intro/)

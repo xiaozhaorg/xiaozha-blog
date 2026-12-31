@@ -13,6 +13,18 @@ coverAlt: "终端窗口显示 codex 命令与对话界面，展示本地 AI 编�
 enSlug: "codex-cli-getting-started"
 ---
 
+> **一句话结论**：Codex CLI 四种安装方式装的是同一个 `codex` 命令，挑一种装、登录二选一、问一句话确认，三步就能跑通。**适合谁**：想在终端里用 AI 编程助手、已有 ChatGPT 套餐或 OpenAI API key 的人。
+
+| 项目 | 说明 |
+|---|---|
+| 平台 | macOS / Linux / Windows |
+| 价格 | 软件免费，模型调用走 ChatGPT 套餐额度或 API 按量计费 |
+| 开源协议 | Apache-2.0 |
+| 部署方式 | 本地终端安装（独立安装器 / npm / Homebrew 四选一） |
+
+![Codex CLI 终端界面](/images/codex-cli-getting-started-shot1.webp)
+*Codex CLI 在终端里改代码的界面。图源：官方仓库*
+
 想在终端里直接用 Codex，第一步就卡住：官网四个安装方式标签（macOS/Linux、Windows、npm、Homebrew），到底点哪个？登录时「Sign in with ChatGPT」和 API key 又选哪个？
 
 这篇按 OpenAI 官方当前的 Quickstart 走一遍，全程三步：**装 → 登录 → 跑通**。全程在你自己的终端里做，不用配服务器。每一步会告诉你「做什么、在哪种系统做、什么情况才需要做」。
@@ -183,3 +195,9 @@ codex
 安装命令、登录方式与斜杠命令对照官方仓库 README 与官方文档整理，核对日期 2026-12-13。官方更新页面后命令可能变化，以运行时官方页面为准。
 
 卡在哪一步，先看上面的排错表。觉得有用就转给同样刚上手 Codex 的朋友；还有没覆盖到的报错，欢迎留言，我补进排错表。
+
+## 相关推荐
+
+- [Claude Code 教程](/article/claude-code-tutorial/)——另一款终端 AI 编程助手
+- [Cline 教程](/article/cline-tutorial/)——VS Code 里的 AI 编程插件
+- [VS Code 接入 Codex](/article/vscode-codex-integration/)——不想用终端时的选择

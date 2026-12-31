@@ -13,6 +13,14 @@ coverAlt: "数据中心服务器机架上闪烁的网络指示灯"
 enSlug: "cloudflare-ip-optimization"
 ---
 
+> **一句话结论**：Cloudflare 优选 IP 是先在本地测速挑出延迟最低的 CF 节点 IP，再用 DNS 解析（灰云）把域名指过去，让国内访客低延迟访问，全站受益。**适合谁**：网站挂了 Cloudflare、但国内打开慢的站长。
+
+| 项目 | 内容 |
+|---|---|
+| 平台 | 测速工具支持 Windows / macOS / Linux；DNS 用 Cloudflare 或 DNSPod |
+| 价格 | 免费（测速工具开源，DNS 免费版即可） |
+| 开源协议 | GPL-3.0（测速工具 CloudflareSpeedTest） |
+| 部署方式 | 本地测速选 IP + 配置 DNS A 记录（关闭橙色代理），可选分线路与自动更新脚本 |
 网站用了 Cloudflare，国内打开却要等好几秒？延迟高、还丢包、动不动超时？
 
 问题不在你的服务器，在 Cloudflare 默认给你分配的节点太远。
@@ -299,3 +307,9 @@ A：可以使用在线工具：
 - [17CE](https://www.17ce.com/)
 - [DNSPod 分线路解析](https://docs.dnspod.cn/api/)
 - [Cloudflare SSL/TLS 设置](https://developers.cloudflare.com/ssl/)
+
+## 相关推荐
+
+- [Cloudflare 优选 IP 会失效吗？自动切换](/article/cloudflare-ip-selected-risk/)
+- [Cloudflare Tunnel 慢怎么办？定位瓶颈](/article/cloudflare-tunnel-slow/)
+- [EdgeOne 免费 CDN：Cloudflare 平替](/article/tencent-edgeone/)

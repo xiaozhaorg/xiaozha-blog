@@ -13,6 +13,15 @@ coverAlt: "云端节点与功能丰富的博客页面示意图，一条免费通
 enSlug: "xinblog"
 ---
 
+> **一句话结论**：XinBlog 把文章、评论、聊天室、AI 写作塞进一个开源博客系统，整套跑在 Cloudflare 免费套餐上，不用买服务器。**适合谁**：想快速拥有功能拉满的个人站、又不想每月交服务器钱和折腾运维的人。
+
+| 项目 | 说明 |
+| --- | --- |
+| 平台 | Cloudflare（Pages + Pages Functions + D1 + Workers AI） |
+| 价格 | 免费（落在 Cloudflare 免费套餐额度内） |
+| 开源协议 | MIT |
+| 部署方式 | 一键部署工具，或按 README 手动部署 |
+
 最近翻到一个挺上头的开源项目：**XinBlog**。
 
 它的卖点用一句话就能说完——**不用买服务器，不用碰代码，一个 Cloudflare 账号，点几下，一个功能全套的个人站就上线了。**
@@ -54,9 +63,9 @@ XinBlog 的作法很直接——**把这些全部塞进一个系统里**：
 
 ## 想试试，从哪进？
 
-- GitHub 仓库：https://github.com/xiao-xin8/XinBlog
-- 项目官网与图文教程：https://xinblog.zhyhome.top/
-- 一键部署工具：https://deploy.xiaoxinhub.com/
+- GitHub 仓库：[github.com/xiao-xin8/XinBlog](https://github.com/xiao-xin8/XinBlog)
+- 项目官网与图文教程：[xinblog.zhyhome.top](https://xinblog.zhyhome.top/)
+- 一键部署工具：[deploy.xiaoxinhub.com](https://deploy.xiaoxinhub.com/)
 
 项目是 MIT 协议，代码公开，想自己改也随便。
 
@@ -73,3 +82,23 @@ XinBlog 的作法很直接——**把这些全部塞进一个系统里**：
 ## 一句话
 
 想快速拥有一个功能拉满、又不用每月交服务器钱的个人站，XinBlog 值得你去点开看看——光是"AI 帮你管理站点 + 确认卡 + 一键回滚"这套设计，就够玩一阵了。
+
+## 常见问题
+
+### XinBlog 真的免费吗？
+
+项目本身开源免费，MIT 协议；前端、接口、数据库和 AI 都跑在 Cloudflare 免费套餐上，个人博客的访问量基本落在免费额度内。超出免费额度后的计费以 Cloudflare 官网为准。
+
+### 不会写代码能装吗？
+
+能。项目方提供一键部署工具，注册 Cloudflare 账号后点几下，构建、建库、绑定 AI 全自动。介意把账号信息交给第三方工具的话，也可以按 README 手动部署，凭据留在自己手里。
+
+### 有什么短板要注意？
+
+它是单页应用，Google 收录没问题，但百度对前端渲染内容偏弱，主要靠百度来人的站要慎重。另外聊天室的语音视频依赖一个还没开源的 Worker，自己从仓库部署暂时用不上这部分。
+
+## 相关推荐
+
+- [Cloudflare Workers 建站：免费搭建博客教程](/article/cloudflare-workers-blog/)
+- [Astro 双语站 SEO 踩坑：5 个问题](/article/astro-seo-pitfalls/)
+- [免费虚拟主机搭 WordPress 博客教程](/article/free-hosting-wordpress/)

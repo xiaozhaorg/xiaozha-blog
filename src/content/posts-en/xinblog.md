@@ -10,6 +10,15 @@ coverAlt: "Cloud nodes and a feature-packed blog page connected by a free delive
 zhSlug: "xinblog"
 ---
 
+> **Bottom line**: XinBlog packs posts, comments, a chat room, and AI writing into one open-source blog system that runs entirely on Cloudflare's free tier — no server to rent. **Who it's for**: anyone who wants a feature-packed personal site fast, without a monthly server bill or ops chores.
+
+| Item | Details |
+| --- | --- |
+| Platform | Cloudflare (Pages + Pages Functions + D1 + Workers AI) |
+| Price | Free (within Cloudflare's free-tier quotas) |
+| License | MIT |
+| Deployment | One-click deployer, or manual deployment per the README |
+
 I came across an open-source project recently that genuinely got me excited: **XinBlog**.
 
 Its pitch fits in one sentence — **no server, no code, just a Cloudflare account and a few clicks, and a fully featured personal site is live.**
@@ -51,9 +60,9 @@ The admin panel is visual as well, with twenty-plus pages covering themes, navig
 
 Start here, no extra searching:
 
-- GitHub repository: https://github.com/xiao-xin8/XinBlog
-- Project site and illustrated docs: https://xinblog.zhyhome.top/
-- One-click deployer: https://deploy.xiaoxinhub.com/
+- GitHub repository: [github.com/xiao-xin8/XinBlog](https://github.com/xiao-xin8/XinBlog)
+- Project site and illustrated docs: [xinblog.zhyhome.top](https://xinblog.zhyhome.top/)
+- One-click deployer: [deploy.xiaoxinhub.com](https://deploy.xiaoxinhub.com/)
 
 It is MIT licensed and the code is public, so you are free to fork and modify it.
 
@@ -70,3 +79,23 @@ Otherwise, it is a project worth playing with. [This zero-cost deployment walkth
 ## Bottom line
 
 If you want a feature-packed personal site without a monthly server bill, XinBlog is worth opening. The "AI manages your site, with a confirmation card and one-click rollback" design alone is enough to keep you busy for an afternoon.
+
+## FAQ
+
+### Is XinBlog really free?
+
+The project itself is free and open source under MIT, and the frontend, API, database, and AI all run on Cloudflare's free tier — a personal blog's traffic generally fits inside the free quotas. Anything beyond that is billed per Cloudflare's official pricing.
+
+### Can I install it without writing code?
+
+Yes. The one-click deployer handles the build, database creation, and AI binding after you sign up for a Cloudflare account. If you'd rather not hand account details to a third-party tool, deploy manually per the README and keep the credentials to yourself.
+
+### What are the catches?
+
+It's a single-page app: Google indexes it fine, but Baidu is weak on frontend-rendered content, so think twice if Baidu search is your main traffic source. Voice/video in the chat room also depends on a Worker that isn't open source yet, so self-deploying from the repo won't include that part for now.
+
+## Related reading
+
+- [Build a Free Blog on Cloudflare Workers](/en/article/cloudflare-workers-blog/)
+- [Astro Bilingual SEO: 5 Pitfalls to Avoid](/en/article/astro-seo-pitfalls/)
+- [Free WordPress Hosting with TinkerHost: Complete Setup Guide](/en/article/free-hosting-wordpress/)

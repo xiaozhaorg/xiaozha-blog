@@ -13,6 +13,15 @@ coverAlt: "Trending news aggregator interface with multiple platforms' hot lists
 zhSlug: "newsnow-hot-news-aggregator"
 ---
 
+> **In one line**: an open-source trending aggregator that puts Weibo, Zhihu, Bilibili and other platforms' hot lists on one clean page, free to self-host on Cloudflare Pages. **Who it's for**: anyone who wants today's trends on a single page without handing browsing habits to someone else; note the project is transitioning to NewsNext, covered near the end.
+
+| Item | Details |
+|---|---|
+| Platform | Web (self-hosted) |
+| Price | Free and open source; fits Cloudflare Pages / Vercel free tiers |
+| License | MIT |
+| Deploy | Fork and import to Cloudflare Pages or Vercel, or self-host with Docker |
+
 Weibo trending, Zhihu hot, Bilibili popular, Douban, GitHub Trending… to see what people are talking about today, you open app after app, tab after tab.
 By the time you're done, you've actually done nothing — but sat through a dozen ads.
 You want one clean page that shows it all, without handing your browsing habits to somebody else?
@@ -37,6 +46,9 @@ The official README lists:
 - ✅ **MCP support**: usable as an MCP server from AI tools
 
 If you just want "one clean page to see today's trends," it solves one thing: a clean entry point, everything in one place.
+
+![NewsNow interface with trending cards from multiple platforms](/images/newsnow-hot-news-aggregator-shot1.webp)
+*The NewsNow trending interface. Source: official repository*
 
 ## How to deploy
 
@@ -147,6 +159,12 @@ RSS follows sources you choose; NewsNow aggregates what's trending on each platf
 ### Is it worth self-hosting now?
 
 Yes, with a caveat: the current version is complete and deploys fine, but it's in a handover phase — the next-gen NewsNext is on the way and official contributions are paused. If long-term maintenance matters to you, watch the new version before investing heavily.
+
+## Related
+
+- [FreshRSS: Self-Host Your RSS Reader](/en/article/freshrss-self-hosted-reader/)
+- [Karakeep Self-Hosted Bookmarks With AI Tagging](/en/article/karakeep-bookmarks/)
+- [Inkstone: Self-Hosted Markdown Notes on Cloudflare](/en/article/inkstone-markdown-notebook/)
 
 ---
 

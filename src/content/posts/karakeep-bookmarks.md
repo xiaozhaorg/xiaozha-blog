@@ -14,9 +14,21 @@ coverAlt: "Karakeep 自托管书签与 AI 自动打标签示意图"
 enSlug: "karakeep-bookmarks"
 ---
 
+> **一句话结论**：开源自托管书签/稍后读工具，存进去 AI 自动打标签和摘要，全文搜索连正文、PDF、图片文字都能搜。**适合谁**：收藏成瘾存完就忘的人、Pocket/Omnivore 老用户、已有 NAS 或服务器的自托管玩家。
+
+| 项目 | 说明 |
+|---|---|
+| 平台 | Web / Chrome·Firefox·Safari 扩展 / iOS / Android |
+| 价格 | 自托管免费；官方托管版 Karakeep Cloud 见官网；AI 打标签接在线 API 按量付费 |
+| 开源协议 | AGPL-3.0 |
+| 部署方式 | Docker Compose（默认 3000 端口），完整版含 Meilisearch 与无头 Chrome |
+
 浏览器收藏夹攒了几百条，文件夹套文件夹。真要找上个月看过的那篇文章，只记得大概讲了什么，标题死活想不起来，翻半天最后放弃，重新去搜索引擎碰运气。
 
 问题不在收藏这个动作，在收藏完没人整理。Karakeep（原名 Hoarder，2025 年改的名）就是冲着这个来的：开源、自托管的书签/稍后读工具，你只管往里扔，整理的事交给它。
+
+![Karakeep 主界面，保存的链接、标签与列表](/images/karakeep-bookmarks-shot1.webp)
+*Karakeep 主界面。图源：官方仓库*
 
 ## 扔进去，它自己整理
 
@@ -49,8 +61,25 @@ enSlug: "karakeep-bookmarks"
 
 收藏总共没几十条的，浏览器自带收藏夹加个搜索就够了，别为这点量养一台服务器。想要深度笔记、双向链接的，它也替代不了正经笔记软件——它管的是「收进来、找得到」，不是「写出来」。
 
+## 常见问题
+
+### Karakeep 免费吗？
+自托管版开源免费（AGPL-3.0），成本是你自己的服务器。但 AI 打标签若接 OpenAI 等在线 API 要按量付费，存得越多费用越高；接本地 Ollama 则不花钱，费的是电和显卡。
+
+### 不配 AI 能用吗？
+能，AI 是可选项。不配也能当普通书签/稍后读用，全文搜索、列表、存档都在，只是少了自动打标签和摘要——而自动整理恰恰是它最省事的地方。
+
+### 能从 Pocket、浏览器收藏夹迁移吗？
+能，有现成的导入工具，支持 Pocket、Omnivore 和浏览器收藏夹，老收藏不用从零开始。迁移前建议先在演示站或自己的实例上小批量试一遍。
+
 ## 想要的话
 
 - 官网：[karakeep.com](https://karakeep.com)，有在线演示可以先逛逛
 - 仓库：[github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)（AGPL-3.0 开源）
 - 文档：[docs.karakeep.com](https://docs.karakeep.com)，Docker 部署步骤在里面
+
+## 相关推荐
+
+- [FreshRSS 自托管阅读器：订阅自己管](/article/freshrss-self-hosted-reader/)
+- [Memos 自托管笔记：碎碎念的时间线](/article/memos-self-hosted-notes/)
+- [Inkstone 自托管笔记：不用服务器](/article/inkstone-markdown-notebook/)

@@ -13,6 +13,15 @@ coverAlt: "网络链路分段示意图，标出本地服务、隧道、边缘节
 enSlug: "cloudflare-tunnel-slow"
 ---
 
+> **一句话结论**：Tunnel 慢先别乱改配置，用 curl 分段测 TTFB 定位瓶颈在本地、隧道、边缘还是客户端，国内访问优先排查 QUIC。**适合谁**：已经用 Cloudflare Tunnel 发布家里服务、但打开慢或视频卡的人。
+
+| 项目 | 说明 |
+|---|---|
+| 平台 | cloudflared 支持 Windows / macOS / Linux / Docker |
+| 价格 | Cloudflare Tunnel 免费套餐可用（大流量媒体分发受服务条款限制） |
+| 开源协议 | cloudflared 为 Apache-2.0，Tunnel 服务本身见官网 |
+| 部署方式 | 本地运行 cloudflared 主动连出，无需公网 IP 和端口映射 |
+
 "隧道明明连上了，怎么比直连慢这么多？"
 
 这是 Cloudflare Tunnel 用起来之后最常见的抱怨。分几种：点开页面要转好几秒；首页快但视频卡；小文件没事、大文件传一半断；家里快、外网慢；手机快、电视盒子慢。
@@ -22,6 +31,9 @@ enSlug: "cloudflare-tunnel-slow"
 ## 第一步：把「慢」拆开看
 
 一条请求走四段：**客户端 → Cloudflare 边缘 → 隧道 → 你本地的服务**。任何一段慢，体感都是"Cloudflare Tunnel 慢"。
+
+![Cloudflare Tunnel 请求链路图](/images/cloudflare-tunnel-slow-shot1.webp)
+*请求经 Cloudflare 边缘、隧道到达本地服务的链路。图源：官方文档*
 
 先测两个数字，别靠感觉：
 
@@ -119,14 +131,28 @@ cloudflared tunnel --protocol http2 run your-tunnel
 6. 换设备、换网络、换 DNS，定位客户端侧问题
 7. 还是不行，考虑 Tailscale
 
+## 常见问题
+
+### Cloudflare Tunnel 免费吗？
+
+免费套餐就能用，个人发布 Web 服务足够。但免费套餐的服务条款对大流量媒体分发有明确限制，Jellyfin 这类持续大流量别当公共 CDN 用。
+
+### 国内用 Tunnel 慢，第一步改什么？
+
+先在 cloudflared 配置里加 `protocol: http2` 强制走 TCP 443，排除运营商对 QUIC（UDP 443）不友好的问题。改完重启，再用 curl 对比 TTFB 有没有掉下来。
+
+### Tunnel 和 Tailscale 怎么选？
+
+Tunnel 是发布工具，把 Web 服务给不特定的人访问；Tailscale 是连接工具，让自己的设备像在家一样进内网。自己远程访问家里所有服务，优先 Tailscale。
+
 ## 说到底
 
 "Cloudflare Tunnel 慢"不是一种病，是四种病的共同症状。先分段定位，再对号入座，比照着别人的配置抄一遍有效得多。
 
----
+## 相关推荐
 
-**延伸阅读**
+- [Cloudflare Tunnel 免费内网穿透](/article/cloudflare-tunnel/)——安装、建隧道和基础配置
+- [Tailscale vs Cloudflare Tunnel](/article/tailscale-vs-cloudflare-tunnel/)——发布和连接该怎么选
+- [Cloudflare 优选 IP 实战](/article/cloudflare-ip-optimization/)——边缘节点选路的另一条思路
 
-- [Cloudflare Tunnel 免费内网穿透](./cloudflare-tunnel/)——安装、建隧道和基础配置
-- [Tailscale vs Cloudflare Tunnel](./tailscale-vs-cloudflare-tunnel/)——发布和连接该怎么选
-- [Cloudflare 优选 IP 实战](./cloudflare-ip-optimization/)——边缘节点选路的另一条思路
+**官网/文档**：[Cloudflare Tunnel 官方文档](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/)

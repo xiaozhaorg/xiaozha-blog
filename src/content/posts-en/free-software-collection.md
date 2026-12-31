@@ -13,6 +13,15 @@ coverAlt: "A desk lined with free open-source software icons and tool interfaces
 zhSlug: "free-software-collection"
 ---
 
+> **In one line**: editing, office work, compression, file transfer and notes can mostly be covered by 22 free (mostly open-source) apps instead of paid subscriptions, with your data staying on your own machine. **Who it's for**: anyone tired of subscription fees and ad pop-ups who wants to swap out a few paid tools with zero setup.
+
+| Item | Details |
+|---|---|
+| Coverage | 22 desktop tools across six areas: big creative suites, video/recording, everyday utilities, organizing materials, local AI, design and data |
+| Price | Most are free to download and use; a few charge for cloud/automation features (e.g. Stirling PDF cloud quotas) |
+| License | Mostly open source (GPL / MIT / AGPL etc.); check each official site |
+| How to get them | Download from each official site and install locally; no server needed (a few can be self-hosted or run in the browser) |
+
 Video editors cost thousands a year. PDF editors bill monthly. Your unzip tool shows ads. Sending a file means uploading it to someone else's server first.
 
 Most of that cost — and the privacy hit — can be removed with free software. A lot of it is open source, so your data never has to leave your machine.
@@ -54,6 +63,10 @@ Start with the apps that eat the most budget. These aren't crippled free tiers �
 - ✅ The industry standard for screen recording and streaming — multi-scene switching, multiple captures, live mixing, and filters, all included
 - ✅ Almost every game streamer and online teacher uses it; paid recorders struggle to match its feature set
 - ✅ Website: https://obsproject.com
+
+![OBS Studio interface: scenes, sources, audio mixer and streaming controls](/images/free-software-collection-shot1.webp)
+
+*The OBS Studio main window: scene switching, source list and audio mixer on one screen. Source: OBS official site*
 
 ### HandBrake
 
@@ -223,3 +236,9 @@ Feature descriptions come from each project's official website; URLs checked 202
 Don't switch everything at once. Pick the one you open most — the ad-riddled unzip tool, the PDF editor billing you monthly — swap it for the matching app here, and try it for a week. If it sticks, move to the next.
 
 Found this useful? Share it with someone still paying for subscriptions. And if you have a great tool of your own, leave a comment — I'll add it to the list.
+
+## Related reading
+
+- [22 Self-Hosted Open Source Apps Worth Running](/en/article/self-host-apps/)
+- [LocalSend: Send Files Between Phone and PC in One Tap](/en/article/localsend-file-transfer/)
+- [Stirling PDF: A Self-Hosted PDF Toolbox](/en/article/stirling-pdf-toolbox/)

@@ -16,6 +16,15 @@ coverAlt: "Aerial clean launcher for Chinese Android TVs"
 zhSlug: "aerial-tv-clean-launcher"
 ---
 
+> **Bottom line**: Aerial swaps the cluttered launcher on Chinese Android TVs for a clean, Apple TV-style home screen — favorite apps on a bottom shelf, icons arranged from your phone — but it can't remove the firmware's boot ads. **Who it's for**: Xiaomi/TCL/Sony Android TV owners tired of recommendation feeds who don't mind some ADB tinkering.
+
+| Item | Details |
+| --- | --- |
+| Platform | Android TV 5.0+ (4.0–4.4 via the Aerial Lite beta) |
+| Price | Free |
+| License | MIT |
+| Deployment | APK over ADB (one-line command / agent / manual), or USB install plus extra setup for the launcher guard |
+
 Ever get annoyed at your own TV?
 
 You sit through fifteen seconds of boot ads. Then you land on a home screen packed with recommendations, membership upsells, and shopping entries, and finding an app you actually installed takes forever. Worst part: you paid for the thing, and even the Home button sends you back to their screen.
@@ -26,7 +35,15 @@ Aerial fixes that second part. It replaces the launcher on a Chinese Android TV 
 
 Your frequent apps sit on a glass shelf along the bottom. Scroll down for the full list, including the system apps Xiaomi likes to hide, like the app store and smart-home controls. No more digging through settings.
 
+![Aerial home screen with favorite apps on the bottom glass shelf](/images/aerial-tv-clean-launcher-shot1.webp)
+
+*Image source: official pengchujin/aerial-tv repository*
+
 The bit I like most: you arrange icons from your phone. Pushing icons around with a TV remote is miserable. Scan a QR code on the TV, and the same grid shows up on your phone. Drag, rename, swap icons, done.
+
+![The Aerial app grid after scrolling down](/images/aerial-tv-clean-launcher-shot2.webp)
+
+*Image source: official pengchujin/aerial-tv repository*
 
 There's also a nice touch — boot straight into HDMI, with an icon for whatever's plugged in, Apple TV or Switch. Handy if you use the TV as a big monitor. The 114 Apple TV aerial clips look great in 4K or Dolby Vision where supported, though I'd guess you stop noticing them after a couple of days.
 
@@ -81,3 +98,23 @@ One thing that helps: your original launcher, membership, voice assistant, accou
 - Enabling ADB by brand: [adb-by-brand.md](https://github.com/pengchujin/aerial-tv/blob/main/docs/devices/adb-by-brand.md)
 - Agent install guide: [aerial.qust.me/agent.md](https://aerial.qust.me/agent.md)
 - Restore: [install.sh restore](https://github.com/pengchujin/aerial-tv#还原)
+
+## FAQ
+
+### Can Aerial remove boot ads?
+
+No. Boot ads come from the TV firmware; Aerial only owns the home screen after the TV boots. Install it to fix a recommendation-stuffed launcher where you can't find your own apps, not to kill ads.
+
+### Is Aerial free? How do I install it?
+
+It's free and open source under MIT. Enable ADB debugging on the TV first, then use the one-line command, let a command-running AI agent install it, or `adb install` the APK manually; a USB-only APK install isn't enough — the Home-button and standby guard need extra setup.
+
+### Which TVs does it work on? Can I undo it?
+
+Most Xiaomi, TCL, and Sony Android TVs work — check the official device table first; LG webOS, Samsung Tizen, and HarmonyOS screens without Android compatibility can't run it. Your stock launcher and accounts stay put, and the official restore command rolls it back without root.
+
+## Related reading
+
+- [Remove Android Ads Without Root](/en/article/android-ad-cleaner/)
+- [Jellyfin Media Server: Free Plex Alternative](/en/article/jellyfin-media-server/)
+- [22 Free Apps That Replace Paid Tools](/en/article/free-software-collection/)

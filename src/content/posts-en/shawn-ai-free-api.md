@@ -10,6 +10,15 @@ coverAlt: "A conceptual neural network image of artificial intelligence bathed i
 zhSlug: "shawn-ai-free-api"
 ---
 
+> **Bottom line**: Shawn AI is a direct-from-China LLM API relay — 5,000 credits for signing up with a QQ mailbox, 2,000 more via invite — good for trying models and learning; use official APIs for sensitive data and production. **Who it's for**: students and solo developers without an overseas account or credit card who want cheap access to GPT/Claude/Gemini.
+
+| Item | Details |
+|---|---|
+| Platform | Web console; any client compatible with the OpenAI / Anthropic protocols |
+| Price | Signup and daily check-in credits, plus paid monthly plans (see official site) |
+| License | Not open source — a relay service; see official site |
+| Setup | Nothing to deploy: register, get an `sk-` key, paste it into your client |
+
 Want to call GPT, Claude, or Gemini from mainland China — but stuck on three things: overseas account and credit card, API bills that climb after a few calls, and unstable network?
 
 Here's a free API relay I've personally tested: Shawn AI. It tackles all three — hundreds of models aggregated, direct access from China, and free credits on signup.
@@ -152,6 +161,20 @@ SillyTavern (`sillytavern.app`) is a killer tool for AI roleplay, but hooking up
 | Data security | Data leaves the country; be careful with sensitive info | Also leaves the country |
 | Best for | Learning, trying things out, non-sensitive scenarios | Production, enterprise, sensitive data |
 
+## FAQ
+
+### Is Shawn AI really free?
+
+Signup gives 5,000 credits, the invite link adds 2,000, and daily check-ins give 1,000–3,000 more. Credits burn faster than you'd expect, so heavy long-term use means check-ins or a paid plan.
+
+### How do I connect CherryStudio or Claude Code?
+
+Grab your `sk-` key from the console, set the client's API base URL to `https://api.supxh.xin`, and paste the key — both OpenAI and Anthropic protocols are supported. Step-by-step setups are in the three use cases above.
+
+### Can I use it for sensitive data?
+
+Not recommended. Conversation data leaves the country, so keep ID numbers, phone numbers, and trade secrets out; use official APIs for production and enterprise work.
+
 ## Summary: Is It Worth Signing Up?
 
 If you fit any of the situations below, I'd strongly recommend registering:
@@ -174,3 +197,9 @@ Registering through this link earns both you and me 2000 credits—mutual benefi
 > Grab the freebies while they last—free credits won't be around forever, and promotions can change at any time. Register today, and you can start using top-tier large models today.
 
 If you have any questions, feel free to leave a comment below—I'll keep sharing more ways to get AI tools for free. My next post will cover Cline in practice, so stay tuned.
+
+## Related posts
+
+- [Free AI coding tools](/en/article/free-ai-coding-tools-2026/) — more zero-cost tools
+- [SiliconFlow intro](/en/article/siliconflow-intro/) — a domestic, compliant model API platform
+- [Claude Code tutorial](/en/article/claude-code-tutorial/) — install the coding agent once your backend is set
