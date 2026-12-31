@@ -1,0 +1,46 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="url-encode"
+  title="URL编解码在线免费工具"
+  description="在线免费 URL 编码与解码（百分号编码），支持中文链接与查询参数，浏览器本地处理不上传。"
+  intro="链接里带中文变一串 %E4%B8%AD 看不懂，或参数传过去乱码？URL 编码解码一键互转，中文正确处理。"
+  usage={["粘贴原文或链接，点「编码」得到百分号编码", "粘贴 %XX 形式的字符串，点「解码」还原", "可选「只编码参数值」模式，保留 : / ? & = 等链接符号", "点「复制结果」拿走"]}
+  faq={[
+    { q: "为什么链接里的中文要编码？", a: "URL 只允许 ASCII 字符，中文、空格等必须转成 %XX 形式（百分号编码）才能安全传输。" },
+    { q: "两种编码模式有什么区别？", a: "「完整编码」把所有特殊字符都编码，适合把整段文本当参数值；「只编码参数值」保留链接结构符号，适合处理完整网址。" },
+    { q: "空格编码后是 %20 还是 +？", a: "本工具输出 %20（标准百分号编码）；解码时 %20 和 + 都能识别。" },
+  ]}
+>
+  <textarea class="t-textarea" id="ue-input" placeholder="输入要编码的文本/链接，或粘贴要解码的 %XX 字符串"></textarea>
+  <div class="t-row" style="margin-top:.9rem">
+    <button class="t-btn" id="ue-encode">编码</button>
+    <button class="t-btn t-btn-ghost" id="ue-decode">解码</button>
+    <label class="t-label"><input type="checkbox" id="ue-keep" /> 只编码参数值（保留链接符号）</label>
+    <button class="t-btn t-btn-ghost" id="ue-copy">复制结果</button>
+  </div>
+  <div class="t-result" id="ue-result"></div>
+  <script is:inline>
+    (function () {
+      var input = document.getElementById("ue-input"), result = document.getElementById("ue-result");
+      document.getElementById("ue-encode").addEventListener("click", function () {
+        if (!input.value) { result.innerHTML = '<span class="t-error">请先输入内容。</span>'; return; }
+        try {
+          input.value = document.getElementById("ue-keep").checked ? encodeURI(input.value) : encodeURIComponent(input.value);
+          result.innerHTML = "✅ 编码完成（" + input.value.length + " 字符）。";
+        } catch (e) { result.innerHTML = '<span class="t-error">编码失败：内容包含无法处理的字符。</span>'; }
+      });
+      document.getElementById("ue-decode").addEventListener("click", function () {
+        if (!input.value.trim()) { result.innerHTML = '<span class="t-error">请先粘贴要解码的字符串。</span>'; return; }
+        try {
+          input.value = decodeURIComponent(input.value.trim().replace(/\+/g, "%20"));
+          result.innerHTML = "✅ 解码完成。";
+        } catch (e) { result.innerHTML = '<span class="t-error">解码失败：不是合法的 URL 编码字符串。</span>'; }
+      });
+      document.getElementById("ue-copy").addEventListener("click", function () {
+        if (input.value) navigator.clipboard.writeText(input.value).then(function () { result.innerHTML = "已复制到剪贴板。"; });
+      });
+    })();
+  </script>
+</ToolLayout>

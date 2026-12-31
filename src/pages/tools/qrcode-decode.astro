@@ -1,0 +1,68 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="qrcode-decode"
+  title="二维码解码识别在线免费工具"
+  description="在线免费识别二维码图片内容：上传截图或照片即可解码网址与文本，浏览器本地识别不上传。"
+  intro="收到一张二维码图片，手机不在手边？上传截图或照片，立刻识别出里面的网址或文本，图片不上传服务器。"
+  usage={["点击虚线框选择二维码图片（截图、照片均可）", "自动识别并显示内容", "点「复制内容」或直接打开识别出的链接"]}
+  faq={[
+    { q: "图片会上传吗？", a: "不会。识别在浏览器本地完成（jsQR 库），图片不离开你的设备。" },
+    { q: "识别不出来怎么办？", a: "尽量用清晰、正对的截图；照片请避免反光和大角度倾斜，并让二维码占画面主要部分后重试。" },
+    { q: "能识别条形码吗？", a: "本工具只识别二维码（QR Code），一维条形码不在支持范围。" },
+  ]}
+>
+  <div class="t-drop" id="qd-drop">点击选择二维码图片，或把图片拖到这里<input type="file" id="qd-file" accept="image/*" hidden /></div>
+  <img class="t-preview" id="qd-preview" alt="二维码预览" style="display:none" />
+  <div class="t-row">
+    <button class="t-btn t-btn-ghost" id="qd-copy" style="display:none">复制内容</button>
+    <a class="t-btn" id="qd-open" style="display:none;text-decoration:none" target="_blank" rel="noopener noreferrer">打开链接</a>
+  </div>
+  <div class="t-result" id="qd-result" style="word-break:break-all"></div>
+  <script is:inline src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+  <script is:inline>
+    (function () {
+      var drop = document.getElementById("qd-drop"), file = document.getElementById("qd-file");
+      var preview = document.getElementById("qd-preview"), result = document.getElementById("qd-result");
+      var copyBtn = document.getElementById("qd-copy"), openBtn = document.getElementById("qd-open");
+      var decoded = "";
+      drop.addEventListener("click", function () { file.click(); });
+      drop.addEventListener("dragover", function (e) { e.preventDefault(); drop.classList.add("over"); });
+      drop.addEventListener("dragleave", function () { drop.classList.remove("over"); });
+      drop.addEventListener("drop", function (e) { e.preventDefault(); drop.classList.remove("over"); if (e.dataTransfer.files[0]) decode(e.dataTransfer.files[0]); });
+      file.addEventListener("change", function () { if (file.files[0]) decode(file.files[0]); });
+      copyBtn.addEventListener("click", function () {
+        if (decoded) navigator.clipboard.writeText(decoded).then(function () { copyBtn.textContent = "已复制"; setTimeout(function () { copyBtn.textContent = "复制内容"; }, 1500); });
+      });
+      function decode(f) {
+        if (typeof jsQR === "undefined") { result.innerHTML = '<span class="t-error">识别库加载失败，请检查网络后刷新页面。</span>'; return; }
+        var url = URL.createObjectURL(f);
+        var img = new Image();
+        img.onload = function () {
+          preview.src = url; preview.style.display = "block";
+          var maxSide = 1600, scale = Math.min(1, maxSide / Math.max(img.width, img.height));
+          var canvas = document.createElement("canvas");
+          canvas.width = Math.round(img.width * scale); canvas.height = Math.round(img.height * scale);
+          var ctx = canvas.getContext("2d");
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          var data = ctx.getImageData(0, 0, canvas.width, canvas.height);
+          var code = jsQR(data.data, data.width, data.height);
+          if (code && code.data) {
+            decoded = code.data;
+            result.innerHTML = "✅ 识别成功：<b></b>";
+            result.querySelector("b").textContent = decoded;
+            copyBtn.style.display = "inline-block";
+            if (/^https?:\/\//i.test(decoded)) { openBtn.href = decoded; openBtn.style.display = "inline-block"; }
+            else openBtn.style.display = "none";
+          } else {
+            decoded = ""; copyBtn.style.display = "none"; openBtn.style.display = "none";
+            result.innerHTML = '<span class="t-error">未识别到二维码，请换一张更清晰、正对的截图重试。</span>';
+          }
+        };
+        img.onerror = function () { result.innerHTML = '<span class="t-error">图片读取失败，请换一张图片。</span>'; };
+        img.src = url;
+      }
+    })();
+  </script>
+</ToolLayout>

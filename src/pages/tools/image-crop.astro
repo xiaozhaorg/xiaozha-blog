@@ -1,0 +1,122 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="image-crop"
+  title="图片裁剪缩放在线免费工具"
+  description="在线免费裁剪、缩放图片：自定义裁剪区域与输出尺寸，支持 1:1、4:3、16:9 比例，浏览器本地处理不上传，裁剪后直接下载。"
+  intro="头像要方图、封面要 16:9、证件照要指定像素？拖框选好区域，或直接填输出宽高，一键裁剪缩放下载，图片不上传服务器。"
+  usage={["点击虚线框选择图片（支持 JPG/PNG/WebP）", "在预览图上拖动鼠标框选要保留的区域，或选常用比例自动居中裁剪", "可选填输出宽度/高度进行缩放（只填一项按比例）", "点「裁剪并下载」保存"]}
+  faq={[
+    { q: "图片会上传到服务器吗？", a: "不会。裁剪和缩放在浏览器本地用 Canvas 完成，图片不离开你的设备。" },
+    { q: "怎么裁成正方形头像？", a: "点「1:1」按钮会自动居中裁出最大正方形，也可以自己拖框微调位置。" },
+    { q: "放大图片会变清晰吗？", a: "不会。放大只是拉伸像素，会变模糊；缩小则基本不损失清晰度，还能减小体积。" },
+  ]}
+>
+  <div class="t-drop" id="cr-drop">点击选择图片，或把图片拖到这里<input type="file" id="cr-file" accept="image/*" hidden /></div>
+  <div class="t-row">
+    <span class="t-label">常用比例</span>
+    <button class="t-btn t-btn-ghost" data-ratio="1">1:1</button>
+    <button class="t-btn t-btn-ghost" data-ratio="1.3333">4:3</button>
+    <button class="t-btn t-btn-ghost" data-ratio="1.7778">16:9</button>
+    <button class="t-btn t-btn-ghost" data-ratio="0">自由</button>
+    <label class="t-label">输出宽度</label>
+    <input class="t-input" type="number" id="cr-ow" placeholder="原裁剪宽" min="10" style="width:110px" />
+    <label class="t-label">输出高度</label>
+    <input class="t-input" type="number" id="cr-oh" placeholder="按比例" min="10" style="width:110px" />
+    <select class="t-select" id="cr-format">
+      <option value="image/jpeg">JPG</option>
+      <option value="image/png">PNG</option>
+      <option value="image/webp">WebP</option>
+    </select>
+    <button class="t-btn" id="cr-go" disabled>裁剪并下载</button>
+  </div>
+  <div id="cr-wrap" style="position:relative;display:none;max-width:100%;user-select:none">
+    <img id="cr-img" alt="裁剪预览" style="max-width:100%;display:block;border-radius:8px" draggable="false" />
+    <div id="cr-sel" style="position:absolute;border:2px solid #FF6B1A;background:rgba(255,107,26,.15);display:none;pointer-events:none"></div>
+  </div>
+  <div class="t-result" id="cr-result"></div>
+  <script is:inline>
+    (function () {
+      var drop = document.getElementById("cr-drop"), file = document.getElementById("cr-file");
+      var wrap = document.getElementById("cr-wrap"), img = document.getElementById("cr-img"), sel = document.getElementById("cr-sel");
+      var go = document.getElementById("cr-go"), result = document.getElementById("cr-result");
+      var natural = null, box = null, dragStart = null;
+      drop.addEventListener("click", function () { file.click(); });
+      drop.addEventListener("dragover", function (e) { e.preventDefault(); drop.classList.add("over"); });
+      drop.addEventListener("dragleave", function () { drop.classList.remove("over"); });
+      drop.addEventListener("drop", function (e) { e.preventDefault(); drop.classList.remove("over"); if (e.dataTransfer.files[0]) setFile(e.dataTransfer.files[0]); });
+      file.addEventListener("change", function () { if (file.files[0]) setFile(file.files[0]); });
+      function setFile(f) {
+        var url = URL.createObjectURL(f);
+        var probe = new Image();
+        probe.onload = function () {
+          natural = { w: probe.width, h: probe.height };
+          img.src = url; wrap.style.display = "block"; go.disabled = false;
+          box = null; sel.style.display = "none";
+          drop.textContent = "已选择：" + f.name + "（" + probe.width + "×" + probe.height + "），点击可更换。在图上拖动框选裁剪区域，不框选则整图缩放。";
+          result.textContent = "";
+        };
+        probe.src = url;
+      }
+      function scale() { return natural.w / img.clientWidth; }
+      function drawSel() {
+        if (!box) { sel.style.display = "none"; return; }
+        var s = scale();
+        sel.style.display = "block";
+        sel.style.left = box.x / s + "px"; sel.style.top = box.y / s + "px";
+        sel.style.width = box.w / s + "px"; sel.style.height = box.h / s + "px";
+        result.innerHTML = "裁剪区域：<b>" + Math.round(box.w) + "×" + Math.round(box.h) + "</b> 像素";
+      }
+      function pos(e) {
+        var r = img.getBoundingClientRect(), s = scale();
+        var cx = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
+        var cy = (e.touches ? e.touches[0].clientY : e.clientY) - r.top;
+        return { x: Math.max(0, Math.min(natural.w, cx * s)), y: Math.max(0, Math.min(natural.h, cy * s)) };
+      }
+      wrap.addEventListener("mousedown", function (e) { if (!natural) return; dragStart = pos(e); e.preventDefault(); });
+      wrap.addEventListener("touchstart", function (e) { if (!natural) return; dragStart = pos(e); }, { passive: true });
+      function move(e) {
+        if (!dragStart) return;
+        var p = pos(e);
+        box = { x: Math.min(dragStart.x, p.x), y: Math.min(dragStart.y, p.y), w: Math.abs(p.x - dragStart.x), h: Math.abs(p.y - dragStart.y) };
+        if (box.w > 5 && box.h > 5) drawSel();
+      }
+      wrap.addEventListener("mousemove", move);
+      wrap.addEventListener("touchmove", move, { passive: true });
+      document.addEventListener("mouseup", function () { dragStart = null; });
+      document.addEventListener("touchend", function () { dragStart = null; });
+      document.querySelectorAll("[data-ratio]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          if (!natural) { result.innerHTML = '<span class="t-error">请先选择图片。</span>'; return; }
+          var r = parseFloat(btn.getAttribute("data-ratio"));
+          if (!r) { box = null; drawSel(); result.textContent = "已清除框选，将整图缩放。"; return; }
+          var w = natural.w, h = w / r;
+          if (h > natural.h) { h = natural.h; w = h * r; }
+          box = { x: (natural.w - w) / 2, y: (natural.h - h) / 2, w: w, h: h };
+          drawSel();
+        });
+      });
+      go.addEventListener("click", function () {
+        if (!natural) return;
+        var b = box && box.w > 5 ? box : { x: 0, y: 0, w: natural.w, h: natural.h };
+        var ow = parseInt(document.getElementById("cr-ow").value, 10);
+        var oh = parseInt(document.getElementById("cr-oh").value, 10);
+        var outW = ow || Math.round(b.w), outH = oh || Math.round(b.h * outW / b.w);
+        var canvas = document.createElement("canvas");
+        canvas.width = outW; canvas.height = outH;
+        var ctx = canvas.getContext("2d");
+        var fmt = document.getElementById("cr-format").value;
+        if (fmt === "image/jpeg") { ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, outW, outH); }
+        ctx.drawImage(img, b.x, b.y, b.w, b.h, 0, 0, outW, outH);
+        canvas.toBlob(function (blob) {
+          var a = document.createElement("a");
+          a.href = URL.createObjectURL(blob);
+          a.download = "crop-" + outW + "x" + outH + "." + fmt.split("/")[1].replace("jpeg", "jpg");
+          a.click();
+          result.innerHTML = "✅ 已下载裁剪图：<b>" + outW + "×" + outH + "</b>，大小 <b>" + Math.max(1, Math.round(blob.size / 1024)) + " KB</b>";
+        }, fmt, 0.92);
+      });
+    })();
+  </script>
+</ToolLayout>

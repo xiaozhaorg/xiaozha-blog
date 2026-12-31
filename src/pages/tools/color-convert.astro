@@ -1,0 +1,104 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="color-convert"
+  title="颜色转换在线免费工具"
+  description="在线免费颜色格式转换：HEX、RGB、HSL 互转，带取色器与实时预览，复制即用，浏览器本地计算。"
+  intro="设计稿给的是 HEX，CSS 要 RGB，调色想用 HSL？任意输入一种格式，另外两种实时同步，还能点取色器挑颜色。"
+  usage={["点色块用取色器选颜色，或直接输入 HEX 值", "也可以填 RGB / HSL 数值", "三种格式实时互转，点任意一行复制"]}
+  faq={[
+    { q: "HEX、RGB、HSL 有什么区别？", a: "HEX 是十六进制写法（#FF6B1A），RGB 是红绿蓝三通道数值，HSL 是色相/饱和度/亮度，更适合人工调色。三者描述的是同一种颜色。" },
+    { q: "3 位 HEX 能用吗？", a: "能。#F60 会自动展开为 #FF6600。" },
+    { q: "带透明度的颜色怎么表示？", a: "可用 8 位 HEX（如 #FF6B1A80）或 rgba()。本工具转换的是不透明颜色，透明度请在代码里单独加 alpha。" },
+  ]}
+>
+  <div class="t-row">
+    <input type="color" id="cc-picker" value="#FF6B1A" style="width:64px;height:44px;border:none;background:none;cursor:pointer" />
+    <div id="cc-preview" style="flex:1;min-width:140px;height:64px;border-radius:8px;background:#FF6B1A;border:1px solid var(--color-border)"></div>
+  </div>
+  <div class="t-row">
+    <label class="t-label">HEX</label>
+    <input class="t-input" id="cc-hex" value="#FF6B1A" style="width:130px" />
+    <label class="t-label">RGB</label>
+    <input class="t-input" id="cc-r" type="number" min="0" max="255" style="width:76px" />
+    <input class="t-input" id="cc-g" type="number" min="0" max="255" style="width:76px" />
+    <input class="t-input" id="cc-b" type="number" min="0" max="255" style="width:76px" />
+  </div>
+  <div class="t-row">
+    <label class="t-label">HSL</label>
+    <input class="t-input" id="cc-h" type="number" min="0" max="360" style="width:76px" />
+    <input class="t-input" id="cc-s" type="number" min="0" max="100" style="width:76px" />
+    <input class="t-input" id="cc-l" type="number" min="0" max="100" style="width:76px" />
+    <span class="t-label">（H 度 / S% / L%）</span>
+  </div>
+  <div class="t-result" id="cc-result" style="cursor:pointer" title="点击复制一行"></div>
+  <script is:inline>
+    (function () {
+      var $ = function (id) { return document.getElementById(id); };
+      var picker = $("cc-picker"), preview = $("cc-preview"), result = $("cc-result");
+      var rgb = { r: 255, g: 107, b: 26 };
+      function clamp(v, max) { return Math.max(0, Math.min(max, Math.round(v) || 0)); }
+      function toHex() {
+        return "#" + [rgb.r, rgb.g, rgb.b].map(function (v) { return v.toString(16).padStart(2, "0"); }).join("").toUpperCase();
+      }
+      function toHsl() {
+        var r = rgb.r / 255, g = rgb.g / 255, b = rgb.b / 255;
+        var max = Math.max(r, g, b), min = Math.min(r, g, b), h = 0, s = 0, l = (max + min) / 2;
+        if (max !== min) {
+          var d = max - min;
+          s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+          if (max === r) h = ((g - b) / d + (g < b ? 6 : 0)) * 60;
+          else if (max === g) h = ((b - r) / d + 2) * 60;
+          else h = ((r - g) / d + 4) * 60;
+        }
+        return { h: Math.round(h), s: Math.round(s * 100), l: Math.round(l * 100) };
+      }
+      function fromHsl(h, s, l) {
+        s /= 100; l /= 100;
+        var c = (1 - Math.abs(2 * l - 1)) * s, x = c * (1 - Math.abs(((h / 60) % 2) - 1)), m = l - c / 2, r, g, b;
+        if (h < 60) { r = c; g = x; b = 0; } else if (h < 120) { r = x; g = c; b = 0; }
+        else if (h < 180) { r = 0; g = c; b = x; } else if (h < 240) { r = 0; g = x; b = c; }
+        else if (h < 300) { r = x; g = 0; b = c; } else { r = c; g = 0; b = x; }
+        rgb = { r: Math.round((r + m) * 255), g: Math.round((g + m) * 255), b: Math.round((b + m) * 255) };
+      }
+      function render(source) {
+        var hex = toHex(), hsl = toHsl();
+        preview.style.background = hex;
+        if (source !== "picker") picker.value = hex;
+        if (source !== "hex") $("cc-hex").value = hex;
+        if (source !== "rgb") { $("cc-r").value = rgb.r; $("cc-g").value = rgb.g; $("cc-b").value = rgb.b; }
+        if (source !== "hsl") { $("cc-h").value = hsl.h; $("cc-s").value = hsl.s; $("cc-l").value = hsl.l; }
+        result.innerHTML = "HEX：<b>" + hex + "</b><br>RGB：<b>rgb(" + rgb.r + ", " + rgb.g + ", " + rgb.b + ")</b><br>HSL：<b>hsl(" + hsl.h + ", " + hsl.s + "%, " + hsl.l + "%)</b><br><small>点击任意一行复制</small>";
+        result.querySelectorAll("b").forEach(function (b) {
+          b.addEventListener("click", function () { navigator.clipboard.writeText(b.textContent); });
+        });
+      }
+      picker.addEventListener("input", function () {
+        var v = picker.value;
+        rgb = { r: parseInt(v.slice(1, 3), 16), g: parseInt(v.slice(3, 5), 16), b: parseInt(v.slice(5, 7), 16) };
+        render("picker");
+      });
+      $("cc-hex").addEventListener("input", function () {
+        var v = $("cc-hex").value.trim().replace(/^#/, "");
+        if (/^[0-9a-fA-F]{3}$/.test(v)) v = v.split("").map(function (c) { return c + c; }).join("");
+        if (!/^[0-9a-fA-F]{6}$/.test(v)) return;
+        rgb = { r: parseInt(v.slice(0, 2), 16), g: parseInt(v.slice(2, 4), 16), b: parseInt(v.slice(4, 6), 16) };
+        render("hex");
+      });
+      ["cc-r", "cc-g", "cc-b"].forEach(function (id) {
+        $(id).addEventListener("input", function () {
+          rgb = { r: clamp($("cc-r").value, 255), g: clamp($("cc-g").value, 255), b: clamp($("cc-b").value, 255) };
+          render("rgb");
+        });
+      });
+      ["cc-h", "cc-s", "cc-l"].forEach(function (id) {
+        $(id).addEventListener("input", function () {
+          fromHsl(clamp($("cc-h").value, 360), clamp($("cc-s").value, 100), clamp($("cc-l").value, 100));
+          render("hsl");
+        });
+      });
+      render();
+    })();
+  </script>
+</ToolLayout>

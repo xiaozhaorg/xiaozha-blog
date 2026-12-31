@@ -1,0 +1,65 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="text-dedupe"
+  title="文本去重排序在线免费工具"
+  description="在线免费文本行去重与排序：去除重复行、按拼音/字母/长度排序、去空行去首尾空格，浏览器本地处理。"
+  intro="名单、关键词、日志一堆重复行？一键去重，还能按字母、拼音或长度排序，顺手清掉空行和多余空格。"
+  usage={["把文本粘贴到框里（每行一条）", "勾选需要的处理：去空行、去首尾空格、忽略大小写", "选排序方式，点「处理」", "结果直接替换在框里，点「复制结果」拿走"]}
+  faq={[
+    { q: "去重保留哪一行？", a: "保留第一次出现的行，后面重复的删掉；不排序时保持原有顺序。" },
+    { q: "拼音排序准吗？", a: "使用浏览器内置的中文排序规则（zh-CN），按拼音顺序排列，适合中文名单。" },
+    { q: "文本会上传吗？", a: "不会，全部在浏览器本地处理，关掉页面即清除。" },
+  ]}
+>
+  <textarea class="t-textarea" id="td-input" placeholder="每行一条，粘贴要去重/排序的文本" style="min-height:200px"></textarea>
+  <div class="t-row" style="margin-top:.9rem">
+    <label class="t-label"><input type="checkbox" id="td-blank" checked /> 去空行</label>
+    <label class="t-label"><input type="checkbox" id="td-trim" checked /> 去首尾空格</label>
+    <label class="t-label"><input type="checkbox" id="td-case" /> 忽略大小写</label>
+    <label class="t-label">排序</label>
+    <select class="t-select" id="td-sort">
+      <option value="none">不排序</option>
+      <option value="asc">字母/拼音升序</option>
+      <option value="desc">字母/拼音降序</option>
+      <option value="len-asc">长度短→长</option>
+      <option value="len-desc">长度长→短</option>
+      <option value="reverse">倒序</option>
+    </select>
+    <button class="t-btn" id="td-go">处理</button>
+    <button class="t-btn t-btn-ghost" id="td-copy">复制结果</button>
+  </div>
+  <div class="t-result" id="td-result"></div>
+  <script is:inline>
+    (function () {
+      var input = document.getElementById("td-input"), result = document.getElementById("td-result");
+      document.getElementById("td-go").addEventListener("click", function () {
+        if (!input.value.trim()) { result.innerHTML = '<span class="t-error">请先粘贴文本。</span>'; return; }
+        var trim = document.getElementById("td-trim").checked;
+        var blank = document.getElementById("td-blank").checked;
+        var ignoreCase = document.getElementById("td-case").checked;
+        var lines = input.value.split(/\r?\n/);
+        var before = lines.length;
+        if (trim) lines = lines.map(function (l) { return l.trim(); });
+        if (blank) lines = lines.filter(function (l) { return l !== ""; });
+        var seen = {}, out = [];
+        lines.forEach(function (l) {
+          var key = ignoreCase ? l.toLowerCase() : l;
+          if (!seen[key]) { seen[key] = true; out.push(l); }
+        });
+        var sort = document.getElementById("td-sort").value;
+        if (sort === "asc") out.sort(function (a, b) { return a.localeCompare(b, "zh-CN"); });
+        else if (sort === "desc") out.sort(function (a, b) { return b.localeCompare(a, "zh-CN"); });
+        else if (sort === "len-asc") out.sort(function (a, b) { return a.length - b.length; });
+        else if (sort === "len-desc") out.sort(function (a, b) { return b.length - a.length; });
+        else if (sort === "reverse") out.reverse();
+        input.value = out.join("\n");
+        result.innerHTML = "处理完成：原 <b>" + before + "</b> 行 → 剩 <b>" + out.length + "</b> 行，去掉 <b>" + (before - out.length) + "</b> 行。";
+      });
+      document.getElementById("td-copy").addEventListener("click", function () {
+        if (input.value) navigator.clipboard.writeText(input.value).then(function () { result.innerHTML = "已复制到剪贴板。"; });
+      });
+    })();
+  </script>
+</ToolLayout>

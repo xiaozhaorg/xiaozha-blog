@@ -1,0 +1,99 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="pdf-split"
+  title="PDF拆分在线免费工具"
+  description="在线免费拆分 PDF：按页码范围提取页面，或每页拆成单独文件，浏览器本地处理不上传，拆分后直接下载。"
+  intro="只要合同的第 3-5 页，或想把每页发票拆开存档？选好 PDF，填页码范围或一键逐页拆分，文件不上传服务器。"
+  usage={["点击虚线框选择一个 PDF 文件", "填写要提取的页码范围，如 1-3,5,8-10（留空则逐页拆分）", "点「拆分 PDF」等待处理", "逐个点下载链接保存拆分结果"]}
+  faq={[
+    { q: "PDF 文件会上传吗？", a: "不会。拆分在浏览器本地完成（pdf-lib 库），文件不离开你的设备，适合合同、证件等敏感文件。" },
+    { q: "页码范围怎么写？", a: "支持单页、区间和组合，如 2 表示第 2 页，1-3 表示第 1 到 3 页，1-3,5,8-10 表示多段一起提取成一个文件。" },
+    { q: "加密的 PDF 能拆分吗？", a: "有打开密码的 PDF 无法直接拆分，请先用阅读器另存为无密码版本。" },
+  ]}
+>
+  <div class="t-drop" id="ps-drop">点击选择 PDF 文件<input type="file" id="ps-file" accept="application/pdf" hidden /></div>
+  <div class="t-row">
+    <label class="t-label">页码范围</label>
+    <input class="t-input" id="ps-range" placeholder="如 1-3,5（留空逐页拆）" style="width:220px" />
+    <button class="t-btn" id="ps-go" disabled>拆分 PDF</button>
+  </div>
+  <div class="t-result" id="ps-result"></div>
+  <div class="t-result" id="ps-links"></div>
+  <script is:inline src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script is:inline>
+    (function () {
+      var drop = document.getElementById("ps-drop"), file = document.getElementById("ps-file");
+      var go = document.getElementById("ps-go"), result = document.getElementById("ps-result"), links = document.getElementById("ps-links");
+      var current = null, totalPages = 0;
+      drop.addEventListener("click", function () { file.click(); });
+      file.addEventListener("change", function () {
+        if (!file.files[0]) return;
+        current = file.files[0];
+        drop.textContent = "已选择：" + current.name + "（" + Math.max(1, Math.round(current.size / 1024)) + " KB），点击可更换";
+        go.disabled = false; links.innerHTML = ""; result.textContent = "";
+        if (typeof PDFLib !== "undefined") {
+          current.arrayBuffer().then(function (buf) { return PDFLib.PDFDocument.load(buf); })
+            .then(function (doc) { totalPages = doc.getPageCount(); result.innerHTML = "该 PDF 共 <b>" + totalPages + "</b> 页。"; })
+            .catch(function () { result.innerHTML = '<span class="t-error">无法读取该 PDF，可能已加密或损坏。</span>'; });
+        }
+      });
+      function parseRange(str, total) {
+        var pages = [];
+        str.split(",").forEach(function (part) {
+          part = part.trim();
+          var m = part.match(/^(\d+)\s*-\s*(\d+)$/);
+          if (m) {
+            var a = parseInt(m[1], 10), b = parseInt(m[2], 10);
+            for (var i = Math.min(a, b); i <= Math.max(a, b); i++) if (i >= 1 && i <= total) pages.push(i - 1);
+          } else if (/^\d+$/.test(part)) {
+            var n = parseInt(part, 10);
+            if (n >= 1 && n <= total) pages.push(n - 1);
+          }
+        });
+        return pages.filter(function (v, i) { return pages.indexOf(v) === i; });
+      }
+      go.addEventListener("click", function () {
+        if (!current) return;
+        if (typeof PDFLib === "undefined") { result.innerHTML = '<span class="t-error">拆分库加载失败，请检查网络后刷新页面。</span>'; return; }
+        go.disabled = true; result.textContent = "正在拆分，请稍候…"; links.innerHTML = "";
+        (async function () {
+          try {
+            var bytes = await current.arrayBuffer();
+            var src = await PDFLib.PDFDocument.load(bytes);
+            var total = src.getPageCount();
+            var rangeStr = document.getElementById("ps-range").value.trim();
+            var base = current.name.replace(/\.pdf$/i, "");
+            var outputs = [];
+            if (rangeStr) {
+              var pages = parseRange(rangeStr, total);
+              if (!pages.length) throw new Error("range");
+              var doc = await PDFLib.PDFDocument.create();
+              var copied = await doc.copyPages(src, pages);
+              copied.forEach(function (p) { doc.addPage(p); });
+              outputs.push({ name: base + "-p" + rangeStr.replace(/[^\d,-]/g, "") + ".pdf", bytes: await doc.save() });
+            } else {
+              for (var i = 0; i < total; i++) {
+                var d = await PDFLib.PDFDocument.create();
+                var cp = await d.copyPages(src, [i]);
+                d.addPage(cp[0]);
+                outputs.push({ name: base + "-p" + (i + 1) + ".pdf", bytes: await d.save() });
+              }
+            }
+            links.innerHTML = outputs.map(function (o) {
+              var url = URL.createObjectURL(new Blob([o.bytes], { type: "application/pdf" }));
+              return '<a href="' + url + '" download="' + o.name + '" style="color:#FF6B1A">⬇ ' + o.name + "</a>（" + Math.max(1, Math.round(o.bytes.length / 1024)) + " KB）";
+            }).join("<br>");
+            result.innerHTML = "拆分完成：共 <b>" + outputs.length + "</b> 个文件，点击下方链接逐个下载。";
+          } catch (e) {
+            result.innerHTML = e.message === "range"
+              ? '<span class="t-error">页码范围无效，请按 1-3,5 的格式填写，且不超过总页数。</span>'
+              : '<span class="t-error">拆分失败：文件可能已加密或损坏，请检查后重试。</span>';
+          }
+          go.disabled = false;
+        })();
+      });
+    })();
+  </script>
+</ToolLayout>

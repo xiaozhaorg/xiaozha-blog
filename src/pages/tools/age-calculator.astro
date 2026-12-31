@@ -1,0 +1,72 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="age-calculator"
+  title="年龄与日期间隔计算在线免费工具"
+  description="在线免费年龄计算器：算周岁、虚岁、活了多少天；任意两个日期间隔天数与工作日，浏览器本地计算。"
+  intro="今年周岁几岁、虚岁多少、活了多少天？两个日期相差几天、含多少工作日？选日期一键算清。"
+  usage={["选出生日期，自动算周岁、虚岁和总天数", "或选两个日期，算间隔天数、周数和工作日数", "改日期实时更新结果"]}
+  faq={[
+    { q: "周岁和虚岁怎么算？", a: "周岁是过完生日才加一岁；虚岁出生即一岁、过年加一岁，本工具按年份差+1 的常用口径计算。" },
+    { q: "工作日包含节假日吗？", a: "只扣除周六周日，不含法定节假日和调休，适合粗算工期。" },
+    { q: "日期数据会上传吗？", a: "不会，全部在浏览器本地计算。" },
+  ]}
+>
+  <div class="t-row">
+    <label class="t-label">出生日期</label>
+    <input class="t-input" type="date" id="ag-birth" style="width:200px" />
+  </div>
+  <div class="t-result" id="ag-age-result"></div>
+  <div class="t-row" style="margin-top:1.2rem">
+    <label class="t-label">起始日期</label>
+    <input class="t-input" type="date" id="ag-start" style="width:200px" />
+    <label class="t-label">结束日期</label>
+    <input class="t-input" type="date" id="ag-end" style="width:200px" />
+  </div>
+  <div class="t-result" id="ag-diff-result"></div>
+  <script is:inline>
+    (function () {
+      var DAY = 86400000;
+      function parse(v) { var p = v.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); }
+      function today() { var d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+      var birth = document.getElementById("ag-birth"), ageResult = document.getElementById("ag-age-result");
+      var start = document.getElementById("ag-start"), end = document.getElementById("ag-end"), diffResult = document.getElementById("ag-diff-result");
+      var WEEK = ["日", "一", "二", "三", "四", "五", "六"];
+      function calcAge() {
+        if (!birth.value) { ageResult.innerHTML = ""; return; }
+        var b = parse(birth.value), t = today();
+        if (b > t) { ageResult.innerHTML = '<span class="t-error">出生日期不能晚于今天。</span>'; return; }
+        var years = t.getFullYear() - b.getFullYear();
+        var hadBirthday = t.getMonth() > b.getMonth() || (t.getMonth() === b.getMonth() && t.getDate() >= b.getDate());
+        if (!hadBirthday) years--;
+        var days = Math.round((t - b) / DAY);
+        var next = new Date(t.getFullYear(), b.getMonth(), b.getDate());
+        if (next < t) next = new Date(t.getFullYear() + 1, b.getMonth(), b.getDate());
+        var toNext = Math.round((next - t) / DAY);
+        ageResult.innerHTML = "周岁 <b>" + years + "</b> 岁 · 虚岁 <b>" + (t.getFullYear() - b.getFullYear() + 1) + "</b> 岁 · 出生于星期" + WEEK[b.getDay()] +
+          "<br>已生活 <b>" + days.toLocaleString() + "</b> 天（约 " + Math.floor(days / 7).toLocaleString() + " 周）" +
+          (toNext === 0 ? "<br>🎂 今天就是生日！" : "<br>距下个生日还有 <b>" + toNext + "</b> 天");
+      }
+      function calcDiff() {
+        if (!start.value || !end.value) { diffResult.innerHTML = ""; return; }
+        var s = parse(start.value), e = parse(end.value);
+        var diff = Math.round((e - s) / DAY);
+        var abs = Math.abs(diff);
+        var workdays = 0, d = new Date(Math.min(s, e));
+        for (var i = 0; i < abs; i++) {
+          d = new Date(d.getTime() + DAY);
+          if (d.getDay() !== 0 && d.getDay() !== 6) workdays++;
+        }
+        diffResult.innerHTML = "相隔 <b>" + abs.toLocaleString() + "</b> 天（约 " + (abs / 7).toFixed(1) + " 周 / " + (abs / 30.44).toFixed(1) + " 个月）" +
+          "<br>其中工作日（不含周末）<b>" + workdays.toLocaleString() + "</b> 天" +
+          (diff < 0 ? "<br>注：结束日期早于起始日期。" : "");
+      }
+      birth.addEventListener("change", calcAge);
+      start.addEventListener("change", calcDiff);
+      end.addEventListener("change", calcDiff);
+      var t = today(), iso = t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0");
+      start.value = iso; end.value = iso;
+    })();
+  </script>
+</ToolLayout>

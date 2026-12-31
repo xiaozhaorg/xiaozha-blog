@@ -14,7 +14,8 @@ interface Props {
   faq: { q: string; a: string }[];
 }
 const { slug, title, description, intro, usage, faq } = Astro.props;
-const related = TOOLS.filter((t) => t.slug !== slug).slice(0, 4);
+const selfIdx = Math.max(0, TOOLS.findIndex((t) => t.slug === slug));
+const related = [1, 2, 3, 4].map((n) => TOOLS[(selfIdx + n) % TOOLS.length]);
 const pageURL = new URL(`/tools/${slug}/`, SITE.url).toString();
 const ld = {
   "@context": "https://schema.org",

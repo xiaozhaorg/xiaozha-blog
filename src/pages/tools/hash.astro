@@ -1,0 +1,67 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="hash"
+  title="MD5/SHA哈希计算在线免费工具"
+  description="在线免费计算 MD5、SHA-1、SHA-256、SHA-512 哈希值，支持文本与文件校验，浏览器本地计算不上传。"
+  intro="下载文件后核对校验值、接口签名调试、密码存哈希——文本或文件一键算出 MD5 和 SHA 系列哈希，本地计算不上传。"
+  usage={["在文本框输入内容，实时显示四种哈希值", "或选择文件，计算文件哈希核对下载完整性", "点任意哈希值即可复制"]}
+  faq={[
+    { q: "MD5 还能用来存密码吗？", a: "不能。MD5 已被破解且速度太快，存密码应使用 bcrypt、Argon2 等专用算法加盐。MD5 适合文件校验、缓存键等非安全场景。" },
+    { q: "文件会上传吗？", a: "不会。哈希在浏览器本地计算（SHA 用 Web Crypto，MD5 用本地库），文件不离开你的设备。" },
+    { q: "哈希值能反推原文吗？", a: "不能直接反推，哈希是单向的；但弱密码可被彩虹表撞出，所以重要密码不要用 MD5/SHA 裸存。" },
+  ]}
+>
+  <textarea class="t-textarea" id="hs-input" placeholder="输入要计算哈希的文本，实时出结果" style="min-height:100px"></textarea>
+  <div class="t-row" style="margin-top:.9rem">
+    <label class="t-label">或选择文件计算</label>
+    <input type="file" id="hs-file" />
+  </div>
+  <div class="t-result" id="hs-result" style="word-break:break-all"></div>
+  <script is:inline src="https://cdn.jsdelivr.net/npm/spark-md5@3.0.2/spark-md5.min.js"></script>
+  <script is:inline>
+    (function () {
+      var input = document.getElementById("hs-input"), result = document.getElementById("hs-result");
+      function hex(buf) {
+        return Array.prototype.map.call(new Uint8Array(buf), function (b) { return b.toString(16).padStart(2, "0"); }).join("");
+      }
+      function render(label, md5hex, shas) {
+        result.innerHTML = label + "<br>" +
+          ["MD5", md5hex].join("：<b>") + "</b><br>" +
+          shas.map(function (s) { return s[0] + "：<b>" + s[1] + "</b>"; }).join("<br>") +
+          "<br><small>点击任意哈希值复制</small>";
+        result.querySelectorAll("b").forEach(function (b) {
+          b.style.cursor = "pointer"; b.title = "点击复制";
+          b.addEventListener("click", function () { navigator.clipboard.writeText(b.textContent); });
+        });
+      }
+      async function compute(bytes, md5hex, label) {
+        var algos = ["SHA-1", "SHA-256", "SHA-512"], shas = [];
+        for (var i = 0; i < algos.length; i++) {
+          shas.push([algos[i], hex(await crypto.subtle.digest(algos[i], bytes))]);
+        }
+        render(label, md5hex, shas);
+      }
+      var timer = null;
+      input.addEventListener("input", function () {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          if (!input.value) { result.innerHTML = ""; return; }
+          var bytes = new TextEncoder().encode(input.value);
+          var md5hex = typeof SparkMD5 !== "undefined" ? SparkMD5.hash(input.value) : "（MD5 库加载失败）";
+          compute(bytes, md5hex, "文本哈希（UTF-8）：");
+        }, 200);
+      });
+      document.getElementById("hs-file").addEventListener("change", function (e) {
+        var f = e.target.files[0];
+        if (!f) return;
+        result.textContent = "正在计算 " + f.name + " …";
+        f.arrayBuffer().then(function (buf) {
+          var md5hex = typeof SparkMD5 !== "undefined" ? SparkMD5.ArrayBuffer.hash(buf) : "（MD5 库加载失败）";
+          compute(buf, md5hex, "文件哈希（" + f.name + "，" + Math.max(1, Math.round(f.size / 1024)) + " KB）：");
+        });
+      });
+    })();
+  </script>
+</ToolLayout>

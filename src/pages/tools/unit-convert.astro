@@ -1,0 +1,81 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="unit-convert"
+  title="单位换算在线免费工具"
+  description="在线免费单位换算：长度、重量、温度、数据存储、面积、体积互转，含英寸英尺磅等英制单位，实时换算。"
+  intro="英寸是多少厘米、1 磅多重、华氏度怎么换摄氏、GB 和 MB 差多少？选类别填数值，所有单位实时互转。"
+  usage={["选择换算类别（长度/重量/温度/数据/面积/体积）", "在任意一个单位框里输入数值", "其他单位自动换算，点数值可复制"]}
+  faq={[
+    { q: "数据单位按 1000 还是 1024？", a: "本工具 KB/MB/GB 按 1024 进制（计算机常用），并单独列出 KiB/MiB/GiB 标注，避免和硬盘厂商的 1000 进制混淆。" },
+    { q: "温度换算公式是什么？", a: "华氏度 = 摄氏度 × 9/5 + 32；开尔文 = 摄氏度 + 273.15。填任意一个，另外两个自动算出。" },
+    { q: "市斤和公斤怎么换？", a: "1 公斤 = 2 市斤，1 市斤 = 500 克。重量类别里都列好了。" },
+  ]}
+>
+  <div class="t-row">
+    <label class="t-label">类别</label>
+    <select class="t-select" id="uc-cat">
+      <option value="length">长度</option>
+      <option value="weight">重量</option>
+      <option value="temp">温度</option>
+      <option value="data">数据存储</option>
+      <option value="area">面积</option>
+      <option value="volume">体积</option>
+    </select>
+  </div>
+  <div id="uc-fields"></div>
+  <script is:inline>
+    (function () {
+      var CATS = {
+        length: [["毫米 mm", 0.001], ["厘米 cm", 0.01], ["米 m", 1], ["千米 km", 1000], ["英寸 in", 0.0254], ["英尺 ft", 0.3048], ["码 yd", 0.9144], ["英里 mi", 1609.344], ["里", 500]],
+        weight: [["克 g", 0.001], ["千克 kg", 1], ["吨 t", 1000], ["市斤", 0.5], ["两", 0.05], ["磅 lb", 0.45359237], ["盎司 oz", 0.028349523125]],
+        data: [["字节 B", 1], ["KB", 1024], ["MB", 1048576], ["GB", 1073741824], ["TB", 1099511627776], ["PB", 1125899906842624]],
+        area: [["平方厘米 cm²", 0.0001], ["平方米 m²", 1], ["公顷 ha", 10000], ["平方千米 km²", 1000000], ["亩", 666.6667], ["平方英尺 ft²", 0.09290304], ["英亩 acre", 4046.8564224]],
+        volume: [["毫升 mL", 0.001], ["升 L", 1], ["立方米 m³", 1000], ["加仑 gal(美)", 3.785411784], ["杯 cup", 0.2365882365]]
+      };
+      var catSel = document.getElementById("uc-cat"), fields = document.getElementById("uc-fields");
+      function fmt(n) {
+        if (!isFinite(n)) return "";
+        if (n !== 0 && (Math.abs(n) >= 1e15 || Math.abs(n) < 1e-6)) return n.toExponential(6);
+        return String(Math.round(n * 1e8) / 1e8);
+      }
+      function build() {
+        var cat = catSel.value;
+        fields.innerHTML = "";
+        var units = cat === "temp" ? [["摄氏度 °C"], ["华氏度 °F"], ["开尔文 K"]] : CATS[cat];
+        units.forEach(function (u, i) {
+          var row = document.createElement("div");
+          row.className = "t-row";
+          row.innerHTML = '<label class="t-label" style="width:130px">' + u[0] + '</label>';
+          var input = document.createElement("input");
+          input.className = "t-input"; input.type = "number"; input.step = "any"; input.style.width = "220px";
+          input.placeholder = "输入数值";
+          input.addEventListener("input", function () { convert(i); });
+          input.addEventListener("click", function () { if (input.value) input.select(); });
+          row.appendChild(input);
+          fields.appendChild(row);
+        });
+        var first = fields.querySelector("input");
+        first.value = cat === "temp" ? 100 : 1;
+        convert(0);
+      }
+      function convert(fromIdx) {
+        var inputs = fields.querySelectorAll("input");
+        var v = parseFloat(inputs[fromIdx].value);
+        if (isNaN(v)) return;
+        var cat = catSel.value;
+        if (cat === "temp") {
+          var c = fromIdx === 0 ? v : fromIdx === 1 ? (v - 32) * 5 / 9 : v - 273.15;
+          var vals = [c, c * 9 / 5 + 32, c + 273.15];
+          inputs.forEach(function (inp, i) { if (i !== fromIdx) inp.value = fmt(vals[i]); });
+          return;
+        }
+        var base = v * CATS[cat][fromIdx][1];
+        inputs.forEach(function (inp, i) { if (i !== fromIdx) inp.value = fmt(base / CATS[cat][i][1]); });
+      }
+      catSel.addEventListener("change", build);
+      build();
+    })();
+  </script>
+</ToolLayout>

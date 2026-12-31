@@ -1,0 +1,63 @@
+---
+import ToolLayout from "@/components/ToolLayout.astro";
+---
+<ToolLayout
+  slug="timestamp"
+  title="时间戳转换在线免费工具"
+  description="在线免费 Unix 时间戳转换：秒/毫秒时间戳与日期时间互转，实时显示当前时间戳，浏览器本地计算。"
+  intro="接口返回一串数字看不懂？时间戳和日期一键互转，自动识别秒和毫秒，还能实时看当前时间戳，开发调试必备。"
+  usage={["上方实时显示当前 Unix 时间戳（秒/毫秒），点按钮复制", "输入时间戳点「转日期」，得到北京时间和 UTC 时间", "或选日期时间点「转时间戳」，得到秒和毫秒两种格式"]}
+  faq={[
+    { q: "秒和毫秒时间戳怎么区分？", a: "10 位数字一般是秒，13 位是毫秒。本工具自动识别，两种都能转。" },
+    { q: "转换的是哪个时区？", a: "结果同时给出北京时间（UTC+8）和 UTC 时间，方便对照接口日志。" },
+    { q: "时间戳从什么时候开始？", a: "Unix 时间戳是自 1970-01-01 00:00:00 UTC 起经过的秒数，是计算机里最通用的时间表示。" },
+  ]}
+>
+  <div class="t-result" id="ts-now"></div>
+  <div class="t-row" style="margin-top:.9rem">
+    <button class="t-btn t-btn-ghost" id="ts-copy-s">复制秒级</button>
+    <button class="t-btn t-btn-ghost" id="ts-copy-ms">复制毫秒级</button>
+  </div>
+  <div class="t-row">
+    <label class="t-label">时间戳</label>
+    <input class="t-input" id="ts-input" placeholder="如 1798694400" style="width:220px" />
+    <button class="t-btn" id="ts-to-date">转日期</button>
+  </div>
+  <div class="t-row">
+    <label class="t-label">日期时间</label>
+    <input class="t-input" type="datetime-local" id="ts-date" step="1" style="width:240px" />
+    <button class="t-btn" id="ts-to-ts">转时间戳</button>
+  </div>
+  <div class="t-result" id="ts-result"></div>
+  <script is:inline>
+    (function () {
+      var nowEl = document.getElementById("ts-now"), result = document.getElementById("ts-result");
+      function pad(n) { return String(n).padStart(2, "0"); }
+      function fmtLocal(d) {
+        return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()) + " " + pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds());
+      }
+      function tick() {
+        var ms = Date.now();
+        nowEl.innerHTML = "当前时间戳：秒 <b>" + Math.floor(ms / 1000) + "</b> · 毫秒 <b>" + ms + "</b><br>北京时间 <b>" + fmtLocal(new Date(ms)) + "</b>";
+      }
+      tick(); setInterval(tick, 1000);
+      document.getElementById("ts-copy-s").addEventListener("click", function () { navigator.clipboard.writeText(String(Math.floor(Date.now() / 1000))); result.textContent = "秒级时间戳已复制。"; });
+      document.getElementById("ts-copy-ms").addEventListener("click", function () { navigator.clipboard.writeText(String(Date.now())); result.textContent = "毫秒级时间戳已复制。"; });
+      document.getElementById("ts-to-date").addEventListener("click", function () {
+        var v = document.getElementById("ts-input").value.trim();
+        if (!/^-?\d+$/.test(v)) { result.innerHTML = '<span class="t-error">请输入纯数字时间戳。</span>'; return; }
+        var n = parseInt(v, 10);
+        var ms = v.replace("-", "").length > 11 ? n : n * 1000;
+        var d = new Date(ms);
+        if (isNaN(d.getTime())) { result.innerHTML = '<span class="t-error">时间戳超出可表示范围。</span>'; return; }
+        result.innerHTML = "北京时间：<b>" + fmtLocal(d) + "</b><br>UTC 时间：<b>" + d.toISOString().replace("T", " ").slice(0, 19) + "</b><br>识别为" + (v.replace("-", "").length > 11 ? "毫秒" : "秒") + "级时间戳。";
+      });
+      document.getElementById("ts-to-ts").addEventListener("click", function () {
+        var v = document.getElementById("ts-date").value;
+        if (!v) { result.innerHTML = '<span class="t-error">请先选择日期时间。</span>'; return; }
+        var ms = new Date(v).getTime();
+        result.innerHTML = "秒级时间戳：<b>" + Math.floor(ms / 1000) + "</b><br>毫秒级时间戳：<b>" + ms + "</b>（按你设备所在时区计算）";
+      });
+    })();
+  </script>
+</ToolLayout>
