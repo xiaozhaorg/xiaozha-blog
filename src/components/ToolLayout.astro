@@ -12,8 +12,10 @@ interface Props {
   intro: string;
   usage: string[];
   faq: { q: string; a: string }[];
+  /** AI 工具：需联网生成，隐私提示与本地工具不同 */
+  ai?: boolean;
 }
-const { slug, title, description, intro, usage, faq } = Astro.props;
+const { slug, title, description, intro, usage, faq, ai = false } = Astro.props;
 const selfIdx = Math.max(0, TOOLS.findIndex((t) => t.slug === slug));
 const related = [1, 2, 3, 4].map((n) => TOOLS[(selfIdx + n) % TOOLS.length]);
 const pageURL = new URL(`/tools/${slug}/`, SITE.url).toString();
@@ -53,7 +55,11 @@ const ld = {
         </nav>
         <h1 class="tool-title">{title}</h1>
         <p class="tool-intro">{intro}</p>
-        <p class="tool-privacy">🔒 免费使用 · 浏览器本地处理，文件与内容不上传服务器</p>
+        {ai ? (
+          <p class="tool-privacy">✨ 免费使用 · AI 在线生成，无需注册（输入将发送至服务端处理，请勿填写敏感信息）</p>
+        ) : (
+          <p class="tool-privacy">🔒 免费使用 · 浏览器本地处理，文件与内容不上传服务器</p>
+        )}
 
         <section class="tool-body">
           <slot />

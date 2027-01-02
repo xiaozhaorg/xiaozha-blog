@@ -4,9 +4,15 @@ export interface ToolInfo {
   icon: string;
   desc: string;
   keywords: string;
+  /** AI 工具：需联网调用服务端生成；本地工具不传此字段 */
+  ai?: boolean;
 }
 
 export const TOOLS: ToolInfo[] = [
+  { slug: "ai-weekly-report", name: "AI周报生成器", icon: "📝", desc: "在线免费AI周报生成：流水账一键整理成规范周报，本周完成与下周计划自动成文。", keywords: "ai周报生成器,周报生成器,免费周报,ai写周报,在线周报", ai: true },
+  { slug: "ai-title", name: "AI标题生成器", icon: "💡", desc: "在线免费AI标题生成：输入主题一次生成多个标题，公众号、小红书、头条都适用。", keywords: "ai标题生成器,标题生成器,免费标题生成,公众号标题,小红书标题", ai: true },
+  { slug: "ai-polish", name: "AI文案润色", icon: "✨", desc: "在线免费AI文案润色：原文一键改得更通顺专业，汇报、邮件、通知、朋友圈都能用。", keywords: "ai文案润色,文案润色,免费润色,ai改写,在线润色", ai: true },
+  { slug: "ai-resume", name: "AI简历优化", icon: "🎯", desc: "在线免费AI简历优化：工作经历改写成量化成果表述，突出亮点提高通过率。", keywords: "ai简历优化,简历优化,免费简历修改,ai改简历,简历润色", ai: true },
   { slug: "image-compress", name: "图片压缩", icon: "🗜️", desc: "在线免费压缩 JPG/PNG/WebP 图片，可调质量与尺寸，浏览器本地处理不上传。", keywords: "图片压缩,在线压缩图片,免费图片压缩,jpg压缩,png压缩" },
   { slug: "image-convert", name: "图片格式转换", icon: "🔄", desc: "在线免费转换图片格式，JPG、PNG、WebP 互转，本地处理不上传服务器。", keywords: "图片格式转换,在线转换,png转jpg,jpg转png,webp转换" },
   { slug: "pdf-merge", name: "PDF合并", icon: "📄", desc: "在线免费合并多个 PDF 文件为一个，浏览器本地合并，文件不上传。", keywords: "pdf合并,在线合并pdf,免费pdf合并,pdf拼接" },

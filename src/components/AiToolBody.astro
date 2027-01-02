@@ -1,0 +1,164 @@
+---
+interface Props {
+  tool: "weekly-report" | "title" | "polish" | "resume";
+  placeholder: string;
+  example: string;
+  buttonText: string;
+  minHeight?: number;
+}
+const { tool, placeholder, example, buttonText, minHeight = 200 } = Astro.props;
+const uid = `ai-${tool}`;
+---
+<div class="ai-tool" data-ai-tool={tool}>
+  <textarea
+    class="t-textarea"
+    id={`${uid}-input`}
+    style={`min-height:${minHeight}px`}
+    placeholder={placeholder}
+    maxlength="3000"
+  ></textarea>
+  <div class="ai-meta">
+    <span>已输入 <b id={`${uid}-count`}>0</b> / 3000 字</span>
+    <button type="button" class="ai-example" id={`${uid}-example`} data-example={example}>填入示例试试</button>
+  </div>
+  <div class="t-row" style="margin-top:.9rem">
+    <button type="button" class="t-btn" id={`${uid}-go`}>{buttonText}</button>
+    <button type="button" class="t-btn t-btn-ghost" id={`${uid}-copy`} disabled>复制结果</button>
+    <span class="ai-hint">免费使用，每日有次数限制；生成约需数秒到几十秒，请耐心等待。</span>
+  </div>
+  <div class="t-result ai-result" id={`${uid}-result`} aria-live="polite"></div>
+  <p class="ai-privacy-note">提示：AI 生成需要把输入内容发送到服务端处理，请勿填写身份证号、银行卡、密码等敏感信息。生成结果请核对后再使用。</p>
+</div>
+
+<script is:inline>
+  (function () {
+    var root = document.currentScript.previousElementSibling;
+    // currentScript 的上一个兄弟节点在部分压缩场景下不可靠，兜底按未初始化标记查找
+    if (!root || !root.classList || !root.classList.contains("ai-tool")) {
+      root = document.querySelector(".ai-tool:not([data-ai-init])");
+    }
+    if (!root || root.getAttribute("data-ai-init")) return;
+    root.setAttribute("data-ai-init", "1");
+    var tool = root.getAttribute("data-ai-tool");
+    var input = root.querySelector("textarea");
+    var count = root.querySelector("[id$='-count']");
+    var go = root.querySelector("[id$='-go']");
+    var copyBtn = root.querySelector("[id$='-copy']");
+    var exampleBtn = root.querySelector("[id$='-example']");
+    var result = root.querySelector("[id$='-result']");
+    var lastText = "";
+    var busy = false;
+    var goText = go.textContent;
+
+    function updateCount() { count.textContent = String(input.value.length); }
+    input.addEventListener("input", updateCount);
+    updateCount();
+
+    exampleBtn.addEventListener("click", function () {
+      input.value = exampleBtn.getAttribute("data-example") || "";
+      updateCount();
+      input.focus();
+    });
+
+    function showError(msg) {
+      lastText = "";
+      copyBtn.disabled = true;
+      result.innerHTML = '<span class="t-error"></span>';
+      result.firstChild.textContent = msg;
+    }
+    function showText(text) {
+      lastText = text;
+      copyBtn.disabled = false;
+      result.textContent = text;
+    }
+
+    copyBtn.addEventListener("click", function () {
+      if (!lastText) return;
+      function done() {
+        var old = copyBtn.textContent;
+        copyBtn.textContent = "已复制 ✓";
+        setTimeout(function () { copyBtn.textContent = old; }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastText).then(done, function () { fallbackCopy(); });
+      } else fallbackCopy();
+      function fallbackCopy() {
+        var ta = document.createElement("textarea");
+        ta.value = lastText;
+        ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); done(); } catch (e) { /* 忽略，用户可手动复制 */ }
+        document.body.removeChild(ta);
+      }
+    });
+
+    go.addEventListener("click", function () {
+      if (busy) return;
+      var value = input.value.trim();
+      if (!value) { showError("请先输入内容，再点生成。"); input.focus(); return; }
+      if (value.length > 3000) { showError("输入超过 3000 字上限，请删减后再试。"); return; }
+      busy = true;
+      go.disabled = true;
+      go.textContent = "AI 生成中…";
+      copyBtn.disabled = true;
+      result.innerHTML = '<span class="ai-loading">正在生成，请稍候…</span>';
+
+      var controller = window.AbortController ? new AbortController() : null;
+      var timer = controller ? setTimeout(function () { controller.abort(); }, 90000) : null;
+
+      fetch("https://api.xiaozha.org/public/ai-tool", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ tool: tool, input: value }),
+        signal: controller ? controller.signal : undefined,
+      })
+        .then(function (res) {
+          return res.json().catch(function () { return null; }).then(function (data) {
+            return { status: res.status, data: data };
+          });
+        })
+        .then(function (r) {
+          if (r.data && r.data.ok && r.data.text) { showText(String(r.data.text).trim()); return; }
+          var err = r.data && r.data.error ? String(r.data.error) : "";
+          if (r.status === 429 || /rate|limit|too many|频繁|上限|次数/i.test(err)) {
+            showError("使用太频繁或已达今日免费次数上限，请稍后再试。");
+          } else if (r.status === 400 || /too long|length|过长|超限/i.test(err)) {
+            showError("输入内容不符合要求（可能过长或为空），请调整后重试。");
+          } else if (/[\u4e00-\u9fa5]/.test(err)) {
+            showError(err);
+          } else {
+            showError("生成失败，服务可能正忙，请稍后重试。");
+          }
+        })
+        .catch(function (e) {
+          if (e && e.name === "AbortError") showError("生成超时，请稍后重试，或缩短输入内容。");
+          else showError("网络连接失败，请检查网络后重试。");
+        })
+        .finally(function () {
+          if (timer) clearTimeout(timer);
+          busy = false;
+          go.disabled = false;
+          go.textContent = goText;
+        });
+    });
+  })();
+</script>
+
+<style is:global>
+  .ai-meta {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem;
+    margin-top: .5rem; font-size: .85rem; color: var(--color-text-muted);
+  }
+  .ai-meta b { color: #FF6B1A; }
+  .ai-example {
+    background: none; border: none; padding: 0; cursor: pointer;
+    color: #FF6B1A; font-size: .85rem; font-family: inherit;
+  }
+  .ai-example:hover { text-decoration: underline; }
+  .ai-hint { font-size: .85rem; color: var(--color-text-muted); }
+  .ai-result { white-space: pre-wrap; word-break: break-word; margin-top: .9rem; }
+  .ai-loading { color: var(--color-text-muted); }
+  .ai-privacy-note { font-size: .82rem; color: var(--color-text-muted); line-height: 1.7; margin: .9rem 0 0; }
+  .ai-tips { color: var(--color-text-secondary); line-height: 1.85; font-size: .94rem; margin-top: 1.1rem; }
+  .ai-tips strong { color: var(--color-text); }
+</style>

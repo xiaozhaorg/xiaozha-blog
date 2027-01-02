@@ -7,7 +7,7 @@ import { TOOLS } from "@/data/tools";
 ---
 <Layout
   title={`免费在线工具大全 | ${SITE.title}`}
-  description="小吒博客免费在线工具大全：图片压缩/裁剪/格式转换、PDF合并拆分、二维码生成解码、JSON格式化、时间戳与单位换算、MD5哈希、颜色转换、工资个税与房贷计算等20个工具。全部浏览器本地处理，不上传服务器。"
+  description="小吒博客免费在线工具大全：AI周报生成器、AI标题生成器、AI文案润色、AI简历优化，以及图片压缩、PDF合并拆分、二维码、JSON格式化、工资个税与房贷计算等24个工具。本地工具浏览器内处理不上传，AI工具免费在线生成。"
   altURL={null}
 >
   <Header />
@@ -15,14 +15,15 @@ import { TOOLS } from "@/data/tools";
     <nav class="tools-crumb"><a href="/">← 返回博客首页</a></nav>
     <h1 class="tools-title">🧰 免费在线工具</h1>
     <p class="tools-intro">
-      全部工具免费使用，在浏览器本地运行，文件和内容不上传服务器，关掉页面即清除。
+      全部工具免费使用。带 AI 标签的是在线生成工具（周报、标题、润色、简历），无需注册；
+      其余工具在浏览器本地运行，文件和内容不上传服务器，关掉页面即清除。
       收藏本页，日常办公、开发、理财计算随手打开就能用。
     </p>
     <div class="tools-grid">
       {TOOLS.map((t) => (
         <a href={`/tools/${t.slug}/`} class="tools-item">
           <span class="tools-icon">{t.icon}</span>
-          <strong>{t.name}</strong>
+          <strong>{t.name}{t.ai && <span class="tools-ai-badge">AI</span>}</strong>
           <small>{t.desc}</small>
         </a>
       ))}
@@ -52,6 +53,11 @@ import { TOOLS } from "@/data/tools";
   .tools-icon { font-size: 1.8rem; display: block; margin-bottom: .5rem; }
   .tools-item strong { display: block; font-size: 1.05rem; margin-bottom: .35rem; }
   .tools-item small { color: var(--color-text-muted); line-height: 1.6; }
+  .tools-ai-badge {
+    display: inline-block; vertical-align: .18em; margin-left: .45rem;
+    background: #FF6B1A; color: #FFF8EE; font-size: .68rem; font-weight: 800;
+    line-height: 1; padding: .22rem .45rem; border-radius: var(--radius-full); letter-spacing: .04em;
+  }
   .tools-note { margin-top: 1.75rem; color: var(--color-text-secondary); }
   .tools-note a { color: #FF6B1A; text-decoration: none; }
 </style>
